@@ -3329,7 +3329,7 @@
  },
  {
   "code": "MV-128",
-  "title": "Rodilleras para ciclismo",
+  "title": "Rodilleras con espinilleras SULAITE para moto/bici",
   "price": 50,
   "originalPrice": 0,
   "cashPrice": 40,
@@ -3337,16 +3337,18 @@
   "category": "Movilidad",
   "condition": "Buen estado",
   "size": "",
-  "brand": "",
-  "description": "Rodilleras de protección para andar en bici. Casi regaladas. Fotos próximamente.",
-  "photos": [],
+  "brand": "SULAITE",
+  "description": "Par de rodilleras con espinillera marca SULAITE, negro con rojo, con rodilla articulada y correas ajustables. Para moto, bici o patineta. Casi regaladas.",
+  "photos": [
+   "images/mv-128-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-182f1333-b35a-48ac-8bee-51884ade15f6"
   },
   "en": {
-   "title": "Cycling knee pads",
-   "description": "Protective knee pads for cycling. Almost free. Photos coming soon.",
+   "title": "SULAITE knee and shin guards (motorcycle / bike)",
+   "description": "Pair of SULAITE knee and shin guards, black and red, hinged knee and adjustable straps. For motorcycle, bike or skateboard. Almost free.",
    "size": ""
   }
  },
