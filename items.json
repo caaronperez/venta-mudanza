@@ -514,9 +514,9 @@
  {
   "code": "MV-21",
   "title": "Bicicleta eléctrica VanMoof S3 – hasta 32 km/h, con app",
-  "price": 21900,
+  "price": 19810,
   "originalPrice": 42800,
-  "cashPrice": 21000,
+  "cashPrice": 19000,
   "delivery": 0,
   "category": "Movilidad",
   "condition": "Excelente estado",
@@ -528,14 +528,15 @@
   ],
   "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4e85deab-d10e-4104-ad20-67487f9eb952"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-08d498b2-d7ff-44f8-8ae7-7d74df31d2fd"
   },
   "en": {
    "title": "VanMoof S3 electric bike – up to 32 km/h, with app",
    "description": "Dark gray VanMoof S3 e-bike. Pedal assist up to 32 km/h, integrated battery, 4-speed automatic shifting, hydraulic disc brakes, Turbo Boost button, Kick Lock, lights and display built into the frame, alarm and anti-theft tracking from the app. Excellent condition: serviced about 3 months ago, with only tiny, barely visible cosmetic marks. Note: it shows error code 44 (common on the S3), and the horn and boost buttons were damaged during a service; both functions work from the VanMoof app. Comes with charger and transfer of the account / digital key.",
    "size": "180 x 65 x 100 cm",
    "condition": "Excellent condition"
-  }
+  },
+  "wasPrice": 21900
  },
  {
   "code": "MV-22",
