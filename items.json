@@ -3771,5 +3771,30 @@
    "description": "Oval LED table lamp with a wooden base and warm light. USB powered; great for a bathroom, vanity or nightstand. Good condition.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-146",
+  "title": "Báscula inteligente Xiaomi Mi Body Composition Scale 2",
+  "price": 300,
+  "originalPrice": 0,
+  "cashPrice": 280,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Xiaomi",
+  "description": "Báscula inteligente Xiaomi Mi Body Composition Scale 2 con Bluetooth y app: además del peso mide grasa corporal, masa muscular, masa ósea, agua, metabolismo basal, grasa visceral e IMC. Cristal templado blanco. En buen estado.",
+  "photos": [
+   "images/mv-146-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-62084d3f-e0e8-4b1e-b5b2-d7c7acadfb33"
+  },
+  "en": {
+   "title": "Xiaomi Mi Body Composition Scale 2 smart scale",
+   "description": "Xiaomi Mi Body Composition Scale 2 with Bluetooth and app: besides weight it measures body fat, muscle mass, bone mass, water, basal metabolism, visceral fat and BMI. White tempered glass. Good condition.",
+   "size": ""
+  }
  }
 ]
