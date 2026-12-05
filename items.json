@@ -2986,15 +2986,15 @@
  {
   "code": "MV-114",
   "title": "Portavelas dorados geométricos con vaso de vidrio",
-  "price": 90,
+  "price": 50,
   "originalPrice": 0,
-  "cashPrice": 80,
+  "cashPrice": 40,
   "delivery": 0,
   "category": "Decoración",
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Hay 4. Precio por pieza; los 4 por $280 en efectivo.",
+  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Hay 4. Precio por pieza; los 4 por $160 en efectivo.",
   "photos": [
    "images/mv-114-1.jpg"
   ],
@@ -3006,10 +3006,11 @@
   "en": {
    "title": "Gold geometric tealight holders with glass",
    "size": "",
-   "description": "Gold metal geometric tealight holders with a glass cup. 4 available. Price is per piece; all 4 for $280 cash."
+   "description": "Gold metal geometric tealight holders with a glass cup. 4 available. Price is per piece; all 4 for $160 cash."
   },
   "qty": 4,
-  "allPrice": 300
+  "allPrice": 200,
+  "wasPrice": 90
  },
  {
   "code": "MV-115",
