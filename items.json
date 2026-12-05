@@ -3652,5 +3652,30 @@
   },
   "qty": 4,
   "allPrice": 350
+ },
+ {
+  "code": "MV-142",
+  "title": "Cuadro enmarcado La Anunciación (Leonardo da Vinci)",
+  "price": 500,
+  "originalPrice": 0,
+  "cashPrice": 470,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Reproducción enmarcada de La Anunciación de Leonardo da Vinci, pintura renacentista. Es el cuadro que está arriba del sofá grande de la sala en la foto. Foto propia del cuadro próximamente.",
+  "photos": [
+   "images/hero/IMG_4221.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4c695c12-5134-4661-8e48-c08d30056b72"
+  },
+  "en": {
+   "title": "Framed print: The Annunciation (Leonardo da Vinci)",
+   "description": "Framed reproduction of Leonardo da Vinci's Annunciation, a Renaissance painting. It's the one above the big sofa in the living room photo. Close-up photo coming soon.",
+   "size": ""
+  }
  }
 ]
