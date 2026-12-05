@@ -3457,15 +3457,18 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "Ultimate Ears",
-  "description": "Bocina Bluetooth portátil Ultimate Ears MEGABOOM 3: sonido de 360° con graves potentes, resistente al agua y al polvo, y flota. Fotos próximamente.",
-  "photos": [],
+  "description": "Bocina Bluetooth portátil Ultimate Ears MEGABOOM 3 color gris oscuro: sonido de 360° con graves potentes, resistente al agua y al polvo, y flota. Funciona bien; tiene algunas marcas de uso en la tela.",
+  "photos": [
+   "images/mv-133-1.jpg",
+   "images/mv-133-2.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-46bf0091-bde4-4ba3-b12f-77e4e2312bf6"
   },
   "en": {
    "title": "Ultimate Ears MEGABOOM 3 Bluetooth speaker",
-   "description": "Ultimate Ears MEGABOOM 3 portable Bluetooth speaker: 360° sound with deep bass, waterproof, dustproof and it floats. Photos coming soon.",
+   "description": "Ultimate Ears MEGABOOM 3 portable Bluetooth speaker, dark gray: 360° sound with deep bass, waterproof, dustproof and it floats. Works well; some signs of use on the fabric.",
    "size": ""
   }
  },
@@ -3517,7 +3520,7 @@
  },
  {
   "code": "MV-136",
-  "title": "Organizadores IKEA tipo cubos pequeños",
+  "title": "Organizador IKEA de plástico transparente con compartimentos",
   "price": 80,
   "originalPrice": 0,
   "cashPrice": 70,
@@ -3526,15 +3529,17 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "IKEA",
-  "description": "Organizadores IKEA en forma de cubos pequeños, para maquillaje, accesorios o escritorio. Se venden juntos. Fotos próximamente.",
-  "photos": [],
+  "description": "Organizador IKEA de plástico transparente con varios compartimentos, ideal para cajón, tocador o escritorio (lentes, maquillaje, accesorios). Solo el organizador; lo que se ve adentro no se incluye.",
+  "photos": [
+   "images/mv-136-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d14763a8-b328-42c7-90c1-8d8569af437d"
   },
   "en": {
-   "title": "IKEA small cube organizers",
-   "description": "IKEA small cube-shaped organizers for makeup, accessories or a desk, sold together. Photos coming soon.",
+   "title": "IKEA clear plastic organizer with compartments",
+   "description": "IKEA clear plastic organizer with several compartments, great for a drawer, vanity or desk (glasses, makeup, accessories). Organizer only; the contents shown are not included.",
    "size": ""
   }
  },
@@ -3618,7 +3623,7 @@
  },
  {
   "code": "MV-140",
-  "title": "Organizador de joyería IKEA",
+  "title": "Organizador de joyería IKEA (charola con terciopelo)",
   "price": 100,
   "originalPrice": 0,
   "cashPrice": 90,
@@ -3627,15 +3632,17 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "IKEA",
-  "description": "Organizador de joyería de IKEA para aretes, collares y anillos. Fotos próximamente.",
-  "photos": [],
+  "description": "Charola organizadora de joyería IKEA, blanca con interior de terciopelo gris y divisiones para collares, anillos y pulseras. Solo el organizador; la joyería, perfumes y reloj de la foto no se incluyen.",
+  "photos": [
+   "images/mv-140-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-0e878788-d629-4d63-b45d-e37b8cd4229f"
   },
   "en": {
-   "title": "IKEA jewelry organizer",
-   "description": "IKEA jewelry organizer for earrings, necklaces and rings. Photos coming soon.",
+   "title": "IKEA jewelry organizer tray (velvet)",
+   "description": "IKEA jewelry organizer tray, white with gray velvet lining and dividers for necklaces, rings and bracelets. Organizer only; the jewelry, perfumes and watch in the photo are not included.",
    "size": ""
   }
  },
@@ -3737,6 +3744,31 @@
   "en": {
    "title": "Sturdy fabric laundry hamper",
    "description": "Round laundry hamper in thick, sturdy gray fabric with faux-leather handles and a \"Deluxe Laundry Service\" print. Collapsible. Good condition.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-145",
+  "title": "Lámpara LED USB ovalada con base de madera",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lámpara LED de mesa en forma de óvalo con base de madera, luz cálida. Se conecta por USB; ideal para baño, tocador o buró. En buen estado.",
+  "photos": [
+   "images/mv-145-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2435cd5d-b3d0-4de7-a2d5-4f197391cd83"
+  },
+  "en": {
+   "title": "Oval USB LED lamp with wooden base",
+   "description": "Oval LED table lamp with a wooden base and warm light. USB powered; great for a bathroom, vanity or nightstand. Good condition.",
    "size": ""
   }
  }
