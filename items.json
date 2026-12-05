@@ -3531,5 +3531,31 @@
    "description": "IKEA small cube-shaped organizers for makeup, accessories or a desk, sold together. Photos coming soon.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-137",
+  "title": "Organizador angosto blanco para papel de baño",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Mueble angosto blanco para guardar papel de baño, con cajón arriba y puerta con rejilla; cabe junto al escusado. Es el que se ve a la izquierda del baño en la segunda foto (solo el mueble). En buen estado.",
+  "photos": [
+   "images/mv-137-1.jpg",
+   "images/mv-107-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a01b1112-c909-479d-a1ed-c1f14f128791"
+  },
+  "en": {
+   "title": "Slim white toilet paper storage cabinet",
+   "description": "Slim white cabinet for toilet paper, with a top drawer and a slatted door; fits next to the toilet. It's the one on the left of the toilet in the second photo (cabinet only). Good condition.",
+   "size": ""
+  }
  }
 ]
