@@ -3659,10 +3659,11 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "4 plantas artificiales decorativas, cada una con su maceta (por ejemplo lavanda en maceta dorada y suculenta en maceta de cemento gris). No necesitan agua ni luz. Precio por planta; las 4 por $330 en efectivo. Solo la planta con su maceta; los demás objetos de las fotos no se incluyen.",
+  "description": "4 plantas artificiales decorativas, cada una con su maceta (lavanda en maceta dorada, suculenta en maceta de cemento gris y pasto verde en maceta blanca). No necesitan agua ni luz. Precio por planta; las 4 por $330 en efectivo. Solo la planta con su maceta; los demás objetos de las fotos no se incluyen.",
   "photos": [
    "images/mv-141-1.jpg",
-   "images/mv-141-2.jpg"
+   "images/mv-141-2.jpg",
+   "images/mv-141-3.jpg"
   ],
   "status": "disponible",
   "links": {
@@ -3671,7 +3672,7 @@
   },
   "en": {
    "title": "Artificial decorative plants with pots (4)",
-   "description": "4 artificial decorative plants, each with its pot (e.g. lavender in a gold pot and a succulent in a gray cement pot). No water or light needed. Price is per plant; all 4 for $330 cash. Plant and pot only; other items in the photos are not included.",
+   "description": "4 artificial decorative plants, each with its pot (lavender in a gold pot, a succulent in a gray cement pot and green grass in a white pot). No water or light needed. Price is per plant; all 4 for $330 cash. Plant and pot only; other items in the photos are not included.",
    "size": ""
   },
   "qty": 4,
