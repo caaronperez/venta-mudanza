@@ -850,9 +850,9 @@
  {
   "code": "MV-34",
   "title": "Bancos altos de bar negros giratorios con pistón",
-  "price": 430,
+  "price": 320,
   "originalPrice": 943,
-  "cashPrice": 400,
+  "cashPrice": 300,
   "delivery": 0,
   "category": "Muebles",
   "condition": "Buen estado",
@@ -860,7 +860,8 @@
   "brand": "Miereirl",
   "description": "Bancos/taburetes de bar marca Miereirl con asiento y respaldo de polipropileno negro, giratorios, con pistón para ajustar la altura y aro para los pies. Hay 4 en buen estado. Precio por banco.",
   "photos": [
-   "images/mv-34-1.jpg"
+   "images/mv-34-1.jpg",
+   "images/mv-34-2.jpg"
   ],
   "status": "disponible",
   "links": {
@@ -873,7 +874,8 @@
    "size": "Adjustable height 85–105 cm"
   },
   "qty": 4,
-  "allPrice": 1720
+  "allPrice": 1280,
+  "wasPrice": 430
  },
  {
   "code": "MV-35",
@@ -2847,6 +2849,260 @@
    "condition": "Good condition",
    "size": "King",
    "description": "King size bed: Spring Air Atlantic mattress with memory foam and Cool Gel, box spring included. Good condition. About $27,000 new. Headboard not included."
+  }
+ },
+ {
+  "code": "MV-109",
+  "title": "Comedero automático con cámara y app WiFi para gato",
+  "price": 640,
+  "originalPrice": 0,
+  "cashPrice": 600,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "Tolva aprox. 6 L",
+  "brand": "",
+  "description": "Comedero automático con cámara, micrófono y app WiFi: programas horarios y porciones y ves a tu mascota desde el celular. Tolva grande y plato de acero inoxidable desmontable. Lo uso todos los días con mi gato; en buen estado.",
+  "photos": [
+   "images/mv-109-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e0a303e9-eefe-4fa9-a371-bafea3d5d867"
+  },
+  "en": {
+   "title": "Automatic cat feeder with camera and Wi-Fi app",
+   "size": "About 6 L hopper",
+   "description": "Automatic feeder with camera, microphone and Wi-Fi app: schedule meals and portions and watch your pet from your phone. Large hopper and removable stainless-steel bowl. In daily use with my cat; good condition."
+  }
+ },
+ {
+  "code": "MV-110",
+  "title": "Sistema WiFi en malla Tenda Nova MW6 (3 piezas), nuevo sellado",
+  "price": 1260,
+  "originalPrice": 2099,
+  "cashPrice": 1200,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Nuevo, caja sellada",
+  "size": "3 nodos",
+  "brand": "Tenda",
+  "description": "Sistema WiFi en malla Tenda Nova MW6 AC1200 de doble banda con 3 nodos; cubre hasta unos 300 m² y se configura con la app Tenda WiFi. Nuevo en su caja sellada, con el sello de garantía Tenda México de 2 años.",
+  "photos": [
+   "images/mv-110-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac5fd707-f816-4cf3-8a32-f28426f767b1"
+  },
+  "en": {
+   "title": "Tenda Nova MW6 mesh Wi-Fi system (3-pack), new sealed",
+   "size": "3 nodes",
+   "description": "Tenda Nova MW6 AC1200 dual-band mesh Wi-Fi system with 3 nodes; covers up to about 300 m² and sets up with the Tenda WiFi app. New in its sealed box, with the Tenda Mexico 2-year warranty seal."
+  }
+ },
+ {
+  "code": "MV-111",
+  "title": "Par de repisas colgantes de madera con cuerda",
+  "price": 270,
+  "originalPrice": 0,
+  "cashPrice": 250,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Dos repisas de madera de pino que cuelgan de la pared con cuerda de algodón trenzada, estilo boho. Precio por el par. Las plantas y adornos no se incluyen.",
+  "photos": [
+   "images/mv-111-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d4ae4eb5-6b6b-4255-a36b-d20e3539dc6f"
+  },
+  "en": {
+   "title": "Pair of rope-hung wooden wall shelves",
+   "size": "",
+   "description": "Two pine wood shelves that hang from the wall on braided cotton rope, boho style. Price is for the pair. Plants and decor not included."
+  }
+ },
+ {
+  "code": "MV-112",
+  "title": "Base de aluminio Poltcto con cargador MagSafe de Apple",
+  "price": 430,
+  "originalPrice": 0,
+  "cashPrice": 400,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Poltcto / Apple",
+  "description": "Base de escritorio de aluminio Poltcto con el cargador MagSafe original de Apple incluido, con su cable. Pegas el iPhone y carga de forma inalámbrica, de pie o acostado. En buen estado.",
+  "photos": [
+   "images/mv-112-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-824c9215-59de-4113-ba87-258e72c14ffd"
+  },
+  "en": {
+   "title": "Poltcto aluminum stand with Apple MagSafe charger",
+   "size": "",
+   "description": "Poltcto aluminum desk stand with the original Apple MagSafe charger and its cable included. Snap your iPhone on and it charges wirelessly, upright or sideways. Good condition."
+  }
+ },
+ {
+  "code": "MV-113",
+  "title": "Cuenco decorativo de cerámica con pie y borde ondulado",
+  "price": 170,
+  "originalPrice": 0,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Cuenco/frutero decorativo de cerámica color arena con base alta y borde ondulado, acabado mate texturizado. En buen estado.",
+  "photos": [
+   "images/mv-113-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a161b10d-d925-48ee-bea1-02004ec25080"
+  },
+  "en": {
+   "title": "Footed ceramic decorative bowl with scalloped rim",
+   "size": "",
+   "description": "Sand-colored ceramic decorative bowl with a tall foot and scalloped rim, textured matte finish. Good condition."
+  }
+ },
+ {
+  "code": "MV-114",
+  "title": "Portavelas dorados geométricos con vaso de vidrio",
+  "price": 90,
+  "originalPrice": 0,
+  "cashPrice": 80,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Hay 4. Precio por pieza; los 4 por $280 en efectivo.",
+  "photos": [
+   "images/mv-114-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2c0a2c08-874b-478e-a921-a896b14aacba",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d3ebba85-a3da-4c13-b3e5-32332bf322c7"
+  },
+  "en": {
+   "title": "Gold geometric tealight holders with glass",
+   "size": "",
+   "description": "Gold metal geometric tealight holders with a glass cup. 4 available. Price is per piece; all 4 for $280 cash."
+  },
+  "qty": 4,
+  "allPrice": 300
+ },
+ {
+  "code": "MV-115",
+  "title": "Florero grande de vidrio tipo reloj de arena",
+  "price": 130,
+  "originalPrice": 0,
+  "cashPrice": 120,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Florero alto de vidrio transparente con forma de reloj de arena y base gruesa. En buen estado.",
+  "photos": [
+   "images/mv-115-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6c04e1cf-f779-46e6-a39d-07246d422365"
+  },
+  "en": {
+   "title": "Large hourglass glass vase",
+   "size": "",
+   "description": "Tall clear glass vase in an hourglass shape with a thick base. Good condition."
+  }
+ },
+ {
+  "code": "MV-116",
+  "title": "Soporte para audífonos Lamicall blanco",
+  "price": 220,
+  "originalPrice": 0,
+  "cashPrice": 200,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Lamicall",
+  "description": "Soporte de escritorio para audífonos de diadema marca Lamicall, color blanco, con base redonda de metal. En buen estado.",
+  "photos": [
+   "images/mv-116-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-528cc070-b840-4ce0-a440-c856fce2765c"
+  },
+  "en": {
+   "title": "Lamicall headphone stand, white",
+   "size": "",
+   "description": "Lamicall desk stand for over-ear headphones, white, with a round metal base. Good condition."
+  }
+ },
+ {
+  "code": "MV-117",
+  "title": "Lámpara de esquina LED RGB con control y app WiFi (2a pieza)",
+  "price": 240,
+  "originalPrice": 530,
+  "cashPrice": 220,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Alto 150 cm",
+  "brand": "",
+  "description": "Lámpara de pie LED RGB para esquina, cambia de colores, con control remoto y app WiFi. Altura aprox. 150 cm. Tenía dos iguales: una ya se vendió y esta es la otra. Funciona perfecto.",
+  "photos": [
+   "images/mv-117-1.jpg",
+   "images/mv-10-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e5ee5601-545a-491b-a03c-ec2dc4f78384"
+  },
+  "en": {
+   "title": "RGB LED corner lamp with remote and Wi-Fi app (2nd one)",
+   "size": "150 cm tall",
+   "description": "Color-changing RGB LED corner floor lamp with remote control and Wi-Fi app. About 150 cm tall. I had two of these: one already sold and this is the other. Works perfectly."
+  }
+ },
+ {
+  "code": "MV-118",
+  "title": "Serie de luces para exterior con focos tipo vintage",
+  "price": 320,
+  "originalPrice": 0,
+  "cashPrice": 300,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Aprox. 15 m",
+  "brand": "",
+  "description": "Serie de luces de luz cálida con focos tipo vintage, para exterior. Es la que está en el barandal del balcón (aprox. 15 m). En buen estado.",
+  "photos": [
+   "images/mv-118-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b47c13e9-48f0-4c41-858f-00f4a171062d"
+  },
+  "en": {
+   "title": "Outdoor string lights with vintage-style bulbs",
+   "size": "About 15 m",
+   "description": "Warm-white outdoor string lights with vintage-style bulbs. It's the one on my balcony railing (about 15 m). Good condition."
   }
  }
 ]
