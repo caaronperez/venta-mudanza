@@ -2828,9 +2828,9 @@
  {
   "code": "MV-108",
   "title": "Cama King Size: colchón Spring Air Atlantic + box",
-  "price": 17730,
+  "price": 15640,
   "originalPrice": 27000,
-  "cashPrice": 17000,
+  "cashPrice": 15000,
   "delivery": 0,
   "category": "Recámara",
   "condition": "Buen estado",
@@ -2850,7 +2850,8 @@
    "condition": "Good condition",
    "size": "King",
    "description": "King size bed: Spring Air Atlantic mattress with memory foam and Cool Gel, box spring included. Good condition. About $27,000 new. Headboard not included."
-  }
+  },
+  "wasPrice": 17730
  },
  {
   "code": "MV-109",
