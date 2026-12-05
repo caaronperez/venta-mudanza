@@ -984,9 +984,9 @@
  {
   "code": "MV-39",
   "title": "Cafetera Nespresso Lattissima con espumador de leche",
-  "price": 2930,
+  "price": 2500,
   "originalPrice": 8990,
-  "cashPrice": 2800,
+  "cashPrice": 2390,
   "delivery": 0,
   "category": "Cocina",
   "condition": "Buen estado",
@@ -1004,7 +1004,8 @@
    "title": "Nespresso Lattissima coffee maker with milk frother",
    "description": "Gray Nespresso by De'Longhi Lattissima coffee maker with built-in milk jug for cappuccino and latte. Works perfectly, good condition. Uses Nespresso Original capsules.",
    "size": "About 18 x 33 x 27 cm"
-  }
+  },
+  "wasPrice": 2930
  },
  {
   "code": "MV-40",
@@ -2743,9 +2744,9 @@
  {
   "code": "MV-105",
   "title": "Cerradura inteligente ThorBolt X1 con Apple Home, huella y teclado",
-  "price": 2090,
+  "price": 1800,
   "originalPrice": 2384,
-  "cashPrice": 1999,
+  "cashPrice": 1720,
   "delivery": 0,
   "category": "Hogar",
   "condition": "Como nueva (2 meses de uso)",
@@ -2768,7 +2769,8 @@
    "size": "For an entry door",
    "condition": "Like new (used 2 months)",
    "description": "ThorBolt X1 smart lock with six ways to unlock: Apple Home key (tap your iPhone or Apple Watch), Siri, app, fingerprint, keypad and key. Built on Thread. Used only 2 months, comes with its box. Already works with the BeGrand door installation: it's wider and covers the cutout the door already has, so no changes are needed."
-  }
+  },
+  "wasPrice": 2090
  },
  {
   "code": "MV-106",
