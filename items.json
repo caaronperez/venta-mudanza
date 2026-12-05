@@ -2719,9 +2719,9 @@
  {
   "code": "MV-104",
   "title": "Lámpara de luna 3D con base de madera, cambia de color",
-  "price": 200,
+  "price": 100,
   "originalPrice": 0,
-  "cashPrice": 180,
+  "cashPrice": 90,
   "delivery": 0,
   "category": "Iluminación",
   "condition": "Buen estado",
@@ -2740,7 +2740,8 @@
    "size": "About 15 cm diameter",
    "condition": "Good condition",
    "description": "3D moon lamp with crater texture and a wooden stand. Rechargeable, warm, white and colored light (shown in blue in the photo). Great as a night light or decor. Good condition."
-  }
+  },
+  "wasPrice": 200
  },
  {
   "code": "MV-105",
