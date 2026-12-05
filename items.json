@@ -3562,7 +3562,7 @@
  },
  {
   "code": "MV-138",
-  "title": "Ganchos de terciopelo negros (aprox. 100)",
+  "title": "Ganchos de terciopelo negros (aprox. 95)",
   "price": 250,
   "originalPrice": 0,
   "cashPrice": 230,
@@ -3571,15 +3571,19 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Lote de aproximadamente 100 ganchos de ropa de terciopelo negro, delgados y antideslizantes. Se venden todos juntos. Fotos próximamente.",
-  "photos": [],
+  "description": "Lote de aproximadamente 95 ganchos de ropa de terciopelo negro, delgados y antideslizantes (unos 35 en un clóset y 60 en el otro). Se venden todos juntos; la ropa no se incluye.",
+  "photos": [
+   "images/mv-138-1.jpg",
+   "images/mv-138-2.jpg",
+   "images/mv-138-3.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-37417fc2-c437-478e-9bd4-7dc86749e1e7"
   },
   "en": {
-   "title": "Black velvet hangers (about 100)",
-   "description": "Lot of about 100 slim, non-slip black velvet clothes hangers, sold together. Photos coming soon.",
+   "title": "Black velvet hangers (about 95)",
+   "description": "Lot of about 95 slim, non-slip black velvet clothes hangers (about 35 in one closet and 60 in the other), sold together. Clothes not included.",
    "size": ""
   }
  },
