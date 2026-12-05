@@ -3798,5 +3798,35 @@
    "description": "Xiaomi Mi Body Composition Scale 2 with Bluetooth and app: besides weight it measures body fat, muscle mass, bone mass, water, basal metabolism, visceral fat and BMI. White tempered glass. Good condition.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-147",
+  "title": "Lámparas LED recargables magnéticas para iluminar plantas y objetos (5)",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "5 lámparas LED pequeñas recargables por USB-C, con base magnética: se ponen en el piso, en una maceta o en la pared para iluminar plantas, cuadros u objetos desde abajo (en las fotos están junto a las plantas y la fuente). Precio por lámpara; las 5 por $420 en efectivo. Solo las lámparas; la pantalla, plantas, fuente y demás objetos de las fotos no se incluyen.",
+  "photos": [
+   "images/mv-147-1.jpg",
+   "images/mv-147-2.jpg",
+   "images/mv-147-3.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-453d3820-a530-4042-9ef8-c60580a7a6b5",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a7ade8d7-da39-462d-853a-c199fdaf036a"
+  },
+  "en": {
+   "title": "Rechargeable magnetic LED accent lights (5)",
+   "description": "5 small USB-C rechargeable LED lights with a magnetic base: place them on the floor, in a pot or on the wall to uplight plants, art or objects (in the photos they're next to the plants and the fountain). Price is per light; all 5 for $420 cash. Lights only; the TV, plants, fountain and other items in the photos are not included.",
+   "size": ""
+  },
+  "qty": 5,
+  "allPrice": 450
  }
 ]
