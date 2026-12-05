@@ -103,9 +103,9 @@
  {
   "code": "MV-05",
   "title": "Pantalla LG 75\" 4K UHD Smart TV ThinQ AI (75UN8000)",
-  "price": 13040,
+  "price": 12500,
   "originalPrice": 0,
-  "cashPrice": 12500,
+  "cashPrice": 11990,
   "delivery": 0,
   "category": "Electrónica",
   "condition": "Buen estado",
@@ -125,7 +125,8 @@
    "title": "LG 75\" 4K UHD Smart TV ThinQ AI (75UN8000)",
    "description": "LG 75-inch UHD TV, model 75UN8000PUB: 4K Smart TV with webOS and ThinQ AI. Works perfectly. Includes the wall mount and the cable raceway that hides the cables running down to the console (power, ethernet, HDMI or any other device). Comes with remote and power cable; taken off the wall for pickup.",
    "size": "75 inches"
-  }
+  },
+  "wasPrice": 13040
  },
  {
   "code": "MV-06",
