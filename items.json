@@ -3439,5 +3439,28 @@
    "description": "Hair straightener. Photos coming soon.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-133",
+  "title": "Bocina Bluetooth Ultimate Ears MEGABOOM 3",
+  "price": 1500,
+  "originalPrice": 0,
+  "cashPrice": 1430,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Ultimate Ears",
+  "description": "Bocina Bluetooth portátil Ultimate Ears MEGABOOM 3: sonido de 360° con graves potentes, resistente al agua y al polvo, y flota. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-46bf0091-bde4-4ba3-b12f-77e4e2312bf6"
+  },
+  "en": {
+   "title": "Ultimate Ears MEGABOOM 3 Bluetooth speaker",
+   "description": "Ultimate Ears MEGABOOM 3 portable Bluetooth speaker: 360° sound with deep bass, waterproof, dustproof and it floats. Photos coming soon.",
+   "size": ""
+  }
  }
 ]
