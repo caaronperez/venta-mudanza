@@ -3137,5 +3137,307 @@
    "size": "65 inches",
    "description": "Samsung UN65F8000 65-inch Full HD LED 3D Smart TV. You can control it with hand gestures through its built-in camera. Works 100%. Includes the original remote and 3D glasses."
   }
+ },
+ {
+  "code": "MV-120",
+  "title": "Juego de copas para vino, champaña y martini (6 a 8)",
+  "price": 300,
+  "originalPrice": 0,
+  "cashPrice": 280,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Copas de cristal para vino, champaña y martini, entre 6 y 8 piezas. Se venden juntas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8ccd748b-4160-4bbf-9340-e87f5adb4402"
+  },
+  "en": {
+   "title": "Wine, champagne and martini glasses (6 to 8)",
+   "description": "Glass stemware for wine, champagne and martinis, 6 to 8 pieces, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-121",
+  "title": "Vajilla: 6 a 10 platos, 3 bowls medianos y 3 chicos",
+  "price": 400,
+  "originalPrice": 0,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Juego de vajilla: entre 6 y 10 platos, 3 bowls medianos y 3 bowls chicos. Se vende completo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-592bf1ac-7ae3-4489-879d-54faf4e0f18c"
+  },
+  "en": {
+   "title": "Dinnerware: 6 to 10 plates, 3 medium and 3 small bowls",
+   "description": "Dinnerware set: 6 to 10 plates, 3 medium bowls and 3 small bowls, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-122",
+  "title": "Vasos de vidrio (aprox. 5)",
+  "price": 120,
+  "originalPrice": 0,
+  "cashPrice": 110,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Juego de aproximadamente 5 vasos de vidrio. Se venden juntos. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d244d082-22c5-4a5a-8e3a-2a6b0050bcd3"
+  },
+  "en": {
+   "title": "Drinking glasses (about 5)",
+   "description": "Set of about 5 drinking glasses, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-123",
+  "title": "Batería de cocina: 2 ollas grandes, 2 ollas medianas y 2 sartenes",
+  "price": 600,
+  "originalPrice": 0,
+  "cashPrice": 570,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Batería de cocina de 6 piezas: 2 ollas grandes, 2 ollas chicas/medianas para sopa y 2 sartenes. Se vende completa. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-358be727-9020-4ef7-bde6-ebb355601bdf"
+  },
+  "en": {
+   "title": "Cookware set: 2 large pots, 2 medium pots and 2 frying pans",
+   "description": "6-piece cookware set: 2 large pots, 2 small/medium soup pots and 2 frying pans, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-124",
+  "title": "Lote grande de tuppers (30 a 50, incluye de vidrio)",
+  "price": 400,
+  "originalPrice": 0,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lote grande de recipientes tipo tupper, entre 30 y 50 piezas de varios tamaños, incluye algunos de vidrio. Se vende todo junto. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3eb2e2a1-0250-4021-a269-ffc45432c207"
+  },
+  "en": {
+   "title": "Big lot of food containers (30 to 50, some glass)",
+   "description": "Big lot of food storage containers, 30 to 50 pieces in several sizes, including some glass ones, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-125",
+  "title": "Platón grande para fruta",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Platón grande para fruta o para servir. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8f04efec-126e-485e-828e-8a1f4c503f2f"
+  },
+  "en": {
+   "title": "Large fruit / serving platter",
+   "description": "Large platter for fruit or serving. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-126",
+  "title": "Plantas de interior: 2 teléfono, 1 tipo moneda de la suerte y 1 tropical",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "4 plantas de interior: 2 teléfono (pothos), 1 tipo moneda de la suerte y 1 tropical. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a01607fd-d005-41e4-886e-26b6d8acca3c",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1d71e9d4-97cd-4c9e-97f4-7dbf7a2b73ed"
+  },
+  "en": {
+   "title": "Indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical",
+   "description": "4 indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical plant. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "size": ""
+  },
+  "qty": 4,
+  "allPrice": 350
+ },
+ {
+  "code": "MV-127",
+  "title": "Escalones curvos para gato",
+  "price": 250,
+  "originalPrice": 0,
+  "cashPrice": 230,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Escalera/escalones redondeados para gato. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2f561e2b-055b-4720-9dc8-1fbd1f6f88d2"
+  },
+  "en": {
+   "title": "Curved cat steps",
+   "description": "Rounded steps for cats. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-128",
+  "title": "Rodilleras para ciclismo",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 40,
+  "delivery": 0,
+  "category": "Movilidad",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Rodilleras de protección para andar en bici. Casi regaladas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-182f1333-b35a-48ac-8bee-51884ade15f6"
+  },
+  "en": {
+   "title": "Cycling knee pads",
+   "description": "Protective knee pads for cycling. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-129",
+  "title": "Repisas esquineras colgantes IKEA para regadera",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 40,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Repisas/canastillas esquineras IKEA para colgar en la regadera, para shampoo y jabón. Casi regaladas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-276309ce-9990-446b-a27b-71c189b00e67"
+  },
+  "en": {
+   "title": "IKEA hanging corner shower caddies",
+   "description": "IKEA hanging corner caddies for the shower, for shampoo and soap. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-130",
+  "title": "Toallero",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 40,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Toallero. Casi regalado. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-df0fcb48-b9e5-4f8b-837e-ed282c79163b"
+  },
+  "en": {
+   "title": "Towel holder",
+   "description": "Towel holder. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-131",
+  "title": "Secadora de pelo",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Secadora de pelo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fb27e1ee-96de-436d-af50-2661d9cc3037"
+  },
+  "en": {
+   "title": "Hair dryer",
+   "description": "Hair dryer. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-132",
+  "title": "Plancha para el cabello (alaciadora)",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Plancha alaciadora para el cabello. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-240a93ee-5366-430f-9e86-ffc19c945e81"
+  },
+  "en": {
+   "title": "Hair straightener",
+   "description": "Hair straightener. Photos coming soon.",
+   "size": ""
+  }
  }
 ]
