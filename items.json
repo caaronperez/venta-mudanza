@@ -194,7 +194,7 @@
   "photos": [
    "images/mv-08-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-dc85a576-74fa-456a-a116-0b10456b6e29"
   },
