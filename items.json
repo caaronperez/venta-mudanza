@@ -3589,7 +3589,7 @@
  },
  {
   "code": "MV-139",
-  "title": "Ganchos de plástico blancos (aprox. 20)",
+  "title": "Ganchos de plástico blancos (aprox. 30)",
   "price": 50,
   "originalPrice": 0,
   "cashPrice": 40,
@@ -3598,15 +3598,17 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Lote de aproximadamente 20 ganchos de ropa de plástico blanco. Se venden juntos. Casi regalados. Fotos próximamente.",
-  "photos": [],
+  "description": "Lote de aproximadamente 30 ganchos de ropa de plástico blanco (y uno amarillo). Se venden todos juntos; la ropa no se incluye. Casi regalados.",
+  "photos": [
+   "images/mv-139-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d3920c6b-3d02-41bd-9ecb-fc918974130a"
   },
   "en": {
-   "title": "White plastic hangers (about 20)",
-   "description": "Lot of about 20 white plastic clothes hangers, sold together. Almost free. Photos coming soon.",
+   "title": "White plastic hangers (about 30)",
+   "description": "Lot of about 30 white plastic clothes hangers (plus one yellow one), sold together. Clothes not included. Almost free.",
    "size": ""
   }
  },
