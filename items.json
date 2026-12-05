@@ -3104,5 +3104,30 @@
    "size": "About 15 m",
    "description": "Warm-white outdoor string lights with vintage-style bulbs. It's the one on my balcony railing (about 15 m). Good condition."
   }
+ },
+ {
+  "code": "MV-119",
+  "title": "Pantalla Samsung 65\" Smart TV 3D con control por gestos (UN65F8000)",
+  "price": 4700,
+  "originalPrice": 0,
+  "cashPrice": 4500,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Funciona al 100%",
+  "size": "65 pulgadas",
+  "brand": "Samsung",
+  "description": "Pantalla Samsung UN65F8000 de 65 pulgadas, LED Full HD con 3D y Smart TV. Se controla con movimientos de la mano (gestos) gracias a su cámara integrada. Funciona al 100%. Incluye el control remoto original y lentes 3D.",
+  "photos": [
+   "images/mv-119-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-224816f8-6b9e-4c71-be6a-885dcb88e1d5"
+  },
+  "en": {
+   "title": "Samsung 65\" 3D Smart TV with gesture control (UN65F8000)",
+   "size": "65 inches",
+   "description": "Samsung UN65F8000 65-inch Full HD LED 3D Smart TV. You can control it with hand gestures through its built-in camera. Works 100%. Includes the original remote and 3D glasses."
+  }
  }
 ]
