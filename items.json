@@ -3650,7 +3650,7 @@
  },
  {
   "code": "MV-141",
-  "title": "Plantas decorativas (4)",
+  "title": "Plantas artificiales decorativas con maceta (4)",
   "price": 100,
   "originalPrice": 0,
   "cashPrice": 90,
@@ -3659,16 +3659,19 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "4 plantas decorativas. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
-  "photos": [],
+  "description": "4 plantas artificiales decorativas, cada una con su maceta (por ejemplo lavanda en maceta dorada y suculenta en maceta de cemento gris). No necesitan agua ni luz. Precio por planta; las 4 por $330 en efectivo. Solo la planta con su maceta; los demás objetos de las fotos no se incluyen.",
+  "photos": [
+   "images/mv-141-1.jpg",
+   "images/mv-141-2.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-23a766ef-21c8-41c5-8d51-fd57b64ff6d1",
    "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8bc7fd6e-64db-4945-bf64-a02ce39a7cd4"
   },
   "en": {
-   "title": "Decorative plants (4)",
-   "description": "4 decorative plants. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "title": "Artificial decorative plants with pots (4)",
+   "description": "4 artificial decorative plants, each with its pot (e.g. lavender in a gold pot and a succulent in a gray cement pot). No water or light needed. Price is per plant; all 4 for $330 cash. Plant and pot only; other items in the photos are not included.",
    "size": ""
   },
   "qty": 4,
