@@ -1871,9 +1871,9 @@
  {
   "code": "MV-74",
   "title": "Cajonera angosta MU:4LIFE 4 cajones gris",
-  "price": 370,
+  "price": 150,
   "originalPrice": 1099,
-  "cashPrice": 350,
+  "cashPrice": 130,
   "delivery": 0,
   "category": "Organización",
   "condition": "Buen estado",
@@ -1891,7 +1891,8 @@
    "title": "MU:4LIFE narrow 4-drawer organizer, gray",
    "description": "Narrow MU:4LIFE organizer with 4 light gray fabric drawers and a white metal frame, about 20 x 48 x 75 cm. Great for bathrooms or tight spaces. Good condition.",
    "size": "20 x 48 x 75 cm"
-  }
+  },
+  "wasPrice": 370
  },
  {
   "code": "MV-75",
