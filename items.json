@@ -3626,5 +3626,31 @@
    "description": "IKEA jewelry organizer for earrings, necklaces and rings. Photos coming soon.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-141",
+  "title": "Plantas decorativas (4)",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "4 plantas decorativas. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-23a766ef-21c8-41c5-8d51-fd57b64ff6d1",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8bc7fd6e-64db-4945-bf64-a02ce39a7cd4"
+  },
+  "en": {
+   "title": "Decorative plants (4)",
+   "description": "4 decorative plants. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "size": ""
+  },
+  "qty": 4,
+  "allPrice": 350
  }
 ]
