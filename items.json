@@ -865,7 +865,7 @@
    "images/mv-34-1.jpg",
    "images/mv-34-2.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9e0058d9-0592-442c-a1f8-972044a73209",
    "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d14a8c98-8d4b-40c1-b637-8b235fd00673"
@@ -877,7 +877,8 @@
   },
   "qty": 4,
   "allPrice": 1280,
-  "wasPrice": 430
+  "wasPrice": 430,
+  "lockPay": true
  },
  {
   "code": "MV-35",
@@ -1480,7 +1481,7 @@
   "photos": [
    "images/mv-58-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1943af16-1a90-44e9-b19a-5ae78c3bae23"
   },
@@ -1488,7 +1489,8 @@
    "title": "Pair of gold wall mirrors with candle holders",
    "description": "Pair of gold wall sconces with arched mirrors and glass candle holders. Decorative and in good condition; sold together.",
    "size": "About 20 x 40 cm each"
-  }
+  },
+  "lockPay": true
  },
  {
   "code": "MV-59",
