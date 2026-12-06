@@ -3154,7 +3154,9 @@
   "size": "",
   "brand": "",
   "description": "Copas de cristal para vino, champaña y martini, entre 6 y 8 piezas. Se venden juntas. Fotos próximamente.",
-  "photos": [],
+  "photos": [
+   "images/mv-120-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8ccd748b-4160-4bbf-9340-e87f5adb4402"
@@ -3177,7 +3179,9 @@
   "size": "",
   "brand": "",
   "description": "Juego de vajilla: entre 6 y 10 platos, 3 bowls medianos y 3 bowls chicos. Se vende completo. Fotos próximamente.",
-  "photos": [],
+  "photos": [
+   "images/mv-121-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-592bf1ac-7ae3-4489-879d-54faf4e0f18c"
@@ -3223,7 +3227,9 @@
   "size": "",
   "brand": "",
   "description": "Batería de cocina de 6 piezas: 2 ollas grandes, 2 ollas chicas/medianas para sopa y 2 sartenes. Se vende completa. Fotos próximamente.",
-  "photos": [],
+  "photos": [
+   "images/mv-123-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-358be727-9020-4ef7-bde6-ebb355601bdf"
@@ -3246,7 +3252,9 @@
   "size": "",
   "brand": "",
   "description": "Lote grande de recipientes tipo tupper, entre 30 y 50 piezas de varios tamaños, incluye algunos de vidrio. Se vende todo junto. Fotos próximamente.",
-  "photos": [],
+  "photos": [
+   "images/mv-124-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3eb2e2a1-0250-4021-a269-ffc45432c207"
@@ -3269,7 +3277,9 @@
   "size": "",
   "brand": "",
   "description": "Platón grande para fruta o para servir. Fotos próximamente.",
-  "photos": [],
+  "photos": [
+   "images/mv-125-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8f04efec-126e-485e-828e-8a1f4c503f2f"
