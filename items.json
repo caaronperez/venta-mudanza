@@ -3317,25 +3317,28 @@
  },
  {
   "code": "MV-129",
-  "title": "Repisas esquineras colgantes IKEA para regadera",
+  "title": "Repisas esquineras IKEA para regadera con ventosas TISKEN (nuevas)",
   "price": 50,
   "originalPrice": 0,
   "cashPrice": 40,
   "delivery": 0,
   "category": "Hogar",
-  "condition": "Buen estado",
+  "condition": "Nuevo",
   "size": "",
   "brand": "",
-  "description": "Repisas/canastillas esquineras IKEA para colgar en la regadera, para shampoo y jabón. Casi regaladas. Fotos próximamente.",
-  "photos": [],
+  "description": "Repisas/canastillas esquineras IKEA para la regadera, para shampoo y jabón, nuevas. Incluyen las ventosas IKEA TISKEN en su empaque, así que no hay que taladrar. Casi regaladas.",
+  "photos": [
+   "images/mv-129-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-276309ce-9990-446b-a27b-71c189b00e67"
   },
   "en": {
-   "title": "IKEA hanging corner shower caddies",
-   "description": "IKEA hanging corner caddies for the shower, for shampoo and soap. Almost free. Photos coming soon.",
-   "size": ""
+   "title": "IKEA corner shower caddies with TISKEN suction cups (new)",
+   "description": "New IKEA corner shower caddies for shampoo and soap. They come with IKEA TISKEN suction cups still in the package, so no drilling needed. Almost free.",
+   "size": "",
+   "condition": "New"
   }
  },
  {
@@ -3365,7 +3368,7 @@
  },
  {
   "code": "MV-131",
-  "title": "Secadora de pelo",
+  "title": "Cepillo secador de pelo InfinitiPro by Conair The Knot Dr.",
   "price": 100,
   "originalPrice": 0,
   "cashPrice": 90,
@@ -3373,22 +3376,24 @@
   "category": "Hogar",
   "condition": "Buen estado",
   "size": "",
-  "brand": "",
-  "description": "Secadora de pelo. Fotos próximamente.",
-  "photos": [],
+  "brand": "Conair",
+  "description": "Cepillo secador (secadora y cepillo en uno) InfinitiPro by Conair The Knot Dr., seca y desenreda al mismo tiempo. Tiene botón de aire frío. Funciona bien.",
+  "photos": [
+   "images/mv-131-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fb27e1ee-96de-436d-af50-2661d9cc3037"
   },
   "en": {
-   "title": "Hair dryer",
-   "description": "Hair dryer. Photos coming soon.",
+   "title": "InfinitiPro by Conair The Knot Dr. hot air brush dryer",
+   "description": "InfinitiPro by Conair The Knot Dr. hot air brush (dryer and brush in one): dries and detangles at the same time. Has a cool-shot button. Works well.",
    "size": ""
   }
  },
  {
   "code": "MV-132",
-  "title": "Plancha para el cabello (alaciadora)",
+  "title": "Plancha alaciadora para el cabello Conair",
   "price": 100,
   "originalPrice": 0,
   "cashPrice": 90,
@@ -3396,16 +3401,18 @@
   "category": "Hogar",
   "condition": "Buen estado",
   "size": "",
-  "brand": "",
-  "description": "Plancha alaciadora para el cabello. Fotos próximamente.",
-  "photos": [],
+  "brand": "Conair",
+  "description": "Plancha alaciadora Conair color blanco, 5 temperaturas (de 130 a 210 °C), con seguro para guardarla cerrada. Funciona bien.",
+  "photos": [
+   "images/mv-132-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-240a93ee-5366-430f-9e86-ffc19c945e81"
   },
   "en": {
-   "title": "Hair straightener",
-   "description": "Hair straightener. Photos coming soon.",
+   "title": "Conair hair straightener (flat iron)",
+   "description": "White Conair flat iron, 5 heat settings (266–410 °F / 130–210 °C), with a lock to store it closed. Works well.",
    "size": ""
   }
  },
@@ -4022,6 +4029,84 @@
    "title": "Gold cordless rechargeable table lamp",
    "description": "Gold cordless rechargeable mushroom-style table lamp with warm LED light; great for a coffee table, nightstand or terrace. Lamp only; the chrome tray and reed diffuser in the photo are not included.",
    "size": ""
+  }
+ },
+ {
+  "code": "MV-158",
+  "title": "Frascos de vidrio IKEA con tapa de corcho y charola de corcho (juego)",
+  "price": 170,
+  "originalPrice": 0,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "4 frascos de distintos tamaños + charola",
+  "brand": "IKEA",
+  "description": "Juego IKEA de 4 frascos de vidrio con tapa de corcho y su charola de corcho. Sirven para baño (algodón, cotonetes, ligas) o para la cocina. En buen estado. Se vende todo junto.",
+  "photos": [
+   "images/mv-158-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-f3ca4539-ac24-4118-b9c6-640f120d4c45"
+  },
+  "en": {
+   "title": "IKEA glass jars with cork lids and cork tray (set)",
+   "size": "4 jars in different sizes + tray",
+   "condition": "Good condition",
+   "description": "IKEA set of 4 glass jars with cork lids and their cork tray. Good for the bathroom (cotton, swabs, hair ties) or the kitchen. Good condition. Sold together."
+  }
+ },
+ {
+  "code": "MV-159",
+  "title": "Jabonera de rejilla negra para regadera",
+  "price": 60,
+  "originalPrice": 0,
+  "cashPrice": 50,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Jabonera/canastilla de rejilla metálica negra mate para pared de regadera. Incluye sus taquetes y tornillos.",
+  "photos": [
+   "images/mv-159-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-998a86e5-1cdd-42d9-b1ce-29ccf853f606"
+  },
+  "en": {
+   "title": "Black wire soap holder for the shower",
+   "size": "",
+   "condition": "Good condition",
+   "description": "Matte black metal wire soap basket for the shower wall. Comes with its wall plugs and screws."
+  }
+ },
+ {
+  "code": "MV-160",
+  "title": "Porta toalla de aro cromado Bath Styles (nuevo)",
+  "price": 90,
+  "originalPrice": 0,
+  "cashPrice": 80,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Nuevo",
+  "size": "Aro de aprox. 18 cm",
+  "brand": "Bath Styles",
+  "description": "Porta toalla de aro cromado Bath Styles (H.U.T), nuevo en su empaque, sin abrir. Para atornillar a la pared del baño.",
+  "photos": [
+   "images/mv-160-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e7d0e697-269e-4d97-8794-e6b9172863d6"
+  },
+  "en": {
+   "title": "Bath Styles chrome towel ring (new)",
+   "size": "Ring about 18 cm",
+   "condition": "New",
+   "description": "Bath Styles (H.U.T) chrome towel ring, new and unopened in its package. Screws to the bathroom wall."
   }
  }
 ]
