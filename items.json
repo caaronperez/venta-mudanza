@@ -3872,5 +3872,30 @@
    "description": "Live tropical indoor plant. Photos coming soon.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-151",
+  "title": "Set de 3 candelabros dorados con velas LED",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Set de 3 candelabros altos de metal dorado, delgados y con base redonda, para vela larga. Incluye las 3 velas LED de baterías con flama que parpadea (sin fuego). Se vende el set completo. Solo los candelabros y velas; lo demás de la foto no se incluye.",
+  "photos": [
+   "images/mv-151-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4faa3be9-738c-4654-9297-bc0c6167e521"
+  },
+  "en": {
+   "title": "Set of 3 gold candle holders with LED candles",
+   "description": "Set of 3 tall, slim gold metal taper candle holders with round bases. Includes the 3 battery LED taper candles with a flickering flame (no fire). Sold as a set. Candle holders and candles only; other items in the photo are not included.",
+   "size": ""
+  }
  }
 ]
