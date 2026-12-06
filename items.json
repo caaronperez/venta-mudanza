@@ -3898,5 +3898,105 @@
    "description": "Set of 3 tall, slim gold metal taper candle holders with round bases. Includes the 3 battery LED taper candles with a flickering flame (no fire). Sold as a set. Candle holders and candles only; other items in the photo are not included.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-152",
+  "title": "Vaporizador de ropa de mano T-fal Pure Pop con bolsa",
+  "price": 400,
+  "originalPrice": 0,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "T-fal",
+  "description": "Vaporizador/plancha de vapor de mano T-fal Pure Pop color azul, para quitar arrugas sin tabla de planchar. Incluye su bolsa para guardarlo. En buen estado.",
+  "photos": [
+   "images/mv-152-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6f4439bf-61fb-4c31-b905-fe81b6a493a4"
+  },
+  "en": {
+   "title": "T-fal Pure Pop handheld garment steamer with bag",
+   "description": "Blue T-fal Pure Pop handheld garment steamer, removes wrinkles without an ironing board. Comes with its storage bag. Good condition.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-153",
+  "title": "Arreglo de flores artificiales color crema con florero blanco",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Arreglo de flores artificiales color crema con follaje verde, en florero alto blanco con relieve en espiral. Se vende junto (flores y florero).",
+  "photos": [
+   "images/mv-153-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6cd5cef7-9c67-4ab2-ade8-236dfcfc08f5"
+  },
+  "en": {
+   "title": "Cream artificial flower arrangement with white vase",
+   "description": "Cream artificial flower arrangement with green foliage in a tall white swirl-textured vase. Sold together (flowers and vase).",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-154",
+  "title": "Set decorativo: charola de barro, bonsái, candelabro con vela y bote azul",
+  "price": 350,
+  "originalPrice": 0,
+  "cashPrice": 330,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Set decorativo completo: charola redonda de barro, mini bonsái en maceta roja con piedritas, candelabro plateado martillado con su vela y bote azul con tapa. Se vende todo junto. El difusor de aroma no se incluye.",
+  "photos": [
+   "images/mv-154-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fc679b71-f520-498a-a25c-5e643c204f0a"
+  },
+  "en": {
+   "title": "Decor set: clay tray, bonsai, candle holder with candle and blue jar",
+   "description": "Complete decor set: round clay tray, mini bonsai in a red pot with pebbles, hammered silver candle holder with its candle, and a blue lidded jar. Sold all together. The reed diffuser is not included.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-155",
+  "title": "Espejo rectangular de mesa con base negra",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Espejo rectangular sin marco con base negra que lo sostiene de pie, para tocador, escritorio o repisa. En buen estado.",
+  "photos": [
+   "images/mv-155-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c99236cd-5a73-46fa-8851-ead3192fb91f"
+  },
+  "en": {
+   "title": "Rectangular tabletop mirror with black stand",
+   "description": "Frameless rectangular mirror with a black base that holds it upright, for a vanity, desk or shelf. Good condition.",
+   "size": ""
+  }
  }
 ]
