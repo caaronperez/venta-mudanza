@@ -1522,9 +1522,9 @@
  {
   "code": "MV-60",
   "title": "Consola recibidor industrial patas X negras",
-  "price": 740,
+  "price": 500,
   "originalPrice": 1350,
-  "cashPrice": 700,
+  "cashPrice": 470,
   "delivery": 0,
   "category": "Muebles",
   "condition": "Buen estado",
@@ -1542,7 +1542,8 @@
    "title": "Industrial entryway console with black X legs",
    "description": "Industrial-style console table with black metal X legs and a dark wood top, about 70 x 35 cm. Great for an entryway; good condition.",
    "size": "About 70 x 35 x 75 cm"
-  }
+  },
+  "wasPrice": 740
  },
  {
   "code": "MV-61",
@@ -2557,33 +2558,6 @@
   }
  },
  {
-  "code": "MV-98",
-  "title": "Juego Torre de Beber (Novelty)",
-  "price": 220,
-  "originalPrice": 0,
-  "cashPrice": 200,
-  "delivery": 0,
-  "category": "Juegos",
-  "condition": "Buen estado",
-  "size": "Caja estándar",
-  "brand": "Novelty",
-  "description": "Juego para fiestas Torre de Beber de Novelty: torre de bloques con retos para tomar. En su caja, buen estado. También vendo UNO Party!, Mejor/Peor Amig@, Exploding Kittens Party Pack y Cards Against Humanity.",
-  "photos": [
-   "images/mv-98-1.jpg",
-   "images/mv-98-2.jpg"
-  ],
-  "status": "disponible",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ada3699d-7a08-4bc1-b856-bd9b67e19e84"
-  },
-  "en": {
-   "title": "Torre de Beber drinking tower game (Novelty)",
-   "size": "Standard box",
-   "condition": "Good condition",
-   "description": "Torre de Beber party game by Novelty: a block tower with drinking challenges (Spanish edition). In its box, good condition. I'm also selling UNO Party!, Mejor/Peor Amig@, Exploding Kittens Party Pack and Cards Against Humanity."
-  }
- },
- {
   "code": "MV-99",
   "title": "Juego de cartas UNO Party! (Mattel)",
   "price": 200,
@@ -2608,33 +2582,6 @@
    "size": "For 6 to 16 players",
    "condition": "Good condition, tape on the box",
    "description": "UNO Party! by Mattel, the big-group version (6 to 16 players). Cards in good condition; the box has a piece of tape on it. I'm also selling Torre de Beber, Mejor/Peor Amig@, Exploding Kittens Party Pack and Cards Against Humanity."
-  }
- },
- {
-  "code": "MV-100",
-  "title": "Juego Mejor/Peor Amig@ (Novelty)",
-  "price": 220,
-  "originalPrice": 0,
-  "cashPrice": 200,
-  "delivery": 0,
-  "category": "Juegos",
-  "condition": "Buen estado",
-  "size": "Caja estándar",
-  "brand": "Novelty",
-  "description": "Juego de preguntas Mejor/Peor Amig@ de Novelty: verdades incómodas y suposiciones atrevidas para descubrir qué tanto se conocen. En su caja, buen estado. También vendo Torre de Beber, UNO Party!, Exploding Kittens Party Pack y Cards Against Humanity.",
-  "photos": [
-   "images/mv-100-1.jpg",
-   "images/mv-100-2.jpg"
-  ],
-  "status": "disponible",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-505ac421-cb35-4749-967e-b238ec50f6ab"
-  },
-  "en": {
-   "title": "Mejor/Peor Amig@ party game (Novelty)",
-   "size": "Standard box",
-   "condition": "Good condition",
-   "description": "Mejor/Peor Amig@ (best/worst friend) question game by Novelty, Spanish edition: awkward truths and bold guesses to find out how well you know each other. In its box, good condition. I'm also selling Torre de Beber, UNO Party!, Exploding Kittens Party Pack and Cards Against Humanity."
   }
  },
  {
@@ -3292,29 +3239,33 @@
  },
  {
   "code": "MV-126",
-  "title": "Plantas de interior: 2 teléfono, 1 tipo moneda de la suerte y 1 tropical",
-  "price": 100,
+  "title": "Plantas teléfono (pothos) con maceta y base (3)",
+  "price": 120,
   "originalPrice": 0,
-  "cashPrice": 90,
+  "cashPrice": 110,
   "delivery": 0,
   "category": "Decoración",
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "4 plantas de interior: 2 teléfono (pothos), 1 tipo moneda de la suerte y 1 tropical. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
-  "photos": [],
+  "description": "3 plantas teléfono (pothos) naturales, cada una con su maceta: una negra con gris en base de madera, una blanca de cerámica con puntitos y una blanca geométrica en base alta de madera. Se incluyen las macetas y las bases; las repisas de cuerda y los demás objetos de las fotos no. Las 3 por $280 en efectivo, o $110 c/u.",
+  "photos": [
+   "images/mv-126-1.jpg",
+   "images/mv-126-2.jpg",
+   "images/mv-126-3.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a01607fd-d005-41e4-886e-26b6d8acca3c",
    "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1d71e9d4-97cd-4c9e-97f4-7dbf7a2b73ed"
   },
   "en": {
-   "title": "Indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical",
-   "description": "4 indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical plant. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "title": "Pothos plants with pots and stands (3)",
+   "description": "3 live pothos plants, each with its pot: a black-and-gray pot on a wooden stand, a white dotted ceramic pot, and a white geometric pot on a tall wooden stand. Pots and stands included; the rope shelves and other items in the photos are not. All 3 for $280 cash, or $110 each.",
    "size": ""
   },
-  "qty": 4,
-  "allPrice": 350
+  "qty": 3,
+  "allPrice": 300
  },
  {
   "code": "MV-127",
@@ -3871,6 +3822,55 @@
    "size": "Foldable, fits in a backpack",
    "condition": "Good condition",
    "description": "3-axis phone gimbal (stabilizer) by hohem. Keeps the phone level and removes shake when you record video, as the video shows. Foldable, rechargeable, with control buttons on the handle and a tripod so it stands on a table. Works well. Phone not included."
+  }
+ },
+ {
+  "code": "MV-149",
+  "title": "Planta peperomia (planta de la moneda) con maceta blanca",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Peperomia natural, conocida como planta de la moneda o del dinero, de hojas redondas y brillantes, con su maceta blanca de cerámica texturizada. Fácil de cuidar. Solo la planta con su maceta; lo demás de las fotos no se incluye.",
+  "photos": [
+   "images/mv-149-1.jpg",
+   "images/mv-149-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b2992917-8e9b-4e94-87a8-d4bccceeb994"
+  },
+  "en": {
+   "title": "Peperomia (coin / money plant) with white pot",
+   "description": "Live peperomia, known as the coin or money plant, with round glossy leaves, in its white textured ceramic pot. Easy care. Plant and pot only; other items in the photos are not included.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-150",
+  "title": "Planta tropical de interior",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Planta tropical de interior natural. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-0e1ab7c1-26bd-4dae-96cb-cffb37c7b972"
+  },
+  "en": {
+   "title": "Tropical indoor plant",
+   "description": "Live tropical indoor plant. Photos coming soon.",
+   "size": ""
   }
  }
 ]
