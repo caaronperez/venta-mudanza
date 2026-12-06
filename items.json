@@ -3153,7 +3153,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Copas de cristal para vino, champaña y martini, entre 6 y 8 piezas. Se venden juntas. Fotos próximamente.",
+  "description": "Copas de cristal para vino, champaña y martini, entre 6 y 8 piezas. Se venden juntas.",
   "photos": [
    "images/mv-120-1.jpg"
   ],
@@ -3163,7 +3163,7 @@
   },
   "en": {
    "title": "Wine, champagne and martini glasses (6 to 8)",
-   "description": "Glass stemware for wine, champagne and martinis, 6 to 8 pieces, sold together. Photos coming soon.",
+   "description": "Glass stemware for wine, champagne and martinis, 6 to 8 pieces, sold together.",
    "size": ""
   }
  },
@@ -3178,7 +3178,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Juego de vajilla: entre 6 y 10 platos, 3 bowls medianos y 3 bowls chicos. Se vende completo. Fotos próximamente.",
+  "description": "Juego de vajilla: entre 6 y 10 platos, 3 bowls medianos y 3 bowls chicos. Se vende completo.",
   "photos": [
    "images/mv-121-1.jpg"
   ],
@@ -3188,7 +3188,7 @@
   },
   "en": {
    "title": "Dinnerware: 6 to 10 plates, 3 medium and 3 small bowls",
-   "description": "Dinnerware set: 6 to 10 plates, 3 medium bowls and 3 small bowls, sold together. Photos coming soon.",
+   "description": "Dinnerware set: 6 to 10 plates, 3 medium bowls and 3 small bowls, sold together.",
    "size": ""
   }
  },
@@ -3226,7 +3226,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Batería de cocina de 6 piezas: 2 ollas grandes, 2 ollas chicas/medianas para sopa y 2 sartenes. Se vende completa. Fotos próximamente.",
+  "description": "Batería de cocina de 6 piezas: 2 ollas grandes, 2 ollas chicas/medianas para sopa y 2 sartenes. Se vende completa.",
   "photos": [
    "images/mv-123-1.jpg"
   ],
@@ -3236,7 +3236,7 @@
   },
   "en": {
    "title": "Cookware set: 2 large pots, 2 medium pots and 2 frying pans",
-   "description": "6-piece cookware set: 2 large pots, 2 small/medium soup pots and 2 frying pans, sold together. Photos coming soon.",
+   "description": "6-piece cookware set: 2 large pots, 2 small/medium soup pots and 2 frying pans, sold together.",
    "size": ""
   }
  },
@@ -3251,7 +3251,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Lote grande de recipientes tipo tupper, entre 30 y 50 piezas de varios tamaños, incluye algunos de vidrio. Se vende todo junto. Fotos próximamente.",
+  "description": "Lote grande de recipientes tipo tupper, entre 30 y 50 piezas de varios tamaños, incluye algunos de vidrio. Se vende todo junto.",
   "photos": [
    "images/mv-124-1.jpg"
   ],
@@ -3261,7 +3261,7 @@
   },
   "en": {
    "title": "Big lot of food containers (30 to 50, some glass)",
-   "description": "Big lot of food storage containers, 30 to 50 pieces in several sizes, including some glass ones, sold together. Photos coming soon.",
+   "description": "Big lot of food storage containers, 30 to 50 pieces in several sizes, including some glass ones, sold together.",
    "size": ""
   }
  },
@@ -3276,7 +3276,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Platón grande para fruta o para servir. Fotos próximamente.",
+  "description": "Platón grande para fruta o para servir.",
   "photos": [
    "images/mv-125-1.jpg"
   ],
@@ -3286,7 +3286,7 @@
   },
   "en": {
    "title": "Large fruit / serving platter",
-   "description": "Large platter for fruit or serving. Photos coming soon.",
+   "description": "Large platter for fruit or serving.",
    "size": ""
   }
  },
@@ -3844,5 +3844,33 @@
   },
   "qty": 5,
   "allPrice": 450
+ },
+ {
+  "code": "MV-148",
+  "title": "Estabilizador gimbal hohem para celular, 3 ejes, con tripié",
+  "price": 790,
+  "originalPrice": 0,
+  "cashPrice": 750,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "Plegable, cabe en una mochila",
+  "brand": "hohem",
+  "description": "Estabilizador (gimbal) de 3 ejes para celular marca hohem. Mantiene el teléfono nivelado y quita la vibración al grabar video, como se ve en el video. Plegable, recargable, con botones de control en el mango y tripié para dejarlo parado sobre la mesa. Funciona bien. El teléfono no está incluido.",
+  "video": "images/mv-148-v.mp4",
+  "poster": "images/mv-148-v.jpg",
+  "photos": [
+   "images/mv-148-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-81cda069-87dc-402c-8c5e-eb5e09f379e9"
+  },
+  "en": {
+   "title": "hohem phone gimbal stabilizer, 3-axis, with tripod",
+   "size": "Foldable, fits in a backpack",
+   "condition": "Good condition",
+   "description": "3-axis phone gimbal (stabilizer) by hohem. Keeps the phone level and removes shake when you record video, as the video shows. Foldable, rechargeable, with control buttons on the handle and a tripod so it stands on a table. Works well. Phone not included."
+  }
  }
 ]

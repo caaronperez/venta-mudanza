@@ -222,6 +222,11 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .thumbs button { flex: none; width: 128px; height: 112px; border-radius: 12px; overflow: hidden; border: 2px solid transparent; padding: 0; cursor: pointer; background: var(--sage); }
 .thumbs button[aria-current="true"] { border-color: var(--green); }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.thumbs button { position: relative; }
+.thumbs .vtag { position: absolute; left: 6px; bottom: 6px; background: rgba(0,0,0,.62); color: #fff; border-radius: 999px; padding: 2px 8px; font-size: 11px; line-height: 1.4; }
+.gallery .main video { width: 100%; height: 100%; object-fit: contain; position: absolute; inset: 0; }
+.card .ph video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card.is-sold .ph video { filter: grayscale(1); opacity: .55; }
 .info { padding: 26px 28px 24px; display: grid; gap: 14px; align-content: start; overflow-y: auto; max-height: calc(100dvh - 24px); }
 .gallery { max-height: calc(100dvh - 24px); }
 .info-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
@@ -626,6 +631,15 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   function money(n) { return "$" + Math.round(Number(n) || 0).toLocaleString("es-MX"); }
   function safeUrl(u) { return typeof u === "string" && /^https:\/\//.test(u) ? u : null; }
   function safePhoto(p) { return typeof p === "string" && /^images\/[\w.\-\/]+$/.test(p) ? ROOT + p : typeof p === "string" && /^https:\/\//.test(p) ? p : null; }
+  // Item video (items.json "video": "images/mv-xx-v.mp4", "poster": its first frame): plays on its own, muted, looping, as the main media.
+  function safeVideo(p) { return typeof p === "string" && /^images\/[\w.\-\/]+\.mp4$/.test(p) ? ROOT + p : null; }
+  function posterOf(it) { return safePhoto(it.poster) || (it.photos || []).map(safePhoto).filter(Boolean)[0] || null; }
+  function vid(src, poster) {
+    var v = h("video", { src: src, poster: poster, autoplay: true, muted: true, loop: true, playsinline: true, "webkit-playsinline": true, preload: "auto", disablepictureinpicture: true, "aria-hidden": "true" });
+    v.muted = true; v.defaultMuted = true;
+    var p = v.play && v.play(); if (p && p.catch) p.catch(function () {});
+    return v;
+  }
   function waLink(text) {
     var n = String(CONFIG.whatsapp || "").replace(/\D/g, "");
     return n ? "https://wa.me/" + n + "?text=" + encodeURIComponent(text) : CONFIG.whatsappFallback;
@@ -702,9 +716,9 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     list.forEach(function (it) {
       var sold = it.status === "vendido", held = isHeld(it) || it.status === "oferta";
       var useBbva = safeUrl((it.links || {}).bbva) && !safeUrl((it.links || {}).pickup);
-      var pic = (it.photos || []).map(safePhoto).filter(Boolean)[0];
+      var pic = (it.photos || []).map(safePhoto).filter(Boolean)[0], vsrc = safeVideo(it.video);
       var ph = h("div", { class: "ph" }, [
-        pic ? h("img", { src: pic, alt: tr(it, "title"), loading: "lazy" }) : h("div", { class: "noimg", text: t("soon") }),
+        vsrc ? vid(vsrc, posterOf(it)) : pic ? h("img", { src: pic, alt: tr(it, "title"), loading: "lazy" }) : h("div", { class: "noimg", text: t("soon") }),
         sold ? h("span", { class: "badge sold", text: t("sold") }) : held ? h("span", { class: "badge", text: heldLabel(it) }) : wasLine(it) ? h("span", { class: "badge deal", text: t("deal") }) : null,
         sold || useBbva ? null : h("span", { class: "msi-tag" }, [h("img", { src: ROOT + "brand/mp-logo.svg", alt: "Mercado Pago" }), h("span", { text: t("msiTag") })])
       ]);
@@ -768,19 +782,24 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   // ---- Modal ----
   var modal = document.getElementById("modal"), current = null, idx = 0;
   function showPhoto(i) {
-    var pics = (current.photos || []).map(safePhoto).filter(Boolean);
+    var vsrc = safeVideo(current.video), poster = posterOf(current);
+    var pics = (vsrc ? [vsrc] : []).concat((current.photos || []).map(safePhoto).filter(Boolean));
     var main = document.getElementById("m-main"), th = document.getElementById("m-thumbs");
     main.replaceChildren(); th.replaceChildren();
     if (!pics.length) { main.appendChild(h("div", { class: "noimg", style: "position:absolute;inset:0", text: t("soon") })); return; }
     idx = (i + pics.length) % pics.length;
     var alt = t("photo", { t: tr(current, "title"), i: idx + 1, n: pics.length }), src = pics[idx];
-    main.appendChild(h("img", { src: src, alt: alt, onclick: function () { zOpen(src, alt); } }));
-    main.appendChild(h("button", { class: "zhint", type: "button", text: t("zoom"), onclick: function () { zOpen(src, alt); } }));
+    if (vsrc && idx === 0) main.appendChild(vid(src, poster));
+    else {
+      main.appendChild(h("img", { src: src, alt: alt, onclick: function () { zOpen(src, alt); } }));
+      main.appendChild(h("button", { class: "zhint", type: "button", text: t("zoom"), onclick: function () { zOpen(src, alt); } }));
+    }
     if (pics.length > 1) {
       main.appendChild(h("button", { class: "nav-btn prev", type: "button", "aria-label": t("prev"), onclick: function () { showPhoto(idx - 1); } }, [icon("i-left")]));
       main.appendChild(h("button", { class: "nav-btn next", type: "button", "aria-label": t("next"), onclick: function () { showPhoto(idx + 1); } }, [icon("i-right")]));
       pics.forEach(function (p, k) {
-        th.appendChild(h("button", { type: "button", "aria-label": t("seePhoto", { i: k + 1 }), "aria-current": String(k === idx), onclick: function () { showPhoto(k); } }, [h("img", { src: p, alt: "" })]));
+        th.appendChild(h("button", { type: "button", "aria-label": t("seePhoto", { i: k + 1 }), "aria-current": String(k === idx), onclick: function () { showPhoto(k); } },
+          vsrc && k === 0 ? [poster ? h("img", { src: poster, alt: "" }) : null, h("span", { class: "vtag", text: "▶" })] : [h("img", { src: p, alt: "" })]));
       });
     }
   }
