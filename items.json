@@ -3998,5 +3998,30 @@
    "description": "Frameless rectangular mirror with a black base that holds it upright, for a vanity, desk or shelf. Good condition.",
    "size": ""
   }
+ },
+ {
+  "code": "MV-156",
+  "title": "Lámpara de mesa dorada inalámbrica recargable",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lámpara de mesa dorada inalámbrica y recargable, estilo hongo, con luz LED cálida; ideal para mesa de centro, buró o terraza. Solo la lámpara; la charola cromada y el difusor de la foto no se incluyen.",
+  "photos": [
+   "images/mv-156-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e7c568d0-657e-4377-a150-bc4e36291630"
+  },
+  "en": {
+   "title": "Gold cordless rechargeable table lamp",
+   "description": "Gold cordless rechargeable mushroom-style table lamp with warm LED light; great for a coffee table, nightstand or terrace. Lamp only; the chrome tray and reed diffuser in the photo are not included.",
+   "size": ""
+  }
  }
 ]
