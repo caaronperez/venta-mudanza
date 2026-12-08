@@ -244,6 +244,17 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .cash-box { border: 1.5px dashed var(--green); border-radius: 10px; padding: 10px 16px; font-size: 17px; display: flex; gap: 12px; align-items: center; }
 .cash-box b { font: 700 22px/1 var(--serif); }
 .cash-box small { display: block; color: var(--muted); font-size: 14px; }
+.xfer-box { border: 1.5px solid var(--green); border-radius: 10px; padding: 12px 16px; font-size: 17px; display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; align-items: start; }
+.xfer-box .xh { display: flex; gap: 12px; align-items: center; }
+.xfer-box b.amt { font: 700 22px/1 var(--serif); }
+.xfer-box small { display: block; color: var(--muted); font-size: 14px; }
+.xfer-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 15px; }
+.xfer-box dt { color: var(--muted); } .xfer-box dd { margin: 0; font-weight: 600; word-break: break-all; }
+.xfer-box .qr { width: 132px; height: 132px; image-rendering: pixelated; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: zoom-in; grid-row: span 2; }
+.xfer-box .qr.big { position: fixed; inset: 0; margin: auto; width: min(86vw, 420px); height: auto; z-index: 99; box-shadow: 0 0 0 100vmax rgba(0,0,0,.6); cursor: zoom-out; }
+.xfer-box .xbtns { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
+.xfer-box .xbtns button, .xfer-box .xbtns a { font: 600 15px var(--sans, inherit); padding: 8px 12px; border-radius: 8px; border: 1.5px solid var(--green); background: var(--paper); color: var(--green); text-decoration: none; cursor: pointer; }
+@media (max-width: 520px) { .xfer-box { grid-template-columns: 1fr; } .xfer-box .qr { grid-row: auto; justify-self: center; } }
 .card .cash { font-size: 14px; font-weight: 600; color: var(--green); }
 .btn.cashbtn { background: var(--paper); border-color: var(--green); color: var(--green); }
 .facts { margin: 0; display: grid; grid-template-columns: 170px 1fr; font-size: 17px; }
@@ -425,6 +436,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       <div class="msi-box" id="m-msi"></div>
       <div class="msi-box" id="m-spei"></div>
       <div class="cash-box" id="m-cash"></div>
+      <div class="xfer-box" id="m-xfer"></div>
       <dl class="facts" id="m-facts"></dl>
       <p class="desc" id="m-desc"></p>
       <div class="actions" id="m-actions"></div>
@@ -460,6 +472,9 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     offerLocksPay: false,
     // Cash price = Mercado Pago price minus its commission (3.49% + $4, + IVA), rounded down to $10. Pickup only.
     mpRate: 0.0349, mpFixed: 4, iva: 1.16,
+    // Direct transfer at the cash price (no Mercado Pago fee): QR from the Mercado Pago Wallet "Recibir dinero" screen.
+    // clabe: Cristian pastes his 18-digit CLABE here; the CLABE row and "Copiar CLABE" only show once it's filled in.
+    clabe: "", xferName: "Cristian Aaron Perez Y Tejeda", xferBank: "Mercado Pago W", xferQr: "brand/spei-qr.png",
     // Price-drop alerts: Cloudflare Worker in ~/MovingSale/alerts. alertSite is "vecinos" on the neighbors page (vecinos/build.py).
     alerts: "https://venta-alertas.caaronperez.workers.dev", alertSite: "mudanza"
   };
@@ -494,7 +509,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
       photo: "{t} · foto {i} de {n}", zoom: "Ampliar", prev: "Foto anterior", next: "Foto siguiente", seePhoto: "Ver foto {i}",
-      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger, del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
+      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE o escanea el QR desde la app de tu banco o de Mercado Pago. Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferWa: "Ya transferí: avisar por WhatsApp", xferMsg: "Hola, te transferí {amt} por {code} · {title}. Te mando el comprobante para coordinar la entrega.", xferQrAlt: "Código QR para transferir", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger (o por transferencia directa, abajo), del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
       fCond: "Estado", fSize: "Medidas", fBrand: "Marca", fPickup: "Recoger en", fShip: "Envío", ship: "Por tu cuenta: Lalamove, Uber Flash o DiDi Entrega",
       planH: "Paga con tarjeta en {n} pagos", planP: "Mercado Pago acepta hasta $300,000 por pago con tarjeta. Haz los {n} pagos (suman {total}) y mándame los comprobantes por WhatsApp.", planI: "Pago {i} de {n}",
       paidMark: "Pagado ✓", leftN: "Faltan {left} de {n} pagos ({amt}) para llevártelo", left1: "Falta 1 pago ({amt}) para llevártelo",
@@ -541,7 +556,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
       photo: "{t} · photo {i} of {n}", zoom: "Zoom", prev: "Previous photo", next: "Next photo", seePhoto: "See photo {i}",
-      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", cashBox: "Cash price: ", cashNote: "Paid in person at pickup, from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
+      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE or scan the QR code from your bank's or Mercado Pago app. Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferWa: "I sent it: text me on WhatsApp", xferMsg: "Hi, I sent you {amt} for {code} · {title}. Here is my receipt so we can arrange pickup.", xferQrAlt: "QR code to transfer", cashBox: "Cash price: ", cashNote: "Paid in person at pickup (or by direct transfer, below), from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
       fCond: "Condition", fSize: "Size", fBrand: "Brand", fPickup: "Pickup at", fShip: "Delivery", ship: "Your own: Lalamove, Uber Flash or DiDi Entrega",
       planH: "Pay by card in {n} payments", planP: "Mercado Pago accepts up to $300,000 per card payment. Make all {n} payments (they add up to {total}) and send me the receipts on WhatsApp.", planI: "Payment {i} of {n}",
       paidMark: "Paid ✓", leftN: "{left} of {n} payments left ({amt}) to take it home", left1: "1 payment left ({amt}) to take it home",
@@ -865,6 +880,26 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var cb = document.getElementById("m-cash");
     cb.replaceChildren(icon("i-cash"), h("span", null, [t("cashBox"), h("b", { text: money(cashPrice(it)) }), h("small", { text: t("cashNote") })]));
     cb.hidden = sold;
+    var xb = document.getElementById("m-xfer"), xamt = money(cashPrice(it));
+    var clabe = String(CONFIG.clabe || "").replace(/\D/g, "");
+    var rows = [];
+    if (clabe) rows.push(h("dt", { text: t("xferClabe") }), h("dd", { text: clabe }));
+    rows.push(h("dt", { text: t("xferName") }), h("dd", { text: CONFIG.xferName }), h("dt", { text: t("xferBank") }), h("dd", { text: CONFIG.xferBank }));
+    var btns = [];
+    if (clabe) btns.push(h("button", { type: "button", text: t("xferCopy"), onclick: function (e) {
+      var b = e.currentTarget;
+      (navigator.clipboard ? navigator.clipboard.writeText(clabe) : Promise.reject()).then(function () {
+        b.textContent = t("xferCopied"); setTimeout(function () { b.textContent = t("xferCopy"); }, 2000);
+      }).catch(function () {});
+    } }));
+    btns.push(h("a", { href: waLink(t("xferMsg", { amt: xamt, code: it.code, title: tr(it, "title") })), target: "_blank", rel: "noopener", text: t("xferWa") }));
+    xb.replaceChildren(
+      h("div", null, [h("div", { class: "xh" }, [icon("i-bank"), h("span", null, [t("xferBox"), h("b", { class: "amt", text: xamt })])]),
+        h("small", { text: t("xferNote", { code: it.code }) })]),
+      h("img", { class: "qr", src: ROOT + CONFIG.xferQr, alt: t("xferQrAlt"), loading: "lazy", onclick: function (e) { e.currentTarget.classList.toggle("big"); } }),
+      h("dl", null, rows),
+      h("div", { class: "xbtns" }, btns));
+    xb.hidden = sold || held;
     var facts = document.getElementById("m-facts");
     facts.replaceChildren();
     [[t("fCond"), tr(it, "condition")], [t("fSize"), tr(it, "size")], [t("fBrand"), it.brand], [t("fPickup"), CONFIG.pickup || "CDMX"], [t("fWhen"), t("pickWhen")], [t("fShip"), t("ship")]].forEach(function (f) {
