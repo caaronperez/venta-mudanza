@@ -153,12 +153,15 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 /* Buttons */
 .btn { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; text-decoration: none; font-weight: 600; font-size: 17px; padding: 13px 18px; border-radius: 10px; cursor: pointer; border: 2px solid transparent; }
 .btn .amt { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
-.btn.mp { background: #fff; border-color: var(--mp-navy); color: var(--mp-navy); }
-.btn.mp.alt { border-color: #CFC8B8; }
+.btn.mp { background: var(--mp-navy); border-color: var(--mp-navy); color: #fff; box-shadow: 0 4px 14px rgba(10,0,128,.28); }
+.btn.mp .sub2 { color: #FFD3CB; }
+.btn.mp.alt { background: #fff; border-color: var(--mp-navy); color: var(--mp-navy); box-shadow: none; }
+.btn.mp.alt .sub2 { color: var(--sold); }
+.btn.mp:hover { filter: brightness(1.15); } .btn.wa:hover { filter: brightness(1.05); }
 .btn .mplogo { height: 40px; width: auto; display: inline-block; vertical-align: middle; margin: -12px -2px; }
 .btn.bbva { background: #fff; border-color: #004481; color: #004481; }
 .btn .bbvalogo { height: 15px; width: auto; display: inline-block; vertical-align: middle; margin: 0 1px; }
-.btn.wa { background: var(--wa); color: var(--ink); }
+.btn.wa { background: var(--wa); color: var(--ink); box-shadow: 0 4px 14px rgba(37,211,102,.35); }
 .plan { display: grid; gap: 10px; }
 .btn.off, details.plan.off { opacity: .45; filter: grayscale(1); pointer-events: none; cursor: default; }
 .locknote { margin: 0 0 4px; font-size: 14px; color: var(--muted, #6b6b6b); }
@@ -239,21 +242,23 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .bigprice b { font: 700 clamp(44px, 5vw, 58px)/1 var(--serif); letter-spacing: -.02em; font-variant-numeric: lining-nums; }
 .bigprice span { font-size: 17px; }
 #m-orig .orig { font-size: 18px; }
-.msi-box { background: var(--lime); border-radius: 10px; padding: 10px 16px; font-size: 18px; display: flex; gap: 12px; align-items: center; }
+.msi-box { padding: 2px 0; font-size: 16px; color: var(--ink); display: flex; gap: 12px; align-items: center; }
+.msi-box b { background: var(--lime); padding: 0 5px; border-radius: 4px; }
+#m-msi { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 4px; }
 .msi-box b { font-weight: 700; }
-.cash-box { border: 1.5px dashed var(--green); border-radius: 10px; padding: 10px 16px; font-size: 17px; display: flex; gap: 12px; align-items: center; }
-.cash-box b { font: 700 22px/1 var(--serif); }
+.cash-box { padding: 2px 0; font-size: 16px; display: flex; gap: 12px; align-items: center; }
+.cash-box b { font: 700 20px/1 var(--serif); }
 .cash-box small { display: block; color: var(--muted); font-size: 14px; }
-.xfer-box { border: 1.5px solid var(--green); border-radius: 10px; padding: 12px 16px; font-size: 17px; display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; align-items: start; }
+.xfer-box { background: #F3EFE4; border: 0; border-radius: 10px; padding: 12px 16px; font-size: 17px; display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; align-items: start; }
 .xfer-box .xh { display: flex; gap: 12px; align-items: center; }
-.xfer-box b.amt { font: 700 22px/1 var(--serif); }
+.xfer-box b.amt { font: 700 20px/1 var(--serif); }
 .xfer-box small { display: block; color: var(--muted); font-size: 14px; }
 .xfer-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 15px; }
 .xfer-box dt { color: var(--muted); } .xfer-box dd { margin: 0; font-weight: 600; word-break: break-all; }
 .xfer-box .qr { width: 132px; height: 132px; image-rendering: pixelated; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: zoom-in; grid-row: span 2; }
 .xfer-box .qr.big { position: fixed; inset: 0; margin: auto; width: min(86vw, 420px); height: auto; z-index: 99; box-shadow: 0 0 0 100vmax rgba(0,0,0,.6); cursor: zoom-out; }
 .xfer-box .xbtns { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
-.xfer-box .xbtns button, .xfer-box .xbtns a { font: 600 15px var(--sans, inherit); padding: 8px 12px; border-radius: 8px; border: 1.5px solid var(--green); background: var(--paper); color: var(--green); text-decoration: none; cursor: pointer; }
+.xfer-box .xbtns button, .xfer-box .xbtns a { font: 600 15px var(--sans, inherit); padding: 8px 12px; border-radius: 8px; border: 0; background: var(--green); color: var(--paper); text-decoration: none; cursor: pointer; }
 @media (max-width: 520px) { .xfer-box { grid-template-columns: 1fr; } .xfer-box .qr { grid-row: auto; justify-self: center; } }
 .card .cash { font-size: 14px; font-weight: 600; color: var(--green); }
 .btn.cashbtn { background: var(--paper); border-color: var(--green); color: var(--green); }
@@ -671,7 +676,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   }
   function mpBtn(cls, after, amt, href) {
     return h("a", { class: "btn mp " + cls, href: href, target: "_blank", rel: "noopener" }, [
-      h("span", null, [t("payWith"), h("img", { class: "mplogo", src: ROOT + "brand/mercadopago-color-horizontal.svg", alt: "Mercado Pago" }), " " + after]),
+      h("span", null, [t("payWith"), h("img", { class: "mplogo", src: ROOT + (cls === "alt" ? "brand/mercadopago-color-horizontal.svg" : "brand/mercadopago-white-horizontal.svg"), alt: "Mercado Pago" }), " " + after]),
       h("span", { class: "amt", text: amt })
     ]);
   }
@@ -918,7 +923,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
         // One "pay by card / MSI" button; tapping it opens the list of part payments.
         acts.appendChild(h("details", { class: "plan" }, [
           h("summary", { class: "btn mp" }, [
-            h("span", null, [t("payWith"), h("img", { class: "mplogo", src: ROOT + "brand/mercadopago-color-horizontal.svg", alt: "Mercado Pago" }), " " + t("planBtn", { n: plan.length }),
+            h("span", null, [t("payWith"), h("img", { class: "mplogo", src: ROOT + "brand/mercadopago-white-horizontal.svg", alt: "Mercado Pago" }), " " + t("planBtn", { n: plan.length }),
               h("span", { class: "sub2", text: leftText(pst) })]),
             h("span", { class: "amt", style: "display:inline-flex;align-items:center;gap:6px" }, [money(it.price), icon("i-chev", "chev")])
           ]),
