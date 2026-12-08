@@ -1180,7 +1180,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       box.appendChild(h("div", { class: "al-note" }, [h("b", { text: t("alIosH") }), h("br"), t("alIosWhy"),
         h("ol", null, ["alIos0", "alIos1", "alIos2", "alIos3", "alIos4"].map(function (k) { return step(k); }))]));
       if (IOS_TAB) {
-        var wp = ROOT + (LANG === "en" ? "en/" : "") + "precios/" + (alTarget ? alTarget + "/" : "");
+        var wp = PAGE + "precios/" + (alTarget ? alTarget + "/" : "");
         box.appendChild(h("details", { class: "al-note al-saf" }, [h("summary", null, [h("b", { text: t("alSafH") })]), h("p", { text: t("alSafWhy") }),
           h("ol", null, [
             step("alSaf1", [h("a", { class: "al-link", href: wp, text: alTarget ? t("alSafBtn1", { code: alTarget }) : t("alSafBtnAll") })]),
