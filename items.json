@@ -748,16 +748,16 @@
  },
  {
   "code": "MV-30",
-  "title": "Mesa redonda de cristal estilo Eames + 1 silla gris",
-  "price": 1050,
+  "title": "Mesa redonda de cristal estilo Eames",
+  "price": 950,
   "originalPrice": 1329,
-  "cashPrice": 1000,
+  "cashPrice": 900,
   "delivery": 0,
   "category": "Muebles",
   "condition": "Buen estado",
   "size": "Mesa Ø 80 cm x 73 cm aprox.",
   "brand": "",
-  "description": "Mesa redonda con cubierta de cristal templado de aprox. 80 cm y patas de madera estilo Eames con travesaños metálicos negros. Incluye una silla estilo Eames gris (igual a las del comedor). En buen estado, ideal para desayunador o espacio pequeño.",
+  "description": "Mesa redonda con cubierta de cristal templado de aprox. 80 cm y patas de madera estilo Eames con travesaños metálicos negros. En buen estado, ideal para desayunador o espacio pequeño. Solo la mesa: la silla gris de las fotos no se incluye.",
   "photos": [
    "images/mv-30-1.jpg",
    "images/mv-30-2.jpg"
@@ -767,10 +767,11 @@
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-14bef7a5-dbbb-40f5-8aff-9ea1cbd986db"
   },
   "en": {
-   "title": "Round glass Eames-style table + 1 gray chair",
-   "description": "Round table with an approx. 80 cm tempered glass top and Eames-style wooden legs with black metal cross bars. Includes one gray Eames-style chair (same as the dining chairs). Good condition, great for a breakfast nook or small space.",
+   "title": "Round glass Eames-style table",
+   "description": "Round table with an approx. 80 cm tempered glass top and Eames-style wooden legs with black metal cross bars. Good condition, great for a breakfast nook or small space. Table only: the gray chair in the photos is not included.",
    "size": "Table about Ø 80 x 73 cm"
-  }
+  },
+  "wasPrice": 1050
  },
  {
   "code": "MV-31",
