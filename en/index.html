@@ -290,6 +290,7 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .xfer-box b.amt { font: 700 20px/1 var(--serif); }
 .xfer-box small { display: block; color: var(--muted); font-size: 14px; }
 .xfer-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 15px; }
+.xfer-box dd.clabe { font-variant-numeric: tabular-nums; font-size: 16px; letter-spacing: .02em; }
 .xfer-box dt { color: var(--muted); } .xfer-box dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
 .xfer-box .qr { width: 132px; height: 132px; image-rendering: pixelated; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: zoom-in; grid-row: span 2; }
 .xfer-box .qr.big { position: fixed; inset: 0; margin: auto; width: min(86vw, 420px); height: auto; z-index: 99; box-shadow: 0 0 0 100vmax rgba(0,0,0,.6); cursor: zoom-out; }
@@ -697,6 +698,34 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var p = v.play && v.play(); if (p && p.catch) p.catch(function () {});
     return v;
   }
+  // CLABE: CONFIG.clabe, or the file clabe.txt at the site root (18 digits), which Cristian adds himself on GitHub.
+  var CLABE = String(CONFIG.clabe || "").replace(/\D/g, "");
+  if (!CLABE) fetch(ROOT + "clabe.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (txt) {
+    var d = String(txt || "").replace(/\D/g, "");
+    if (d.length === 18) { CLABE = d; if (current && modal.open) renderXfer(current, current.status === "vendido" || isHeld(current)); }
+  }).catch(function () {});
+  function renderXfer(it, hide) {
+    var xb = document.getElementById("m-xfer"), xamt = money(cashPrice(it));
+    var clabe = CLABE;
+    var rows = [];
+    if (clabe) rows.push(h("dt", { text: t("xferClabe") }), h("dd", { class: "clabe", text: clabe.replace(/^(\d{3})(\d{3})(\d{11})(\d)$/, "$1 $2 $3 $4") }));
+    rows.push(h("dt", { text: t("xferName") }), h("dd", { text: CONFIG.xferName }), h("dt", { text: t("xferBank") }), h("dd", { text: CONFIG.xferBank }));
+    var btns = [];
+    if (clabe) btns.push(h("button", { type: "button", text: t("xferCopy"), onclick: function (e) {
+      var b = e.currentTarget;
+      (navigator.clipboard ? navigator.clipboard.writeText(clabe) : Promise.reject()).then(function () {
+        b.textContent = t("xferCopied"); setTimeout(function () { b.textContent = t("xferCopy"); }, 2000);
+      }).catch(function () {});
+    } }));
+    btns.push(h("a", { href: waLink(t("xferMsg", { amt: xamt, code: it.code, title: tr(it, "title") })), target: "_blank", rel: "noopener", text: t("xferWa") }));
+    xb.replaceChildren(
+      h("div", null, [h("div", { class: "xh" }, [icon("i-bank"), h("span", null, [t("xferBox"), h("b", { class: "amt", text: xamt })])]),
+        h("small", { text: t("xferNote", { code: it.code }) })]),
+      h("img", { class: "qr", src: ROOT + CONFIG.xferQr, alt: t("xferQrAlt"), loading: "lazy", onclick: function (e) { e.currentTarget.classList.toggle("big"); } }),
+      h("dl", null, rows),
+      h("div", { class: "xbtns" }, btns));
+    xb.hidden = hide;
+  }
   function waLink(text) {
     var n = String(CONFIG.whatsapp || "").replace(/\D/g, "");
     return n ? "https://wa.me/" + n + "?text=" + encodeURIComponent(text) : CONFIG.whatsappFallback;
@@ -924,26 +953,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var cb = document.getElementById("m-cash");
     cb.replaceChildren(icon("i-cash"), h("span", null, [t("cashBox"), h("b", { text: money(cashPrice(it)) }), h("small", { text: t("cashNote") })]));
     cb.hidden = sold;
-    var xb = document.getElementById("m-xfer"), xamt = money(cashPrice(it));
-    var clabe = String(CONFIG.clabe || "").replace(/\D/g, "");
-    var rows = [];
-    if (clabe) rows.push(h("dt", { text: t("xferClabe") }), h("dd", { text: clabe }));
-    rows.push(h("dt", { text: t("xferName") }), h("dd", { text: CONFIG.xferName }), h("dt", { text: t("xferBank") }), h("dd", { text: CONFIG.xferBank }));
-    var btns = [];
-    if (clabe) btns.push(h("button", { type: "button", text: t("xferCopy"), onclick: function (e) {
-      var b = e.currentTarget;
-      (navigator.clipboard ? navigator.clipboard.writeText(clabe) : Promise.reject()).then(function () {
-        b.textContent = t("xferCopied"); setTimeout(function () { b.textContent = t("xferCopy"); }, 2000);
-      }).catch(function () {});
-    } }));
-    btns.push(h("a", { href: waLink(t("xferMsg", { amt: xamt, code: it.code, title: tr(it, "title") })), target: "_blank", rel: "noopener", text: t("xferWa") }));
-    xb.replaceChildren(
-      h("div", null, [h("div", { class: "xh" }, [icon("i-bank"), h("span", null, [t("xferBox"), h("b", { class: "amt", text: xamt })])]),
-        h("small", { text: t("xferNote", { code: it.code }) })]),
-      h("img", { class: "qr", src: ROOT + CONFIG.xferQr, alt: t("xferQrAlt"), loading: "lazy", onclick: function (e) { e.currentTarget.classList.toggle("big"); } }),
-      h("dl", null, rows),
-      h("div", { class: "xbtns" }, btns));
-    xb.hidden = sold || held;
+    renderXfer(it, sold || held);
     var facts = document.getElementById("m-facts");
     facts.replaceChildren();
     [[t("fCond"), tr(it, "condition")], [t("fSize"), tr(it, "size")], [t("fBrand"), it.brand], [t("fPickup"), CONFIG.pickup || "CDMX"], [t("fWhen"), t("pickWhen")], [t("fShip"), t("ship")]].forEach(function (f) {
