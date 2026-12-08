@@ -826,9 +826,9 @@
  {
   "code": "MV-33",
   "title": "Aparador IKEA FJÄLLBO negro con puertas de malla",
-  "price": 3140,
+  "price": 2800,
   "originalPrice": 6999,
-  "cashPrice": 2999,
+  "cashPrice": 2680,
   "delivery": 0,
   "category": "Muebles",
   "condition": "Buen estado",
@@ -847,7 +847,8 @@
    "title": "Black IKEA FJÄLLBO sideboard with mesh doors",
    "size": "111 x 47 x 95 cm",
    "description": "Black IKEA FJÄLLBO sideboard: steel frame with mesh doors and a solid pine top/shelf, 111 x 47 x 95 cm. Good condition. Industrial style, great for a living or dining room."
-  }
+  },
+  "wasPrice": 3140
  },
  {
   "code": "MV-34",
@@ -2454,32 +2455,6 @@
   }
  },
  {
-  "code": "MV-93",
-  "title": "Cabecera matrimonial tapizada color arena",
-  "price": 320,
-  "originalPrice": 1799,
-  "cashPrice": 300,
-  "delivery": 0,
-  "category": "Muebles",
-  "condition": "Buen estado",
-  "size": "Matrimonial",
-  "brand": "",
-  "description": "Cabecera tapizada para cama matrimonial en tela color arena. Usada, en buen estado y sin roturas. El colchón con box de las fotos se vende aparte (MV-106).",
-  "photos": [
-   "images/mv-93-1.jpg",
-   "images/mv-93-2.jpg"
-  ],
-  "status": "disponible",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-34914921-1618-49d6-8631-481d0d0561e7"
-  },
-  "en": {
-   "title": "Sand-colored upholstered full/double headboard",
-   "size": "Full/double",
-   "description": "Upholstered headboard for a full/double (matrimonial) bed in sand-colored fabric. Used, good condition, no tears. The mattress and box spring in the photos are sold separately (MV-106)."
-  }
- },
- {
   "code": "MV-95",
   "title": "Figura Cleopatra sentada en esfinge, acabado bronce",
   "price": 530,
@@ -2727,29 +2702,32 @@
  },
  {
   "code": "MV-106",
-  "title": "Colchón matrimonial con box, muy poco uso",
-  "price": 7300,
+  "title": "Colchón matrimonial con box + cabecera tapizada de regalo",
+  "price": 6999,
   "originalPrice": 12000,
-  "cashPrice": 6999,
+  "cashPrice": 6710,
   "delivery": 0,
   "category": "Recámara",
   "condition": "Como nuevo",
   "size": "Matrimonial",
   "brand": "",
-  "description": "Colchón matrimonial con su box. Lo compré hace 6 meses en Costco en $12,000 y estuvo en el cuarto de visitas, así que tiene muy poco uso. La cabecera matrimonial de la foto se vende aparte (MV-93).",
+  "description": "Colchón matrimonial con su box. Lo compré hace 6 meses en Costco en $12,000 y estuvo en el cuarto de visitas, así que tiene muy poco uso. Incluye GRATIS la cabecera matrimonial tapizada color arena de las fotos (usada, en buen estado y sin roturas).",
   "photos": [
-   "images/mv-106-1.jpg"
+   "images/mv-106-1.jpg",
+   "images/mv-93-1.jpg",
+   "images/mv-93-2.jpg"
   ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3a3b32c4-57c5-493b-8461-d4be18269085"
   },
   "en": {
-   "title": "Full/double mattress with box spring, barely used",
+   "title": "Full/double mattress with box spring + FREE upholstered headboard",
    "size": "Full/double (matrimonial)",
    "condition": "Like new",
-   "description": "Full/double (matrimonial) mattress with its box spring. I bought it 6 months ago at Costco for $12,000 and it was in the guest room, so it has very little use. The headboard in the photo is sold separately (MV-93)."
-  }
+   "description": "Full/double (matrimonial) mattress with its box spring. I bought it 6 months ago at Costco for $12,000 and it was in the guest room, so it has very little use. The sand-colored upholstered headboard in the photos is included FREE (used, good condition, no tears)."
+  },
+  "wasPrice": 7300
  },
  {
   "code": "MV-107",
