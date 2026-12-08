@@ -157,7 +157,26 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .btn.mp .sub2 { color: #FFD3CB; }
 .btn.mp.alt { background: #fff; border-color: var(--mp-navy); color: var(--mp-navy); box-shadow: none; }
 .btn.mp.alt .sub2 { color: var(--sold); }
-.btn.mp:hover { filter: brightness(1.15); } .btn.wa:hover { filter: brightness(1.05); }
+.btn.mp:hover { filter: brightness(1.15); }
+.btn.mp .lbl { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; }
+.btn .mppill { display: inline-flex; align-items: center; gap: 6px; background: #fff; border-radius: 999px; padding: 4px 12px 4px 8px; vertical-align: middle; margin: 0 4px; white-space: nowrap; }
+.btn .mppill .mplogo { height: 30px; margin: -8px -4px; }
+.btn.mp .lbl .mppill { margin: 0; }
+.btn.mp .amt { font-size: 22px; }
+.btn .mppill b { color: var(--mp-navy); font-weight: 800; font-size: 16px; letter-spacing: -.01em; }
+.btn.mp.alt .mppill { border: 1.5px solid #D9D6F0; }
+/* Motion: a light sweep across the Mercado Pago button, a soft glow on WhatsApp, a press on tap. */
+.btn.mp, .btn.wa { position: relative; overflow: hidden; transition: transform .12s ease, filter .15s ease; }
+.btn.mp:active, .btn.wa:active, .xfer-box .xbtns a:active, .xfer-box .xbtns button:active { transform: scale(.97); }
+.btn.mp:not(.alt)::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); animation: btnShine 3.2s ease-in-out 1s infinite; }
+@keyframes btnShine { 0% { left: -60%; } 45%, 100% { left: 130%; } }
+.btn.wa { animation: btnGlow 2.6s ease-in-out infinite; }
+@keyframes btnGlow { 0%, 100% { box-shadow: 0 4px 14px rgba(37,211,102,.30); } 50% { box-shadow: 0 4px 24px rgba(37,211,102,.65); } }
+.actions > *:first-child { animation: btnIn .45s ease-out both; } .actions > *:nth-child(2) { animation: btnIn .45s ease-out .08s both; }
+.actions > .btn.wa:nth-child(2) { animation: btnIn .45s ease-out .08s both, btnGlow 2.6s ease-in-out .6s infinite; }
+@keyframes btnIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .btn.mp::after, .btn.wa, .actions > * { animation: none !important; } } .btn.wa:hover { filter: brightness(1.05); }
 .btn .mplogo { height: 40px; width: auto; display: inline-block; vertical-align: middle; margin: -12px -2px; }
 .btn.bbva { background: #fff; border-color: #004481; color: #004481; }
 .btn .bbvalogo { height: 15px; width: auto; display: inline-block; vertical-align: middle; margin: 0 1px; }
@@ -519,7 +538,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       planH: "Paga con tarjeta en {n} pagos", planP: "Mercado Pago acepta hasta $300,000 por pago con tarjeta. Haz los {n} pagos (suman {total}) y mándame los comprobantes por WhatsApp.", planI: "Pago {i} de {n}",
       paidMark: "Pagado ✓", leftN: "Faltan {left} de {n} pagos ({amt}) para llevártelo", left1: "Falta 1 pago ({amt}) para llevártelo",
       allPaid: "¡Todos los pagos completos! ✓", progress: "{done} de {n} pagados", cardLeft: "Faltan {left} pagos para llevártelo", cardLeft1: "Falta 1 pago para llevártelo",
-      payWith: "Pagar con ", payPickup: "y recoger", payAllN: "las {n} piezas", payAll: "en 1 pago por SPEI", payDeliv: "+ envío", planBtn: "a MSI · {n} pagos con tarjeta",
+      payWith: "Pagar con ", btnPay: "Pagar", payPickup: "y recoger", payAllN: "las {n} piezas", payAll: "en 1 pago por SPEI", payDeliv: "+ envío", planBtn: "a MSI · {n} pagos con tarjeta",
       waSold: "Hola, vi que vendiste {code} {title}. ¿Tienes algo parecido?", waOffer: "Hola, te ofrezco $____ por {code} · {title} (precio {price}).",
       btnSold: "Preguntar por algo parecido en WhatsApp", btnOffer: "Hazme una oferta en WhatsApp",
       other: "English",
@@ -566,7 +585,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       planH: "Pay by card in {n} payments", planP: "Mercado Pago accepts up to $300,000 per card payment. Make all {n} payments (they add up to {total}) and send me the receipts on WhatsApp.", planI: "Payment {i} of {n}",
       paidMark: "Paid ✓", leftN: "{left} of {n} payments left ({amt}) to take it home", left1: "1 payment left ({amt}) to take it home",
       allPaid: "All payments complete! ✓", progress: "{done} of {n} paid", cardLeft: "{left} payments left to take it home", cardLeft1: "1 payment left to take it home",
-      payWith: "Pay with ", payPickup: "and pick up", payAllN: "all {n} pieces", payAll: "in 1 SPEI transfer", payDeliv: "+ delivery", planBtn: "by card · {n} payments",
+      payWith: "Pay with ", btnPay: "Pay", payPickup: "and pick up", payAllN: "all {n} pieces", payAll: "in 1 SPEI transfer", payDeliv: "+ delivery", planBtn: "by card · {n} payments",
       waSold: "Hi, I saw you sold {code} {title}. Do you have something similar?", waOffer: "Hi, I'd offer $____ for {code} · {title} (price {price}).",
       btnSold: "Ask about something similar on WhatsApp", btnOffer: "Make me an offer on WhatsApp",
       other: "Español",
@@ -675,8 +694,10 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     return h("div", { class: "orig" }, [t("orig"), h("s", { text: money(o) }), h("span", { class: "save", text: "-" + Math.round((1 - p / o) * 100) + "%" })]);
   }
   function mpBtn(cls, after, amt, href) {
+    var msiOk = Number(String(amt).replace(/\D/g, "")) <= 300000;
     return h("a", { class: "btn mp " + cls, href: href, target: "_blank", rel: "noopener" }, [
-      h("span", null, [t("payWith"), h("img", { class: "mplogo", src: ROOT + (cls === "alt" ? "brand/mercadopago-color-horizontal.svg" : "brand/mercadopago-white-horizontal.svg"), alt: "Mercado Pago" }), " " + after]),
+      h("span", { class: "lbl" }, [h("span", { class: "mppill" }, [h("img", { class: "mplogo", src: ROOT + "brand/mercadopago-color-horizontal.svg", alt: "Mercado Pago" }),
+        msiOk ? h("b", { text: "3 MSI" }) : null]), h("span", { text: t("btnPay") + " " + after })]),
       h("span", { class: "amt", text: amt })
     ]);
   }
