@@ -361,7 +361,131 @@ def share_pages():
         for d in glob.glob(os.path.join(base_dir, "MV-*")):
             if os.path.basename(d) not in keep:
                 shutil.rmtree(d, ignore_errors=True)
+    watch_pages(cat)
     return sorted(keep)
+
+
+WATCH = {
+    "es": {"hl": "es", "dir": "precios", "price": "Precio con Mercado Pago", "cash": "Efectivo o transferencia", "was": "Antes",
+           "status": "Estado", "st": {"disponible": "Disponible", "oferta": "Oferta en proceso", "apartado": "Apartado", "vendido": "Vendido"},
+           "buy": "Ver y comprar en la venta", "all": "Todos los precios", "listT": "Precios de la venta de mudanza",
+           "note": "Página para seguir el precio: aquí solo cambia el precio y el estado. Para comprar, abre la venta.",
+           "listNote": "Lista de precios para que Safari te avise de rebajas. Para comprar, abre la venta.", "upd": "Actualizado"},
+    "en": {"hl": "en", "dir": "precios", "price": "Price with Mercado Pago", "cash": "Cash or bank transfer", "was": "Was",
+           "status": "Status", "st": {"disponible": "Available", "oferta": "Offer in progress", "apartado": "On hold", "vendido": "Sold"},
+           "buy": "See and buy in the sale", "all": "All prices", "listT": "Moving sale prices",
+           "note": "Price-tracking page: only the price and status change here. To buy, open the sale.",
+           "listNote": "Price list so Safari can tell you about price drops. To buy, open the sale.", "upd": "Updated"},
+}
+AVAIL = {"disponible": "InStock", "oferta": "InStock", "apartado": "LimitedAvailability", "vendido": "SoldOut"}
+WATCH_CSS = ("body{margin:0;font:17px/1.5 system-ui,-apple-system,sans-serif;background:#FBF8F1;color:#14251B}"
+             "main{max-width:560px;margin:0 auto;padding:22px 18px 40px}img{width:100%;border-radius:14px;display:block}"
+             "h1{font:700 26px/1.2 Georgia,serif;margin:14px 0 6px}.code{color:#5E6B61;font-weight:600}"
+             ".price{font:700 44px/1.1 Georgia,serif;margin:10px 0 2px}.row{margin:4px 0}.was{color:#B4432F}"
+             ".note{color:#5E6B61;font-size:15px;margin-top:18px}a.buy{display:inline-block;margin-top:14px;background:#1E3A2B;color:#FBF8F1;"
+             "padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}table{width:100%;border-collapse:collapse;font-size:15px}"
+             "td{padding:8px 4px;border-bottom:1px solid #E2DACA;vertical-align:top}td.n{text-align:right;white-space:nowrap;font-weight:700}")
+
+
+def _cash(c):
+    if float(c.get("cashPrice") or 0) > 0:
+        return float(c["cashPrice"])
+    p = float(c.get("price") or 0)
+    return math.floor((p - (p * 0.0349 + 4) * 1.16) / 10) * 10
+
+
+def watch_pages(cat):
+    """precios/<CODE>/ and precios/ (plus en/): static, script-free price pages for Safari "Notify Me" (Avisarme).
+    The catalog renders 155 prices with JavaScript, so Safari can't tell which price to watch there; these pages
+    show one item's price and status as plain text, with schema.org Product/Offer data."""
+    # No dates on these pages: any text change could make Safari report an update that isn't a price drop.
+    for lang, L in WATCH.items():
+        base = os.path.join(ROOT, L["dir"]) if lang == "es" else os.path.join(ROOT, "en", L["dir"])
+        site = SITE + ("" if lang == "es" else "en/")
+        os.makedirs(base, exist_ok=True)
+        e = lambda v: html.escape(str(v), quote=True)
+        rows, keep, offers = [], set(), []
+        for c in cat:
+            code = str(c.get("code") or "")
+            if not re.match(r"^MV-\d+$", code) or not c.get("title"):
+                continue
+            keep.add(code)
+            en = c.get("en") if isinstance(c.get("en"), dict) else {}
+            name = str((en.get("title") if lang == "en" else None) or c["title"]).strip()
+            st = c.get("status") if c.get("status") in L["st"] else "disponible"
+            price, cash, was = float(c.get("price") or 0), _cash(c), float(c.get("wasPrice") or 0)
+            photo = next((p for p in (c.get("photos") or []) if isinstance(p, str) and re.match(r"^images/[\w.\-/]+$", p)), "images/hero/IMG_4221.jpg")
+            url = site + "precios/" + code + "/"
+            ld = {"@context": "https://schema.org", "@type": "Product", "name": name, "sku": code, "image": SITE + photo,
+                  "offers": {"@type": "Offer", "price": str(int(round(price))), "priceCurrency": "MXN",
+                             "availability": "https://schema.org/" + AVAIL[st], "url": url, "priceValidUntil": "2026-12-31"}}
+            offers.append({"@type": "ListItem", "position": len(offers) + 1, "item": ld})
+            lines = [f'<p class="row">{e(L["status"])}: <b>{e(L["st"][st])}</b></p>']
+            if st != "vendido" and 0 < cash < price:
+                lines.append(f'<p class="row">{e(L["cash"])}: <b>{e(money(cash))} MXN</b></p>')
+            if was > price:
+                lines.append(f'<p class="row was">{e(L["was"])}: <s>{e(money(was))}</s></p>')
+            up = "../../" if lang == "es" else "../../../"
+            buy = ("../../#" if lang == "es" else "../../#") + code
+            page = f"""<!doctype html>
+<html lang="{L['hl']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{e(code)} · {e(name)} · {e(money(price))} MXN</title>
+<meta name="description" content="{e(L['price'])}: {e(money(price))} MXN · {e(L['st'][st])}">
+<link rel="canonical" href="{e(url)}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>{WATCH_CSS}</style>
+</head>
+<body>
+<main>
+<img src="{up}{e(photo)}" alt="{e(name)}">
+<h1>{e(name)}</h1>
+<p class="code">{e(code)}</p>
+<p class="row">{e(L['price'])}:</p>
+<p class="price" id="price">{e(money(price))} MXN</p>
+{chr(10).join(lines)}
+<a class="buy" href="{buy}">{e(L['buy'])}</a>
+<p class="note">{e(L['note'])} <a href="../">{e(L['all'])}</a></p>
+</main>
+</body>
+</html>
+"""
+            d = os.path.join(base, code)
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
+                f.write(page)
+            rows.append(f'<tr><td><a href="{e(code)}/">{e(code)}</a></td><td>{e(name)}<br><small>{e(L["st"][st])}</small></td>'
+                        f'<td class="n">{e(money(price))}</td></tr>')
+        ldl = {"@context": "https://schema.org", "@type": "ItemList", "name": L["listT"], "itemListElement": offers}
+        lst = f"""<!doctype html>
+<html lang="{L['hl']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{e(L['listT'])}</title>
+<script type="application/ld+json">{json.dumps(ldl, ensure_ascii=False)}</script>
+<style>{WATCH_CSS}</style>
+</head>
+<body>
+<main>
+<h1>{e(L['listT'])}</h1>
+<p class="note">{e(L['listNote'])} <a href="../">{e(L['buy'])}</a></p>
+<table>
+{chr(10).join(rows)}
+</table>
+</main>
+</body>
+</html>
+"""
+        with open(os.path.join(base, "index.html"), "w", encoding="utf-8") as f:
+            f.write(lst)
+        for d in glob.glob(os.path.join(base, "MV-*")):
+            if os.path.basename(d) not in keep:
+                shutil.rmtree(d, ignore_errors=True)
 
 
 def parts(parts_path):
