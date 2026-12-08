@@ -126,6 +126,11 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .noimg { width: 100%; height: 100%; display: grid; place-items: center; color: var(--muted); font-size: 14px; }
 .badge { position: absolute; left: 12px; top: 12px; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; padding: 5px 10px; border-radius: 6px; background: var(--green); color: var(--paper); }
 .badge.sold { background: var(--sold); }
+/* items.json "ribbon" (and en.ribbon): a red note across the top of the photo, e.g. a later pickup date. */
+.ribbon { position: absolute; left: 0; right: 0; top: 0; z-index: 2; background: #D62D20; color: #fff; font-weight: 800; font-size: 14px; line-height: 1.25;
+  text-align: center; padding: 8px 10px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+.ph.has-ribbon .badge { top: 52px; }
+.gallery .main .ribbon { font-size: 16px; padding: 10px 14px; }
 .msi-tag { position: absolute; right: 12px; bottom: 12px; display: flex; align-items: center; gap: 8px; background: #fff; color: #0a0080; font: 800 17px/1 var(--sans); padding: 7px 13px 7px 10px; border-radius: 999px; box-shadow: 0 6px 16px -6px rgba(0,0,0,.45); }
 .card .ph .msi-tag img { height: 24px; width: auto; display: block; object-fit: contain; }
 .card.is-sold .ph img { filter: grayscale(1); opacity: .55; }
@@ -830,7 +835,9 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       var sold = it.status === "vendido", held = isHeld(it) || it.status === "oferta";
       var useBbva = safeUrl((it.links || {}).bbva) && !safeUrl((it.links || {}).pickup);
       var pic = (it.photos || []).map(safePhoto).filter(Boolean)[0], vsrc = safeVideo(it.video);
-      var ph = h("div", { class: "ph" }, [
+      var rib = tr(it, "ribbon");
+      var ph = h("div", { class: "ph" + (rib && !sold ? " has-ribbon" : "") }, [
+        rib && !sold ? h("span", { class: "ribbon", text: rib }) : null,
         vsrc ? vid(vsrc, posterOf(it)) : pic ? h("img", { src: pic, alt: tr(it, "title"), loading: "lazy" }) : h("div", { class: "noimg", text: t("soon") }),
         sold ? h("span", { class: "badge sold", text: t("sold") }) : held ? h("span", { class: "badge", text: heldLabel(it) }) : wasLine(it) ? h("span", { class: "badge deal", text: t("deal") }) : null,
         sold || useBbva ? null : h("span", { class: "msi-tag" }, [h("img", { src: ROOT + "brand/mp-logo.svg", alt: "Mercado Pago" }), h("span", { text: t("msiTag") })])
@@ -899,6 +906,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var pics = (vsrc ? [vsrc] : []).concat((current.photos || []).map(safePhoto).filter(Boolean));
     var main = document.getElementById("m-main"), th = document.getElementById("m-thumbs");
     main.replaceChildren(); th.replaceChildren();
+    if (tr(current, "ribbon") && current.status !== "vendido") main.appendChild(h("div", { class: "ribbon", text: tr(current, "ribbon") }));
     if (!pics.length) { main.appendChild(h("div", { class: "noimg", style: "position:absolute;inset:0", text: t("soon") })); return; }
     idx = (i + pics.length) % pics.length;
     var alt = t("photo", { t: tr(current, "title"), i: idx + 1, n: pics.length }), src = pics[idx];
