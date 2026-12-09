@@ -98,7 +98,8 @@
    "title": "Sonheo glass and walnut coffee table",
    "description": "Rectangular coffee table with a tempered glass top and a walnut-finish base with a lower shelf. About 110 x 60 x 45 cm. Good condition, nothing broken.",
    "size": "110 x 60 x 45 cm"
-  }
+  },
+  "unlockHash": "21ed72a776c660d8db19893020aa83130457c84d3ce19ed924085ca585c6eb41"
  },
  {
   "code": "MV-05",
@@ -2055,7 +2056,7 @@
   "photos": [
    "images/mv-80-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5d1bef09-b060-4816-bfd2-665c4cf6e2f9"
   },
@@ -2063,7 +2064,8 @@
    "title": "1.5 m gold decorative tree with white vase",
    "description": "Topiary-style decorative tree with dried/preserved flowers in a gold finish, about 1.5 m tall. Includes a glossy white twisted ceramic vase. No care needed.",
    "size": "1.5 m tall"
-  }
+  },
+  "unlockHash": "3b5af5c4aa5e708b8650034c99e0f0a2b5d130022235c5a49d56a5a22a62a815"
  },
  {
   "code": "MV-81",
@@ -3073,7 +3075,8 @@
    "title": "Samsung 65\" 3D Smart TV with gesture control (UN65F8000)",
    "size": "65 inches",
    "description": "Samsung UN65F8000 65-inch Full HD LED 3D Smart TV. You can control it with hand gestures through its built-in camera. Works 100%. Includes the original remote and 3D glasses."
-  }
+  },
+  "unlockHash": "fe8e1846750fff7e324562ca565b65135a6df40260d2e44559a87942b7cae5fd"
  },
  {
   "code": "MV-120",
