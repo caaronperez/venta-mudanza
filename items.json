@@ -3201,21 +3201,23 @@
   "cashPrice": 90,
   "delivery": 0,
   "category": "Cocina",
-  "condition": "Buen estado",
+  "condition": "Con detalles de uso",
   "size": "",
   "brand": "",
-  "description": "Platón grande para fruta o para servir.",
+  "description": "Platón grande ovalado de cerámica blanca, para fruta o para servir. A considerar: tiene un pequeño detalle en el borde.",
   "photos": [
-   "images/mv-125-1.jpg"
+   "images/mv-125-1.jpg",
+   "images/mv-125-2.jpg"
   ],
   "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8f04efec-126e-485e-828e-8a1f4c503f2f"
   },
   "en": {
-   "title": "Large fruit / serving platter",
-   "description": "Large platter for fruit or serving.",
-   "size": ""
+   "title": "Large white oval serving platter",
+   "description": "Large white oval ceramic platter for fruit or serving. Note: there is a small mark on the rim.",
+   "size": "",
+   "condition": "Shows signs of use"
   }
  },
  {
@@ -3349,27 +3351,28 @@
  },
  {
   "code": "MV-131",
-  "title": "Cepillo secador de pelo InfinitiPro by Conair The Knot Dr.",
+  "title": "Secadora de pelo Remington Silk",
   "price": 100,
   "originalPrice": 0,
   "cashPrice": 90,
   "delivery": 0,
   "category": "Hogar",
-  "condition": "Buen estado",
+  "condition": "Con detalles de uso",
   "size": "",
-  "brand": "Conair",
-  "description": "Cepillo secador (secadora y cepillo en uno) InfinitiPro by Conair The Knot Dr., seca y desenreda al mismo tiempo. Tiene botón de aire frío. Funciona bien.",
+  "brand": "Remington",
+  "description": "Secadora de pelo Remington Silk color rojo. La pintura y el cable tienen desgaste visible por uso.",
   "photos": [
-   "images/mv-131-1.jpg"
+   "images/mv-131-2.jpg"
   ],
   "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fb27e1ee-96de-436d-af50-2661d9cc3037"
   },
   "en": {
-   "title": "InfinitiPro by Conair The Knot Dr. hot air brush dryer",
-   "description": "InfinitiPro by Conair The Knot Dr. hot air brush (dryer and brush in one): dries and detangles at the same time. Has a cool-shot button. Works well.",
-   "size": ""
+   "title": "Remington Silk hair dryer",
+   "description": "Red Remington Silk hair dryer. The paint and the cord show visible wear from use.",
+   "size": "",
+   "condition": "Shows signs of use"
   }
  },
  {
@@ -4088,6 +4091,141 @@
    "size": "Ring about 18 cm",
    "condition": "New",
    "description": "Bath Styles (H.U.T) chrome towel ring, new and unopened in its package. Screws to the bathroom wall."
+  }
+ },
+ {
+  "code": "MV-161",
+  "title": "Molde para panqué antiadherente",
+  "price": 60,
+  "originalPrice": 0,
+  "cashPrice": 60,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Con detalles de uso",
+  "size": "",
+  "brand": "",
+  "description": "Molde rectangular para panqué o pan de caja, antiadherente color gris oscuro. A considerar: el fondo tiene rayones por uso.",
+  "photos": [
+   "images/mv-161-1.jpg"
+  ],
+  "status": "vendido",
+  "en": {
+   "title": "Nonstick loaf pan",
+   "description": "Rectangular nonstick loaf pan in dark gray, for pound cake or sandwich bread. Note: the bottom has scratches from use.",
+   "size": "",
+   "condition": "Shows signs of use"
+  }
+ },
+ {
+  "code": "MV-162",
+  "title": "Horno de aluminio para estufa con rejilla",
+  "price": 300,
+  "originalPrice": 0,
+  "cashPrice": 300,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Horno para estufa de aluminio con rejilla cromada y asas negras: se pone sobre el quemador para hornear o recalentar sin horno eléctrico. En buen estado, con marcas normales de uso.",
+  "photos": [
+   "images/mv-162-1.jpg"
+  ],
+  "status": "vendido",
+  "en": {
+   "title": "Aluminum stovetop oven with rack",
+   "description": "Aluminum stovetop oven with a chrome rack and black handles: set it on the burner to bake or reheat without an electric oven. Good condition, with normal signs of use.",
+   "size": "",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-163",
+  "title": "Juego de bowls de acero inoxidable (anidables)",
+  "price": 200,
+  "originalPrice": 0,
+  "cashPrice": 200,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Juego de bowls (tazones) de acero inoxidable de varios tamaños que se guardan uno dentro del otro. Ideales para mezclar, marinar o servir. Con rayones normales de uso.",
+  "photos": [
+   "images/mv-163-1.jpg"
+  ],
+  "status": "vendido",
+  "en": {
+   "title": "Nesting stainless steel mixing bowls (set)",
+   "description": "Set of stainless steel bowls in several sizes that nest inside each other. Great for mixing, marinating or serving. Normal scratches from use.",
+   "size": "",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-164",
+  "title": "Juego de utensilios de cocina negros",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Utensilios de cocina de nylon negro, aptos para sartenes antiadherentes: pinzas, cuchara, cuchara ranurada, cucharones, espátula y batidores de globo. En buen estado. El portautensilios de acero de la foto se vende aparte (MV-42).",
+  "photos": [
+   "images/mv-164-1.jpg"
+  ],
+  "status": "vendido",
+  "en": {
+   "title": "Black kitchen utensil set",
+   "description": "Black nylon kitchen utensils, safe for nonstick pans: tongs, spoon, slotted spoon, ladles, spatula and balloon whisks. Good condition. The steel holder in the photo was sold separately (MV-42).",
+   "size": "",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-165",
+  "title": "Bote de basura",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Bote de basura usado, en buen estado.",
+  "photos": [],
+  "status": "vendido",
+  "en": {
+   "title": "Trash can",
+   "description": "Used trash can, good condition.",
+   "size": "",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "title": "Cepillo secador de pelo InfinitiPro by Conair The Knot Dr.",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 90,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Conair",
+  "description": "Cepillo secador (secadora y cepillo en uno) InfinitiPro by Conair The Knot Dr., seca y desenreda al mismo tiempo. Tiene botón de aire frío. Funciona bien.",
+  "code": "MV-166",
+  "photos": [
+   "images/mv-166-1.jpg"
+  ],
+  "status": "vendido",
+  "en": {
+   "title": "InfinitiPro by Conair The Knot Dr. hot air brush dryer",
+   "description": "InfinitiPro by Conair The Knot Dr. hot air brush (dryer and brush in one): dries and detangles at the same time. Has a cool-shot button. Works well.",
+   "size": ""
   }
  }
 ]
