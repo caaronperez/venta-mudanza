@@ -1052,7 +1052,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   var STORES = { "amazon": "Amazon", "a.co": "Amazon", "liverpool": "Liverpool", "homedepot": "Home Depot", "ikea": "IKEA", "mercadolibre": "Mercado Libre",
     "meli.la": "Mercado Libre", "elpalaciodehierro": "Palacio de Hierro", "zara": "Zara Home", "sonos": "Sonos", "govee": "Govee", "vanmoof": "VanMoof",
     "casaeaster": "CasaEaster", "cyberpuerta": "Cyberpuerta", "walmart": "Walmart" };
-  function storeOf(u) { var host = ""; try { host = new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } for (var k in STORES) if (host.indexOf(k) >= 0) return STORES[k]; return host; }
+  function storeOf(u) { var host = ""; try { host = new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } for (var k in STORES) if (k.indexOf(".") >= 0 ? host === k : host.split(".").indexOf(k) >= 0) return STORES[k]; return host; }
   function origLine(it, withLink) {
     var o = Number(it.originalPrice) || 0, p = Number(it.price) || 0;
     if (o <= p) return null;
