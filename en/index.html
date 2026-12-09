@@ -318,7 +318,7 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .howto .ht-q { font-weight: 700; margin: 0 0 8px; }
 .howto .ht-save { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
 .ht-banks { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-.ht-banks button { font-family: inherit; font-weight: 600; font-size: 14px; padding: 6px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+.ht-banks button { font-family: inherit; font-weight: 600; font-size: 13.5px; padding: 5px 10px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
 .ht-banks button[aria-pressed="true"] { border-color: var(--bk, var(--green)); background: var(--bk, var(--green)); color: #fff; }
 .ht-body { display: flex; gap: 14px; align-items: flex-start; }
 .ht-steps { margin: 0; padding: 0; list-style: none; flex: 1; min-width: 0; display: grid; gap: 6px; }
@@ -636,6 +636,10 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       ht1_azteca: "Abre la app Banco Azteca, toca «Pagar» y elige pagar con QR (CoDi®).",
       ht1_mp: "Abre Mercado Pago y toca «Pagar con QR» (el ícono de QR en el inicio).",
       ht1_banamex: "Abre la App Banamex, toca el ícono CoDi® de abajo y elige «Enviar dinero».",
+      ht1_santander: "Abre la app Santander, abre el menú lateral y elige «Cobro Digital (CoDi)»; en cobros y pagos toca «Hacer un pago».",
+      ht1_banorte: "Abre Banorte Móvil, entra a «CoDi®» desde la pantalla inicial y toca «Pagar».",
+      ht1_hsbc: "Abre la app HSBC México, toca «Transferir y pagar» → «CoDi®» → «Pagar con CoDi®» → «Pagar con código QR».",
+      ht1_codi: "Abre la app {bank}, busca la sección «CoDi®» en el menú y toca «Pagar» (o «Pagar con QR»).",
       ht1_otro: "En la app de tu banco busca «CoDi®», «Pagar con QR» o «Escanear».",
       ht2: "Se abre la cámara. Toca «{gal}» para subir la imagen.", ht3: "Elige el QR que guardaste.",
       ht4: "Revisa que diga {name}, escribe {amt} y pon {code} en el concepto. Confirma y listo.",
@@ -701,6 +705,10 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       ht1_azteca: "Open the Banco Azteca app, tap «Pagar» and choose to pay with QR (CoDi®).",
       ht1_mp: "Open Mercado Pago and tap «Pagar con QR» (the QR icon on the home screen).",
       ht1_banamex: "Open the Banamex app, tap the CoDi® icon at the bottom and choose «Enviar dinero».",
+      ht1_santander: "Open the Santander app, open the side menu and choose «Cobro Digital (CoDi)»; under payments tap «Hacer un pago».",
+      ht1_banorte: "Open Banorte Móvil, go into «CoDi®» from the home screen and tap «Pagar».",
+      ht1_hsbc: "Open the HSBC México app, tap «Transferir y pagar» → «CoDi®» → «Pagar con CoDi®» → «Pagar con código QR».",
+      ht1_codi: "Open the {bank} app, find the «CoDi®» section in the menu and tap «Pagar» (or «Pagar con QR»).",
       ht1_otro: "In your bank's app, look for «CoDi®», «Pagar con QR» or «Escanear».",
       ht2: "The camera opens. Tap «{gal}» to upload the image.", ht3: "Pick the QR code you saved.",
       ht4: "Check that it says {name}, enter {amt} and put {code} as the reference. Confirm and you're done.",
@@ -844,9 +852,16 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   // How to pay with the transfer QR, per banking app: animated phone (4 screens) + steps. In-app labels stay in Spanish (the apps are).
   var HT_BANKS = [
     { id: "bbva", name: "BBVA", color: "#072146", home: { kind: "menu", title: "BBVA México", items: ["Mis cuentas", "Transferir", "Operaciones con QR + CoDi®", "Pagar servicios"], hit: 2 }, scan: "Pagos y Cobros CoDi®", gal: "Ir a galería" },
+    { id: "banamex", name: "Banamex", color: "#002D72", home: { kind: "tabs", title: "Banamex", items: ["Inicio", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Enviar dinero", gal: "Galería" },
+    { id: "santander", name: "Santander", color: "#EC0000", home: { kind: "menu", title: "Santander", items: ["Mis cuentas", "Transferencias", "Cobro Digital (CoDi)", "Configuración"], hit: 2 }, scan: "CoDi · Hacer un pago", gal: "Galería" },
+    { id: "banorte", name: "Banorte", color: "#C8102E", home: { kind: "grid", title: "Banorte Móvil", items: ["Transferir", "CoDi®", "Pagar servicios", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "hsbc", name: "HSBC", color: "#DB0011", home: { kind: "grid", title: "HSBC México", items: ["Mis cuentas", "Transferir y pagar", "Tarjetas", "Más"], hit: 1 }, scan: "Pagar con código QR", gal: "Galería" },
     { id: "azteca", name: "Banco Azteca", color: "#00843D", home: { kind: "grid", title: "Banco Azteca", items: ["Enviar", "Pagar", "Cobrar", "Otros"], hit: 1 }, scan: "Pagar con QR · CoDi®", gal: "Galería" },
     { id: "mp", name: "Mercado Pago", color: "#009EE3", home: { kind: "grid", title: "Mercado Pago", items: ["Transferir", "Pagar con QR", "Ingresar dinero", "Más"], hit: 1 }, scan: "Escanear QR", gal: "Galería" },
-    { id: "banamex", name: "Banamex", color: "#002D72", home: { kind: "tabs", title: "Banamex", items: ["Inicio", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Enviar dinero", gal: "Galería" },
+    { id: "scotia", gen: true, name: "Scotiabank", color: "#B5121B", home: { kind: "menu", title: "Scotiabank", items: ["Mis cuentas", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "bancoppel", gen: true, name: "BanCoppel", color: "#0B3C8C", home: { kind: "grid", title: "BanCoppel", items: ["Transferir", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "inbursa", gen: true, name: "Inbursa", color: "#0A2D5C", home: { kind: "menu", title: "Inbursa", items: ["Cuentas", "Transferencias", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "spin", gen: true, name: "Spin by OXXO", color: "#5B2D90", home: { kind: "grid", title: "Spin by OXXO", items: ["Enviar", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
     { id: "otro", name: "", color: "#3F4A44", home: { kind: "grid", title: "Tu banco", items: ["Transferir", "CoDi® / QR", "Pagar", "Más"], hit: 1 }, scan: "Pagar con QR", gal: "Galería" }
   ];
   var HT = { timer: null, bank: null };
@@ -889,7 +904,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     panel.htStart = null;
     if (b) {
       var vars = { gal: b.gal, amt: amt, code: it.code, name: XFER.name };
-      var steps = [t("ht1_" + b.id), t("ht2", vars), t("ht3"), t("ht4", vars)];
+      var steps = [b.gen ? t("ht1_codi", { bank: b.name }) : t("ht1_" + b.id), t("ht2", vars), t("ht3"), t("ht4", vars)];
       var screens = htScreens(b, amt, it.code);
       var phone = h("div", { class: "phone", style: "--bk:" + b.color, "aria-hidden": "true" }, screens);
       var cur = 0, lis;
