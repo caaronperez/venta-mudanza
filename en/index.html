@@ -451,7 +451,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     </div>
     <div class="count-row">
       <p class="count" id="count" aria-live="polite"></p>
-      <button class="watch-all" type="button" id="watch-all" aria-pressed="false" hidden><svg class="i"><use href="#i-bell"/></svg><span data-t="alAll">Avisarme de todas las rebajas</span></button>
+      <button class="watch-all" type="button" id="watch-all" aria-pressed="false" hidden><svg class="i"><use href="#i-bell"/></svg><span data-t="alAll">Avisarme de rebajas y ventas</span></button>
     </div>
     <div class="grid" id="grid"></div>
     <p class="noresults" id="noresults" hidden></p>
@@ -510,7 +510,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
 <dialog id="alerts" class="alerts" aria-labelledby="al-title">
   <div class="al">
     <div class="al-top">
-      <span class="kicker" data-t="alKicker">Avisos de rebaja</span>
+      <span class="kicker" data-t="alKicker">Avisos de rebajas y ventas</span>
       <button class="close" type="button" id="al-close" aria-label="Cerrar" data-t-al="close"><svg class="i"><use href="#i-x"/></svg></button>
     </div>
     <h2 id="al-title"></h2>
@@ -579,11 +579,11 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       waSold: "Hola, vi que vendiste {code} {title}. ¿Tienes algo parecido?", waOffer: "Hola, te ofrezco $____ por {code} · {title} (precio {price}).",
       btnSold: "Preguntar por algo parecido en WhatsApp", btnOffer: "Hazme una oferta en WhatsApp",
       other: "English",
-      alKicker: "Avisos de rebaja", alItem: "Avisarme si baja de precio", alItemOn: "Te aviso si baja de precio ✓",
-      alAll: "Avisarme de todas las rebajas", alAllOn: "Te aviso de todas las rebajas ✓",
-      alTitle1: "Avisarme si baja de precio", alTitleAll: "Avisarme de las rebajas",
-      alLead1: "{code} · {title}, hoy en {price}. Solo te aviso de este artículo, en cuanto baje de precio.", alLeadAll: "Te aviso cada vez que algo de la venta baje de precio.",
-      alPushOn: "Activar notificaciones en este celular", alPushOff: "Desactivar notificaciones en este celular", alWorking: "Un momento…", alQuick1: "Listo ✓ Te llegará una notificación si {code} baja de precio. Para dejarlo, toca la campana otra vez.", alQuickAll: "Listo ✓ Te llegará una notificación cada vez que algo baje de precio.",
+      alKicker: "Avisos de rebajas y ventas", alItem: "Avisarme si baja o se vende", alItemOn: "Te aviso si baja o se vende ✓",
+      alAll: "Avisarme de rebajas y ventas", alAllOn: "Te aviso de rebajas y ventas ✓",
+      alTitle1: "Avisarme si baja de precio o cambia", alTitleAll: "Avisarme de rebajas y ventas",
+      alLead1: "{code} · {title}, hoy en {price}. Solo te aviso de este artículo: si baja de precio, si se aparta o se vende, o si vuelve a la venta.", alLeadAll: "Te aviso cada vez que algo de la venta baje de precio, se aparte, se venda o vuelva a la venta.",
+      alPushOn: "Activar notificaciones en este celular", alPushOff: "Desactivar notificaciones en este celular", alWorking: "Un momento…", alQuick1: "Listo ✓ Te llegará una notificación si {code} baja de precio o cambia de estado. Para dejarlo, toca la campana otra vez.", alQuickAll: "Listo ✓ Te llegará una notificación cada vez que algo baje de precio, se aparte, se venda o vuelva a la venta.",
       alOn: "Listo ✓ Te llegará una notificación a este dispositivo.", alOff: "Listo, ya no te aviso en este dispositivo.",
       alFail: "No se pudo activar. Intenta de nuevo o usa otra opción.",
       alDenied: "Las notificaciones de esta página están bloqueadas. Actívalas en la configuración del navegador o usa otra opción.",
@@ -599,7 +599,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       alIos2: "Elige «Agregar a inicio» y luego «Agregar».", alIos3: "Abre la venta desde el ícono nuevo en tu pantalla de inicio: se abre en este mismo aviso.",
       alIos4: "Toca «Activar notificaciones» y luego «Permitir».",
       alNoPush: "Este navegador no permite notificaciones.",
-      alTg: "Avisarme por Telegram", alTgFast: "Lo más fácil en iPhone:", alTgNote: "Un chat privado con el bot: solo te escribe cuando lo que elegiste baje de precio. Para dejarlo, escribe /parar.", alTgDone: "Ya lo pediste por Telegram ✓ Escribe /lista en el chat para verlo.",
+      alTg: "Avisarme por Telegram", alTgFast: "Lo más fácil en iPhone:", alTgNote: "Un chat privado con el bot: solo te escribe cuando lo que elegiste baje de precio o cambie de estado. Para dejarlo, escribe /parar.", alTgDone: "Ya lo pediste por Telegram ✓ Escribe /lista en el chat para verlo.",
       alWa: "Seguir el canal de WhatsApp", alWaNote: "En el canal publico todas las rebajas."
     },
     en: {
@@ -632,11 +632,11 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       waSold: "Hi, I saw you sold {code} {title}. Do you have something similar?", waOffer: "Hi, I'd offer $____ for {code} · {title} (price {price}).",
       btnSold: "Ask about something similar on WhatsApp", btnOffer: "Make me an offer on WhatsApp",
       other: "Español",
-      alKicker: "Price-drop alerts", alItem: "Tell me if the price drops", alItemOn: "I'll tell you if it drops ✓",
-      alAll: "Tell me about every price drop", alAllOn: "You'll hear about every price drop ✓",
-      alTitle1: "Tell me if the price drops", alTitleAll: "Tell me about price drops",
-      alLead1: "{code} · {title}, now {price}. I'll only tell you about this item, as soon as its price drops.", alLeadAll: "I'll let you know every time something in the sale drops in price.",
-      alPushOn: "Turn on notifications on this phone", alPushOff: "Turn off notifications on this phone", alWorking: "One moment…", alQuick1: "Done ✓ You'll get a notification if {code} drops in price. To stop, tap the bell again.", alQuickAll: "Done ✓ You'll get a notification every time something drops in price.",
+      alKicker: "Price and status alerts", alItem: "Tell me if it drops or sells", alItemOn: "I'll tell you if it drops or sells ✓",
+      alAll: "Tell me about price drops and sales", alAllOn: "You'll hear about price drops and sales ✓",
+      alTitle1: "Tell me if the price drops or it changes", alTitleAll: "Tell me about price drops and sales",
+      alLead1: "{code} · {title}, now {price}. I'll only tell you about this item: if its price drops, if it goes on hold or sells, or if it's back on sale.", alLeadAll: "I'll let you know every time something in the sale drops in price, goes on hold, sells, or is back on sale.",
+      alPushOn: "Turn on notifications on this phone", alPushOff: "Turn off notifications on this phone", alWorking: "One moment…", alQuick1: "Done ✓ You'll get a notification if {code} drops in price or changes status. To stop, tap the bell again.", alQuickAll: "Done ✓ You'll get a notification every time something drops in price, goes on hold, sells, or is back on sale.",
       alOn: "Done ✓ You'll get a notification on this device.", alOff: "Done, no more notifications on this device.",
       alFail: "That didn't work. Try again or pick another option.",
       alDenied: "Notifications are blocked for this page. Turn them on in your browser settings or pick another option.",
@@ -652,7 +652,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       alIos2: "Choose “Add to Home Screen”, then “Add”.", alIos3: "Open the sale from the new icon on your Home Screen: it opens right on this alert.",
       alIos4: "Tap “Turn on notifications”, then “Allow”.",
       alNoPush: "This browser doesn't support notifications.",
-      alTg: "Notify me on Telegram", alTgFast: "Easiest on iPhone:", alTgNote: "A private chat with the bot: it only writes when what you picked drops in price. To stop, send /parar.", alTgDone: "Already set up on Telegram ✓ Send /lista in the chat to see it.",
+      alTg: "Notify me on Telegram", alTgFast: "Easiest on iPhone:", alTgNote: "A private chat with the bot: it only writes when what you picked drops in price or changes status. To stop, send /parar.", alTgDone: "Already set up on Telegram ✓ Send /lista in the chat to see it.",
       alWa: "Follow the WhatsApp channel", alWaNote: "Every price drop is posted in the channel."
     }
   };

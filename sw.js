@@ -1,4 +1,4 @@
-// Price-drop notifications only: no caching, the page always loads fresh from the network.
+// Price-drop and status notifications only: no caching, the page always loads fresh from the network.
 self.addEventListener("install", function () { self.skipWaiting(); });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener("push", function (e) {
@@ -8,7 +8,7 @@ self.addEventListener("push", function (e) {
   // The server sends mirror links (older ones: GitHub Pages); open the same page on whichever address this was installed from (GitHub or the Cloudflare mirror).
   var m = typeof d.url === "string" ? /^https:\/\/(caaronperez\.github\.io\/venta-(mudanza|vecinos)|venta-(mudanza|vecinos)\.caaronperez\.workers\.dev)\//.exec(d.url) : null;
   var url = m ? scope + d.url.slice(m[0].length) : scope;
-  e.waitUntil(self.registration.showNotification(d.title || "Bajó de precio", {
+  e.waitUntil(self.registration.showNotification(d.title || "Venta de mudanza", {
     body: d.body || "",
     icon: scope + "brand/icon-192.png",
     badge: scope + "brand/icon-192.png",
