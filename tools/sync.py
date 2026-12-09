@@ -389,12 +389,12 @@ def share_pages():
 
 WATCH = {
     "es": {"hl": "es", "dir": "precios", "price": "Precio con Mercado Pago", "cash": "Efectivo o transferencia", "was": "Antes",
-           "status": "Estado", "st": {"disponible": "Disponible", "oferta": "Oferta en proceso", "apartado": "Apartado", "vendido": "Vendido"},
+           "status": "Estado", "st": {"disponible": "Disponible", "oferta": "Apartado · venta en proceso", "apartado": "Apartado", "vendido": "Vendido"},
            "buy": "Ver y comprar en la venta", "all": "Todos los precios", "listT": "Precios de la venta de mudanza",
            "note": "Página para seguir el precio: aquí solo cambia el precio y el estado. Para comprar, abre la venta.",
            "listNote": "Lista de precios para que Safari te avise de rebajas. Para comprar, abre la venta.", "upd": "Actualizado"},
     "en": {"hl": "en", "dir": "precios", "price": "Price with Mercado Pago", "cash": "Cash or bank transfer", "was": "Was",
-           "status": "Status", "st": {"disponible": "Available", "oferta": "Offer in progress", "apartado": "On hold", "vendido": "Sold"},
+           "status": "Status", "st": {"disponible": "Available", "oferta": "Set aside · sale pending", "apartado": "On hold", "vendido": "Sold"},
            "buy": "See and buy in the sale", "all": "All prices", "listT": "Moving sale prices",
            "note": "Price-tracking page: only the price and status change here. To buy, open the sale.",
            "listNote": "Price list so Safari can tell you about price drops. To buy, open the sale.", "upd": "Updated"},

@@ -649,7 +649,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       fine: "Paga con Mercado Pago y envía tu comprobante por WhatsApp para coordinar la entrega. El pago en efectivo es solo para recoger en persona.",
       daysLeft: "Hasta el 13 de diciembre · quedan {n} días", lastDay: "Último día", lastItems: "Últimos artículos",
       waEmpty: "Hola, vi tu venta de mudanza. ¿Tienes…?", waFoot: "Hola, vi tu venta de mudanza.",
-      sold: "Vendido", held: "Apartado", offer: "Oferta en proceso", offerNote: "Hay una oferta en proceso. Si no se concreta, se vuelve a habilitar el pago.", unlockNote: "¿Te lo aparté? Escribe la frase que te mandé para pagar:", unlockPh: "Frase secreta", unlockBtn: "Desbloquear", unlockBad: "Esa frase no coincide. Revisa el mensaje que te mandé.", unlockOk: "Apartado para ti ✓ Ya puedes pagar.", deal: "Rebajado", soon: "Foto pronto", msiTag: "3 MSI",
+      sold: "Vendido", held: "Apartado", offer: "Apartado · venta en proceso", offerNote: "Lo aparté para alguien y la venta está en proceso. Si no se concreta, vuelve a estar disponible.", unlockNote: "¿Te lo aparté? Escribe la frase que te mandé para pagar:", unlockPh: "Frase secreta", unlockBtn: "Desbloquear", unlockBad: "Esa frase no coincide. Revisa el mensaje que te mandé.", unlockOk: "Apartado para ti ✓ Ya puedes pagar.", deal: "Rebajado", soon: "Foto pronto", msiTag: "3 MSI",
       orMsi: "o 3 MSI de {amt} con Mercado Pago", orMsiA: "o ", orMsiB: "3 MSI de {amt}", orMsiC: " con Mercado Pago", cashAt: "Efectivo al recoger: {amt}", was: "Rebajado ", orig: "Precio original: ",
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
@@ -724,7 +724,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       fine: "Pay with Mercado Pago and send me your receipt on WhatsApp to arrange pickup. The cash price is for in-person pickup only.",
       daysLeft: "Until December 13 · {n} days left", lastDay: "Last day", lastItems: "Last items",
       waEmpty: "Hi, I saw your moving sale. Do you have…?", waFoot: "Hi, I saw your moving sale.",
-      sold: "Sold", held: "On hold", offer: "Offer pending", offerNote: "An offer is in progress. If it falls through, payment opens again.", unlockNote: "Did I set it aside for you? Type the phrase I sent you to pay:", unlockPh: "Secret phrase", unlockBtn: "Unlock", unlockBad: "That phrase doesn't match. Check the message I sent you.", unlockOk: "Set aside for you ✓ You can pay now.", deal: "Reduced", soon: "Photo soon", msiTag: "3 MSI",
+      sold: "Sold", held: "On hold", offer: "Set aside · sale pending", offerNote: "I set this aside for someone and the sale is in progress. If it falls through, it will be available again.", unlockNote: "Did I set it aside for you? Type the phrase I sent you to pay:", unlockPh: "Secret phrase", unlockBtn: "Unlock", unlockBad: "That phrase doesn't match. Check the message I sent you.", unlockOk: "Set aside for you ✓ You can pay now.", deal: "Reduced", soon: "Photo soon", msiTag: "3 MSI",
       orMsi: "or 3 interest-free payments of {amt} with Mercado Pago", orMsiA: "or ", orMsiB: "3 interest-free payments of {amt}", orMsiC: " with Mercado Pago", cashAt: "Cash at pickup: {amt}", was: "Reduced ", orig: "Original price: ",
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
@@ -1095,9 +1095,9 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var code = String(it.code || "");
     var prices = [it.price, cashPrice(it), it.originalPrice].filter(function (n) { return Number(n) > 0; })
       .map(function (n) { n = Math.round(Number(n)); return n + " $" + n + " " + n.toLocaleString("es-MX"); });
-    var st = it.status === "vendido" ? "vendido" : it.status === "apartado" ? "apartado" : it.status === "oferta" ? "oferta en proceso" : "disponible";
+    var st = it.status === "vendido" ? "vendido" : it.status === "apartado" ? "apartado" : it.status === "oferta" ? "apartado venta en proceso oferta" : "disponible";
     var en = it.en && typeof it.en === "object" ? it.en : {};
-    var stEn = st === "vendido" ? "sold" : st === "apartado" ? "on hold" : it.status === "oferta" ? "offer pending" : "available";
+    var stEn = st === "vendido" ? "sold" : st === "apartado" ? "on hold" : it.status === "oferta" ? "set aside sale pending offer" : "available";
     it._hay = fold([code, code.replace(/[^a-z0-9]/gi, ""), code.replace(/^MV-0?/i, ""), it.title, it.description, it.category, it.condition, it.size, it.brand, st, prices.join(" "),
       en.title, en.description, en.size, en.condition, CAT_EN[it.category], COND_EN[it.condition], stEn].join(" \n "));
     return it._hay;
