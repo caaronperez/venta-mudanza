@@ -799,7 +799,8 @@
    "description": "Black Merax sideboard/buffet with a curved fluted front and adjustable shelves, 121 x 42 x 76 cm. Note: some paint marks and small scuffs on the leg tips. Lots of storage for a dining or living room.",
    "size": "121 x 42 x 76 cm"
   },
-  "lockPay": true
+  "lockPay": true,
+  "unlockHash": "b293d28c9e978bd99cafe238c90a1f22fd849f4b5349a09b160ee19411a38c3f"
  },
  {
   "code": "MV-32",
@@ -883,7 +884,8 @@
   "qty": 4,
   "allPrice": 1280,
   "wasPrice": 430,
-  "lockPay": true
+  "lockPay": true,
+  "unlockHash": "f6aee5e4c8858f8e23001abba8bed9bc146262162bcfa63eb68cdc98f97fdf58"
  },
  {
   "code": "MV-35",
@@ -1500,7 +1502,8 @@
    "description": "Pair of gold wall sconces with arched mirrors and glass candle holders. Decorative and in good condition; sold together.",
    "size": "About 20 x 40 cm each"
   },
-  "lockPay": true
+  "lockPay": true,
+  "unlockHash": "fd7a48044d84e913ebef536a5b1932ece983fbb0ec342634f62b6ce12380aa29"
  },
  {
   "code": "MV-59",
