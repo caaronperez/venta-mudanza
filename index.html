@@ -133,6 +133,12 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .gallery .main .ribbon { font-size: 16px; padding: 10px 14px; }
 .msi-tag { position: absolute; right: 12px; bottom: 12px; display: flex; align-items: center; gap: 8px; background: #fff; color: #0a0080; font: 800 17px/1 var(--sans); padding: 7px 13px 7px 10px; border-radius: 999px; box-shadow: 0 6px 16px -6px rgba(0,0,0,.45); }
 .card .ph .msi-tag img { height: 24px; width: auto; display: block; object-fit: contain; }
+.mlock { display: inline-flex; width: 17px; height: 19px; flex: none; }
+.mlock svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.mlock .sh { animation: mlockSh 3.6s ease-in-out infinite; }
+@keyframes mlockSh { 0%, 12% { transform: translateY(-3px); } 26%, 100% { transform: translateY(0); } }
+.mppill .mlock { margin-left: 4px; width: 15px; height: 17px; }
+@media (prefers-reduced-motion: reduce) { .mlock .sh { animation: none; } }
 .card.is-sold .ph img { filter: grayscale(1); opacity: .55; }
 .card .meta { padding: 14px 16px 16px; display: grid; gap: 3px; align-content: start; }
 .code { font-size: 13px; color: var(--muted); letter-spacing: .02em; }
@@ -979,11 +985,17 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     if (o <= p) return null;
     return h("div", { class: "orig" }, [t("orig"), h("s", { text: money(o) }), h("span", { class: "save", text: "-" + Math.round((1 - p / o) * 100) + "%" })]);
   }
+  // Small padlock next to "3 MSI" (photo badge + pay button): the card is entered on Mercado Pago, never on this site.
+  function miniLock() {
+    var sp = h("span", { class: "mlock", title: t("safeTitle"), "aria-label": t("safeTitle"), role: "img" });
+    sp.innerHTML = '<svg viewBox="0 0 20 22" aria-hidden="true"><path class="sh" d="M6 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="#1B9C55" stroke-width="2.4" stroke-linecap="round"/><rect x="3" y="9.5" width="14" height="11" rx="2.6" fill="#1B9C55"/><circle cx="10" cy="14.4" r="1.6" fill="#fff"/><rect x="9.3" y="15" width="1.4" height="2.8" rx=".7" fill="#fff"/></svg>';
+    return sp;
+  }
   function mpBtn(cls, after, amt, href) {
     var msiOk = Number(String(amt).replace(/\D/g, "")) <= 300000;
     return h("a", { class: "btn mp " + cls, href: href, target: "_blank", rel: "noopener" }, [
       h("span", { class: "lbl" }, [h("span", { class: "mppill" }, [h("img", { class: "mplogo", src: ROOT + "brand/mercadopago-color-horizontal.svg", alt: "Mercado Pago" }),
-        msiOk ? h("b", { text: "3 MSI" }) : null]), h("span", { text: t("btnPay") + " " + after })]),
+        msiOk ? h("b", { text: "3 MSI" }) : null, miniLock()]), h("span", { text: t("btnPay") + " " + after })]),
       h("span", { class: "amt", text: amt })
     ]);
   }
@@ -1049,7 +1061,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
         rib && !sold ? h("span", { class: "ribbon", text: rib }) : null,
         vsrc ? vid(vsrc, posterOf(it)) : pic ? h("img", { src: pic, alt: tr(it, "title"), loading: "lazy" }) : h("div", { class: "noimg", text: t("soon") }),
         sold ? h("span", { class: "badge sold", text: t("sold") }) : held ? h("span", { class: "badge", text: heldLabel(it) }) : wasLine(it) ? h("span", { class: "badge deal", text: t("deal") }) : null,
-        sold || useBbva ? null : h("span", { class: "msi-tag" }, [h("img", { src: ROOT + "brand/mp-logo.svg", alt: "Mercado Pago" }), h("span", { text: t("msiTag") })])
+        sold || useBbva ? null : h("span", { class: "msi-tag" }, [h("img", { src: ROOT + "brand/mp-logo.svg", alt: "Mercado Pago" }), h("span", { text: t("msiTag") }), miniLock()])
       ]);
       var meta = h("div", { class: "meta" }, [
         h("span", { class: "code" }, [it.code, alWatching(it.code) ? icon("i-bell", "wmark") : null]),
