@@ -303,6 +303,64 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 .xfer-box .xbtns button, .xfer-box .xbtns a { font: 600 15px var(--sans, inherit); padding: 8px 12px; border-radius: 8px; border: 1px solid #10241A; background: linear-gradient(180deg, #355C47 0%, #1E3A2B 100%); color: var(--paper); text-decoration: none; cursor: pointer;
   box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 0 #0B1A12, 0 8px 14px rgba(30,58,43,.25); margin-bottom: 4px; }
 @media (max-width: 520px) { .xfer-box { grid-template-columns: 1fr; } .xfer-box .qr { grid-row: auto; justify-self: center; } }
+.safe-box { display: flex; gap: 12px; align-items: center; font-size: 15px; line-height: 1.35; background: #EAF3EB; border: 1px solid #C3DBC8; border-radius: 10px; padding: 10px 12px; }
+.safe-box b { color: #1B6B3A; }
+.safe-box .lock { flex: none; width: 40px; height: 40px; }
+.lock .shackle { animation: lockShackle 3.6s ease-in-out infinite; }
+.lock .ok { transform-box: fill-box; transform-origin: center; animation: lockOk 3.6s ease-in-out infinite; }
+.lock .body { animation: lockBody 3.6s ease-in-out infinite; }
+@keyframes lockShackle { 0%, 12% { transform: translateY(-6px); } 30%, 100% { transform: translateY(0); } }
+@keyframes lockOk { 0%, 30% { opacity: 0; transform: scale(.3); } 40% { opacity: 1; transform: scale(1.15); } 48%, 88% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+@keyframes lockBody { 0%, 28% { fill: #8FA898; } 34%, 100% { fill: #1B6B3A; } }
+.xfer-box .xbtns .ht-toggle { background: var(--green); color: #fff; flex-basis: 100%; text-align: center; }
+.howto { grid-column: 1 / -1; border-top: 1px dashed var(--line); padding-top: 12px; }
+.howto[hidden] { display: none; }
+.howto .ht-q { font-weight: 700; margin: 0 0 8px; }
+.howto .ht-save { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.ht-banks { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.ht-banks button { font-family: inherit; font-weight: 600; font-size: 14px; padding: 6px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+.ht-banks button[aria-pressed="true"] { border-color: var(--bk, var(--green)); background: var(--bk, var(--green)); color: #fff; }
+.ht-body { display: flex; gap: 14px; align-items: flex-start; }
+.ht-steps { margin: 0; padding: 0; list-style: none; flex: 1; min-width: 0; display: grid; gap: 6px; }
+.ht-steps li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; font-size: 14px; line-height: 1.35; padding: 6px 8px; border-radius: 8px; cursor: pointer; opacity: .55; transition: opacity .3s, background .3s; }
+.ht-steps li.on { opacity: 1; background: var(--sage); }
+.ht-steps li span.n { width: 22px; height: 22px; border-radius: 50%; background: var(--bk, var(--green)); color: #fff; font: 700 12px/22px sans-serif; text-align: center; }
+.ht-note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.phone { flex: none; position: relative; width: 150px; height: 290px; border: 6px solid #15171A; border-radius: 26px; background: #fff; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.18); font: 10px/1.25 -apple-system, "Segoe UI", Roboto, sans-serif; color: #222; }
+.phone::before { content: ""; position: absolute; top: 4px; left: 50%; width: 46px; height: 11px; margin-left: -23px; border-radius: 8px; background: #000; z-index: 5; }
+.phone .scr { position: absolute; inset: 0; opacity: 0; transition: opacity .45s; display: flex; flex-direction: column; }
+.phone .scr.on { opacity: 1; }
+.phone .bar { background: var(--bk); color: #fff; padding: 22px 8px 8px; font-weight: 700; font-size: 10.5px; text-align: center; }
+.phone .menu { padding: 6px; display: grid; gap: 5px; }
+.phone .menu div { padding: 7px 6px; border-radius: 6px; background: #F1F3F5; }
+.phone .grid { padding: 14px 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 6px; text-align: center; }
+.phone .grid div::before { content: ""; display: block; width: 30px; height: 30px; margin: 0 auto 4px; border-radius: 50%; background: #EEF1EF; border: 1.5px solid var(--bk); }
+.phone .cards { padding: 8px; display: grid; gap: 6px; flex: 1; align-content: start; }
+.phone .cards i { display: block; height: 34px; border-radius: 6px; background: #F1F3F5; }
+.phone .tabs { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ddd; text-align: center; padding: 6px 0 10px; font-size: 9px; }
+.phone .cam { flex: 1; position: relative; background: #2A2626; display: flex; align-items: center; justify-content: center; }
+.phone .cam::before { content: ""; position: absolute; width: 96px; height: 96px; border: 2px solid #2BB3B1; border-radius: 6px; }
+.phone .cam img { width: 70px; height: 70px; opacity: .35; image-rendering: pixelated; }
+.phone .cam .line { position: absolute; left: 50%; width: 2px; height: 80px; background: #fff; animation: htScan 1.4s ease-in-out infinite alternate; }
+@keyframes htScan { from { transform: translateX(-38px); } to { transform: translateX(38px); } }
+.phone .galbtn { background: #4A4646; color: #fff; text-align: center; padding: 10px 6px 16px; font-weight: 600; }
+.phone .galbtn span { padding: 3px 6px; }
+.phone .tiles { padding: 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.phone .tiles i { display: block; aspect-ratio: 1; border-radius: 3px; background: linear-gradient(135deg, #D9D3C7, #B9C4B4); }
+.phone .tiles i.q { background: #fff center / 86% no-repeat; border: 1px solid #ccc; }
+.phone .conf { padding: 8px; display: grid; gap: 5px; }
+.phone .conf div { display: flex; justify-content: space-between; gap: 4px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+.phone .conf div b { text-align: right; overflow-wrap: anywhere; }
+.phone .cbtn { margin: 6px 8px; padding: 8px; border-radius: 16px; background: var(--bk); color: #fff; text-align: center; font-weight: 700; }
+.phone .done { position: absolute; left: 50%; top: 76%; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; background: #1B9C55; color: #fff; font: 700 26px/46px sans-serif; text-align: center; opacity: 0; transform: scale(.4); }
+.phone .scr.on .done { animation: htDone 2.6s ease 1.2s forwards; }
+@keyframes htDone { 0% { opacity: 0; transform: scale(.4); } 25% { opacity: 1; transform: scale(1.1); } 40%, 100% { opacity: 1; transform: scale(1); } }
+.phone .hit { position: relative; outline: 2px solid #F5B400; outline-offset: 1px; border-radius: 6px; }
+.phone .scr.on .hit::after { content: ""; position: absolute; right: 18%; bottom: 10%; width: 16px; height: 16px; border-radius: 50%; background: rgba(245,180,0,.55); border: 2px solid #F5B400; animation: htTap 1.3s ease-out .4s infinite; pointer-events: none; }
+@keyframes htTap { 0% { transform: scale(.5); opacity: 1; } 70% { transform: scale(1.5); opacity: 0; } 100% { opacity: 0; } }
+@media (max-width: 560px) { .ht-body { flex-direction: column; align-items: center; } .ht-steps { width: 100%; } .phone { width: 160px; height: 300px; } }
+@media (prefers-reduced-motion: reduce) { .lock *, .phone *, .phone .scr { animation: none !important; transition: none !important; } .lock .ok, .phone .scr.on .done { opacity: 1; transform: none; } }
+
 .card .cash { font-size: 14px; font-weight: 600; color: var(--green); }
 .btn.cashbtn { background: var(--paper); border-color: var(--green); color: var(--green); }
 .facts { margin: 0; display: grid; grid-template-columns: 170px 1fr; font-size: 17px; }
@@ -496,6 +554,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       <div id="m-orig"></div>
       <div class="actions" id="m-actions"></div>
       <div class="msi-box" id="m-msi"></div>
+      <div class="safe-box" id="m-safe"></div>
       <div class="msi-box" id="m-spei"></div>
       <div class="cash-box" id="m-cash"></div>
       <div class="xfer-box" id="m-xfer"></div>
@@ -570,7 +629,19 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
       photo: "{t} · foto {i} de {n}", zoom: "Ampliar", prev: "Foto anterior", next: "Foto siguiente", seePhoto: "Ver foto {i}",
-      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE, tarjeta o celular, o escanea el QR desde la app de tu banco. Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferCard: "Tarjeta", xferPhone: "Celular", xferCopyCard: "Copiar tarjeta", xferCardCopied: "Tarjeta copiada ✓", xferWa: "Ya transferí: avisar por WhatsApp", xferMsg: "Hola, te transferí {amt} por {code} · {title}. Te mando el comprobante para coordinar la entrega.", xferQrAlt: "Código QR para transferir", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger (o por transferencia directa, abajo), del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
+      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE, tarjeta o celular, o escanea el QR desde la app de tu banco (abajo te digo cómo). Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferCard: "Tarjeta", xferPhone: "Celular", xferCopyCard: "Copiar tarjeta", xferCardCopied: "Tarjeta copiada ✓", safeTitle: "Pago 100% seguro.", safeText: "Pagas dentro de Mercado Pago: yo nunca veo tu número de tarjeta ni tus datos bancarios, solo me llega el aviso de que se pagó.",
+      htBtn: "¿Cómo pago con el QR?", htSaveBtn: "Guardar QR", htQ: "¿Con qué app vas a pagar?", htOther: "Otro banco",
+      htSave: "Primero toca «Guardar QR» para tenerlo en tu galería (en iPhone elige «Guardar imagen»). Si estás viendo esto en otra pantalla, puedes escanearlo directo.",
+      ht1_bbva: "Abre la app BBVA México, toca el menú ☰ junto a tu nombre y elige «Operaciones con QR + CoDi®».",
+      ht1_azteca: "Abre la app Banco Azteca, toca «Pagar» y elige pagar con QR (CoDi®).",
+      ht1_mp: "Abre Mercado Pago y toca «Pagar con QR» (el ícono de QR en el inicio).",
+      ht1_banamex: "Abre la App Banamex, toca el ícono CoDi® de abajo y elige «Enviar dinero».",
+      ht1_otro: "En la app de tu banco busca «CoDi®», «Pagar con QR» o «Escanear».",
+      ht2: "Se abre la cámara. Toca «{gal}» para subir la imagen.", ht3: "Elige el QR que guardaste.",
+      ht4: "Revisa que diga {name}, escribe {amt} y pon {code} en el concepto. Confirma y listo.",
+      htNote: "¿Tu app no lee el QR? Haz una transferencia normal: toca «Copiar CLABE» y pégala en «Transferir». Luego mándame WhatsApp con tu comprobante.",
+      htNoteMp: "Si Mercado Pago no reconoce el QR, toca «Transferir» y pega mi CLABE (botón «Copiar CLABE»). Luego mándame WhatsApp con tu comprobante.",
+      htPhotos: "Fotos", htConfirmTitle: "Confirmar pago", htTo: "Para", htAmt: "Monto", htRef: "Concepto", htConfirm: "Confirmar", xferWa: "Ya transferí: avisar por WhatsApp", xferMsg: "Hola, te transferí {amt} por {code} · {title}. Te mando el comprobante para coordinar la entrega.", xferQrAlt: "Código QR para transferir", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger (o por transferencia directa, abajo), del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
       fCond: "Estado", fSize: "Medidas", fBrand: "Marca", fPickup: "Recoger en", fShip: "Envío", ship: "Por tu cuenta: Lalamove, Uber Flash o DiDi Entrega",
       planH: "Paga con tarjeta en {n} pagos", planP: "Mercado Pago acepta hasta $300,000 por pago con tarjeta. Haz los {n} pagos (suman {total}) y mándame los comprobantes por WhatsApp.", planI: "Pago {i} de {n}",
       paidMark: "Pagado ✓", leftN: "Faltan {left} de {n} pagos ({amt}) para llevártelo", left1: "Falta 1 pago ({amt}) para llevártelo",
@@ -623,7 +694,19 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
       photo: "{t} · photo {i} of {n}", zoom: "Zoom", prev: "Previous photo", next: "Next photo", seePhoto: "See photo {i}",
-      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE, card or phone number, or scan the QR code from your bank's app. Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferCard: "Card", xferPhone: "Phone", xferCopyCard: "Copy card", xferCardCopied: "Card copied ✓", xferWa: "I sent it: text me on WhatsApp", xferMsg: "Hi, I sent you {amt} for {code} · {title}. Here is my receipt so we can arrange pickup.", xferQrAlt: "QR code to transfer", cashBox: "Cash price: ", cashNote: "Paid in person at pickup (or by direct transfer, below), from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
+      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE, card or phone number, or scan the QR code from your bank's app (see how below). Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferCard: "Card", xferPhone: "Phone", xferCopyCard: "Copy card", xferCardCopied: "Card copied ✓", safeTitle: "100% secure payment.", safeText: "You pay inside Mercado Pago: I never see your card number or bank details, I only get a notice that it was paid.",
+      htBtn: "How do I pay with the QR?", htSaveBtn: "Save QR", htQ: "Which app will you pay with?", htOther: "Other bank",
+      htSave: "First tap «Save QR» so it's in your photos (on iPhone choose «Save Image»). If you're viewing this on another screen, you can scan it directly.",
+      ht1_bbva: "Open the BBVA México app, tap the ☰ menu next to your name and choose «Operaciones con QR + CoDi®».",
+      ht1_azteca: "Open the Banco Azteca app, tap «Pagar» and choose to pay with QR (CoDi®).",
+      ht1_mp: "Open Mercado Pago and tap «Pagar con QR» (the QR icon on the home screen).",
+      ht1_banamex: "Open the Banamex app, tap the CoDi® icon at the bottom and choose «Enviar dinero».",
+      ht1_otro: "In your bank's app, look for «CoDi®», «Pagar con QR» or «Escanear».",
+      ht2: "The camera opens. Tap «{gal}» to upload the image.", ht3: "Pick the QR code you saved.",
+      ht4: "Check that it says {name}, enter {amt} and put {code} as the reference. Confirm and you're done.",
+      htNote: "App won't read the QR? Make a regular transfer: tap «Copy CLABE» and paste it under «Transferir». Then text me your receipt on WhatsApp.",
+      htNoteMp: "If Mercado Pago doesn't recognize the QR, tap «Transferir» and paste my CLABE («Copy CLABE» button). Then text me your receipt on WhatsApp.",
+      htPhotos: "Photos", htConfirmTitle: "Confirm payment", htTo: "To", htAmt: "Amount", htRef: "Reference", htConfirm: "Confirm", xferWa: "I sent it: text me on WhatsApp", xferMsg: "Hi, I sent you {amt} for {code} · {title}. Here is my receipt so we can arrange pickup.", xferQrAlt: "QR code to transfer", cashBox: "Cash price: ", cashNote: "Paid in person at pickup (or by direct transfer, below), from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
       fCond: "Condition", fSize: "Size", fBrand: "Brand", fPickup: "Pickup at", fShip: "Delivery", ship: "Your own: Lalamove, Uber Flash or DiDi Entrega",
       planH: "Pay by card in {n} payments", planP: "Mercado Pago accepts up to $300,000 per card payment. Make all {n} payments (they add up to {total}) and send me the receipts on WhatsApp.", planI: "Payment {i} of {n}",
       paidMark: "Paid ✓", leftN: "{left} of {n} payments left ({amt}) to take it home", left1: "1 payment left ({amt}) to take it home",
@@ -757,6 +840,79 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       }).catch(function () {});
     } });
   }
+  var LOCK_SVG = '<svg class="lock" viewBox="0 0 40 40" aria-hidden="true"><path class="shackle" d="M13 18v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#1B6B3A" stroke-width="3.2" stroke-linecap="round"/><rect class="body" x="9" y="17" width="22" height="18" rx="4" fill="#1B6B3A"/><circle cx="20" cy="25" r="2.4" fill="#fff"/><rect x="19" y="26" width="2" height="4" rx="1" fill="#fff"/><g class="ok"><circle cx="31" cy="31" r="7" fill="#2DBE6C" stroke="#fff" stroke-width="1.5"/><path d="M27.8 31.2l2.2 2.2 4.2-4.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>';
+  // How to pay with the transfer QR, per banking app: animated phone (4 screens) + steps. In-app labels stay in Spanish (the apps are).
+  var HT_BANKS = [
+    { id: "bbva", name: "BBVA", color: "#072146", home: { kind: "menu", title: "BBVA México", items: ["Mis cuentas", "Transferir", "Operaciones con QR + CoDi®", "Pagar servicios"], hit: 2 }, scan: "Pagos y Cobros CoDi®", gal: "Ir a galería" },
+    { id: "azteca", name: "Banco Azteca", color: "#00843D", home: { kind: "grid", title: "Banco Azteca", items: ["Enviar", "Pagar", "Cobrar", "Otros"], hit: 1 }, scan: "Pagar con QR · CoDi®", gal: "Galería" },
+    { id: "mp", name: "Mercado Pago", color: "#009EE3", home: { kind: "grid", title: "Mercado Pago", items: ["Transferir", "Pagar con QR", "Ingresar dinero", "Más"], hit: 1 }, scan: "Escanear QR", gal: "Galería" },
+    { id: "banamex", name: "Banamex", color: "#002D72", home: { kind: "tabs", title: "Banamex", items: ["Inicio", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Enviar dinero", gal: "Galería" },
+    { id: "otro", name: "", color: "#3F4A44", home: { kind: "grid", title: "Tu banco", items: ["Transferir", "CoDi® / QR", "Pagar", "Más"], hit: 1 }, scan: "Pagar con QR", gal: "Galería" }
+  ];
+  var HT = { timer: null, bank: null };
+  try { HT.bank = localStorage.getItem("htBank"); } catch (e) {}
+  function saveQr() {
+    var url = ROOT + CONFIG.xferQr, name = "qr-transferencia.png";
+    fetch(url).then(function (r) { return r.blob(); }).then(function (b) {
+      var f = typeof File === "function" ? new File([b], name, { type: "image/png" }) : null;
+      if (f && navigator.canShare && navigator.canShare({ files: [f] })) return navigator.share({ files: [f] });
+      var a = h("a", { href: URL.createObjectURL(b), download: name });
+      document.body.appendChild(a); a.click(); a.remove();
+    }).catch(function (e) { if (!e || e.name !== "AbortError") window.open(url, "_blank", "noopener"); });
+  }
+  function htScreens(b, amt, code) {
+    var hm = b.home, home;
+    function items(cls) { return h("div", { class: cls }, hm.items.map(function (x, i) { return h("div", { class: i === hm.hit ? "hit" : null, text: x }); })); }
+    if (hm.kind === "tabs") home = h("div", { class: "cards" }, [h("i"), h("i"), h("i")]);
+    else home = items(hm.kind);
+    var s1 = h("div", { class: "scr" }, [h("div", { class: "bar", text: hm.title }), home, hm.kind === "tabs" ? items("tabs") : null]);
+    var s2 = h("div", { class: "scr" }, [h("div", { class: "bar", text: b.scan }),
+      h("div", { class: "cam" }, [h("img", { src: ROOT + CONFIG.xferQr, alt: "" }), h("div", { class: "line" })]),
+      h("div", { class: "galbtn" }, [h("span", { class: "hit", text: b.gal })])]);
+    var tiles = [];
+    for (var i = 0; i < 9; i++) tiles.push(i === 4 ? h("i", { class: "q hit", style: "background-image:url('" + ROOT + CONFIG.xferQr + "')" }) : h("i"));
+    var s3 = h("div", { class: "scr" }, [h("div", { class: "bar", text: t("htPhotos") }), h("div", { class: "tiles" }, tiles)]);
+    function row(k, v) { return h("div", null, [h("span", { text: k }), h("b", { text: v })]); }
+    var s4 = h("div", { class: "scr" }, [h("div", { class: "bar", text: t("htConfirmTitle") }),
+      h("div", { class: "conf" }, [row(t("htTo"), XFER.name), row(t("xferBank"), XFER.bank), row(t("htAmt"), amt), row(t("htRef"), code)]),
+      h("div", { class: "cbtn hit", text: t("htConfirm") }), h("div", { class: "done", text: "✓" })]);
+    return [s1, s2, s3, s4];
+  }
+  function htRender(panel, it, amt) {
+    if (HT.timer) { clearInterval(HT.timer); HT.timer = null; }
+    var b = HT_BANKS.filter(function (x) { return x.id === HT.bank; })[0];
+    var chips = h("div", { class: "ht-banks", role: "group" }, HT_BANKS.map(function (x) {
+      return h("button", { type: "button", "aria-pressed": b && b.id === x.id ? "true" : "false", style: "--bk:" + x.color, text: x.name || t("htOther"),
+        onclick: function () { HT.bank = x.id; try { localStorage.setItem("htBank", x.id); } catch (e) {} htRender(panel, it, amt); } });
+    }));
+    var kids = [h("p", { class: "ht-q", text: t("htQ") }), chips];
+    panel.htStart = null;
+    if (b) {
+      var vars = { gal: b.gal, amt: amt, code: it.code, name: XFER.name };
+      var steps = [t("ht1_" + b.id), t("ht2", vars), t("ht3"), t("ht4", vars)];
+      var screens = htScreens(b, amt, it.code);
+      var phone = h("div", { class: "phone", style: "--bk:" + b.color, "aria-hidden": "true" }, screens);
+      var cur = 0, lis;
+      var go = function (i) { cur = i; screens.forEach(function (sc, j) { sc.classList.toggle("on", j === i); }); lis.forEach(function (li, j) { li.classList.toggle("on", j === i); }); };
+      var restart = function () {
+        if (HT.timer) clearInterval(HT.timer);
+        HT.timer = null;
+        if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        HT.timer = setInterval(function () {
+          if (!document.body.contains(phone) || !modal.open || panel.hidden) { clearInterval(HT.timer); HT.timer = null; return; }
+          go((cur + 1) % screens.length);
+        }, 3400);
+      };
+      lis = steps.map(function (txt, i) { return h("li", { onclick: function () { go(i); restart(); } }, [h("span", { class: "n", text: String(i + 1) }), h("span", { text: txt })]); });
+      go(0);
+      kids.push(h("p", { class: "ht-save", text: t("htSave") }),
+        h("div", { class: "ht-body", style: "--bk:" + b.color }, [phone, h("ol", { class: "ht-steps" }, lis)]),
+        h("p", { class: "ht-note", text: t(b.id === "mp" ? "htNoteMp" : "htNote") }));
+      panel.htStart = restart;
+    }
+    panel.replaceChildren.apply(panel, kids);
+    if (b && !panel.hidden) panel.htStart();
+  }
   function renderXfer(it, hide) {
     var xb = document.getElementById("m-xfer"), xamt = money(cashPrice(it));
     var clabe = CLABE;
@@ -766,6 +922,13 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     if (XFER.phone) rows.push(h("dt", { text: t("xferPhone") }), h("dd", { class: "clabe", text: XFER.phone }));
     rows.push(h("dt", { text: t("xferName") }), h("dd", { text: XFER.name }), h("dt", { text: t("xferBank") }), h("dd", { text: XFER.bank }));
     var btns = [];
+    var ht = h("div", { class: "howto", hidden: true });
+    htRender(ht, it, xamt);
+    btns.push(h("button", { type: "button", class: "ht-toggle", "aria-expanded": "false", text: t("htBtn"), onclick: function (e) {
+      ht.hidden = !ht.hidden; e.currentTarget.setAttribute("aria-expanded", String(!ht.hidden));
+      if (!ht.hidden && ht.htStart) ht.htStart();
+    } }));
+    btns.push(h("button", { type: "button", text: t("htSaveBtn"), onclick: saveQr }));
     if (clabe) btns.push(copyBtn(t("xferCopy"), t("xferCopied"), clabe));
     if (XFER.card) btns.push(copyBtn(t("xferCopyCard"), t("xferCardCopied"), XFER.card));
     btns.push(h("a", { href: waLink(t("xferMsg", { amt: xamt, code: it.code, title: tr(it, "title") })), target: "_blank", rel: "noopener", text: t("xferWa") }));
@@ -774,8 +937,9 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
         h("small", { text: t("xferNote", { code: it.code }) })]),
       h("img", { class: "qr", src: ROOT + CONFIG.xferQr, alt: t("xferQrAlt"), loading: "lazy", onclick: function (e) { e.currentTarget.classList.toggle("big"); } }),
       h("dl", null, rows),
-      h("div", { class: "xbtns" }, btns));
+      h("div", { class: "xbtns" }, btns), ht);
     xb.hidden = hide;
+    if (hide && HT.timer) { clearInterval(HT.timer); HT.timer = null; }
   }
   function waLink(text) {
     var n = String(CONFIG.whatsapp || "").replace(/\D/g, "");
@@ -1000,6 +1164,10 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var msi = document.getElementById("m-msi");
     msi.replaceChildren(icon("i-card"), h("span", null, [t("msiBox"), h("b", { text: "3 × " + money(it.price / 3) })]));
     msi.hidden = sold || useBbva || Number(it.price) > 300000;
+    var safe = document.getElementById("m-safe");
+    safe.innerHTML = LOCK_SVG;
+    safe.appendChild(h("span", null, [h("b", { text: t("safeTitle") }), " ", t("safeText")]));
+    safe.hidden = sold || held || useBbva || !safeUrl((it.links || {}).pickup);
     // Every Mercado Pago link also takes SPEI bank transfers (method "clabe"; no payment method is excluded on the links).
     var sp = document.getElementById("m-spei");
     sp.replaceChildren(icon("i-bank"), h("span", { text: t("spei") }));
