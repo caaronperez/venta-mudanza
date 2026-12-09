@@ -1132,7 +1132,7 @@
   "photos": [
    "images/mv-44-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-69354c8f-0cc4-47da-8be1-e465e470f0d7"
   },
@@ -1142,7 +1142,8 @@
    "size": "34 x 31 x 104 cm",
    "ribbon": "Available after Thursday, Dec 10"
   },
-  "ribbon": "Disponible después del jueves 10 de diciembre"
+  "ribbon": "Disponible después del jueves 10 de diciembre",
+  "unlockHash": "aee29c36840437b153c7630c077a318b5df6d29c2b6e2bbf4462f87aceccccea"
  },
  {
   "code": "MV-45",
@@ -1618,7 +1619,7 @@
   "photos": [
    "images/mv-63-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac5fbceb-9204-490e-ad81-450eb9227120"
   },
@@ -1626,7 +1627,8 @@
    "title": "Radlove electric height-adjustable desk",
    "description": "Radlove electric height-adjustable desk, about 140 x 60 cm, with memory presets. Works perfectly for sitting or standing.",
    "size": "About 140 x 60 cm"
-  }
+  },
+  "unlockHash": "445eaf12f5c235b79ff19a6d1178fccf2012f4286fd25830aafab5cd590305f0"
  },
  {
   "code": "MV-64",
@@ -1643,7 +1645,7 @@
   "photos": [
    "images/mv-64-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-568a6ffc-a7af-4e7b-bd75-62c8b79a22a8"
   },
@@ -1651,7 +1653,8 @@
    "title": "Dual monitor arm with gas springs",
    "description": "Dual monitor arm with gas springs and desk clamp, VESA 75/100. Works well, easy to adjust.",
    "size": "2 monitors, VESA 75/100"
-  }
+  },
+  "unlockHash": "ff9f7c8788992c21c9cbb2a229224b2ae43cde69c81f64624e7bba445bb02458"
  },
  {
   "code": "MV-65",
@@ -1693,7 +1696,7 @@
   "photos": [
    "images/mv-66-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-18ca3ebb-0c75-499b-bc5f-fffe82a8e4df"
   },
@@ -1701,7 +1704,8 @@
    "title": "LG 27\" 4K UHD IPS monitor 27UL500, white",
    "description": "LG 27UL500 27-inch 4K UHD monitor with IPS panel, HDR10 and FreeSync, HDMI and DisplayPort inputs. Works perfectly, no dead pixels.",
    "size": "27 inches"
-  }
+  },
+  "unlockHash": "9412fa6624db7b0ac4cb3b307dad2fb9bc31d2d74feff2df7b790059bfb7709d"
  },
  {
   "code": "MV-67",
@@ -1718,14 +1722,15 @@
   "photos": [
    "images/mv-67-1.jpg"
   ],
-  "status": "disponible",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4c8520e2-c8ba-4406-9882-cd5165d9abaa"
   },
   "en": {
    "title": "Ergonomic mesh office chair with headrest",
    "description": "Ergonomic office chair with mesh back, headrest, flip-up arms and chrome base with casters. Adjustable height. Note: one screw is loose, so the recline doesn't lock well."
-  }
+  },
+  "unlockHash": "d42e9b0941666bb1a6ebbf4a47f4e49f519f17aa6442e48ed7a2e699a6f0634c"
  },
  {
   "code": "MV-68",
