@@ -98,6 +98,12 @@ def plan(db_items_path, db_requests_path):
             "site": {k: pu[k] for k in SITE_FIELDS if k in pu},
             "proposal": p, "siteObj": d.get("site") or {},
         }
+        # Backend tab: offer in progress (+ secret phrase hash) or release back to available.
+        src = pu if "offer" in pu else rq
+        if "offer" in src:
+            e["offer"] = bool(src.get("offer"))
+            h_ = src.get("unlockHash")
+            e["unlockHash"] = h_ if isinstance(h_, str) and len(h_) == 64 else None
         pl = d.get("payLinks") or {}
         e["prefIds"] = {k: v["prefId"] for k, v in pl.items() if isinstance(v, dict) and v.get("prefId")}
         e["urls"] = {k: v["url"] for k, v in pl.items() if isinstance(v, dict) and v.get("url")}
@@ -203,6 +209,22 @@ def apply(plan_path, mp_result_path, photos_dir):
                 c["originalPrice"] = op
             elif not show:
                 c["originalPrice"] = 0
+        if "offer" in e and c.get("status") != "vendido":
+            if e["offer"]:
+                c["status"] = "oferta"
+                if e["unlockHash"]:
+                    c["unlockHash"] = e["unlockHash"]
+                else:
+                    c.pop("unlockHash", None)
+                site["held"] = True
+                patch["offerPending"] = True
+                did.append("oferta en proceso" + (" (con frase)" if e["unlockHash"] else " (sin frase)"))
+            else:
+                c["status"] = "disponible"
+                c.pop("unlockHash", None)
+                site["held"] = False
+                patch["offerPending"] = False
+                did.append("disponible otra vez" + (" (OJO: pago bloqueado, lockPay / links cerrados)" if c.get("lockPay") else ""))
         if "held" in s and c.get("status") != "vendido":
             c["status"] = "apartado" if s["held"] else "disponible"
         if s:
