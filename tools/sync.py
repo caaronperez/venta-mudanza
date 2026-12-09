@@ -99,8 +99,8 @@ def plan(db_items_path, db_requests_path):
             "proposal": p, "siteObj": d.get("site") or {},
         }
         # Backend tab: offer in progress (+ secret phrase hash) or release back to available.
-        src = pu if "offer" in pu else rq
-        if "offer" in src:
+        src = pu if isinstance(pu.get("offer"), bool) else rq
+        if isinstance(src.get("offer"), bool):
             e["offer"] = bool(src.get("offer"))
             h_ = src.get("unlockHash")
             e["unlockHash"] = h_ if isinstance(h_, str) and len(h_) == 64 else None
