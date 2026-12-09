@@ -305,6 +305,10 @@ dialog::backdrop { background: rgba(20,37,27,.45); backdrop-filter: blur(6px); }
 @media (max-width: 520px) { .xfer-box { grid-template-columns: 1fr; } .xfer-box .qr { grid-row: auto; justify-self: center; } }
 .safe-box { display: flex; gap: 12px; align-items: center; font-size: 15px; line-height: 1.35; background: #EAF3EB; border: 1px solid #C3DBC8; border-radius: 10px; padding: 10px 12px; }
 .safe-box b { color: #1B6B3A; }
+.src { display: block; margin-top: 6px; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+.src a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.safe-box .src a { color: #1B6B3A; }
+
 .safe-box .lock { flex: none; width: 40px; height: 40px; }
 .lock .shackle { animation: lockShackle 3.6s ease-in-out infinite; }
 .lock .ok { transform-box: fill-box; transform-origin: center; animation: lockOk 3.6s ease-in-out infinite; }
@@ -629,7 +633,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
       photo: "{t} · foto {i} de {n}", zoom: "Ampliar", prev: "Foto anterior", next: "Foto siguiente", seePhoto: "Ver foto {i}",
-      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE, tarjeta o celular, o escanea el QR desde la app de tu banco (abajo te digo cómo). Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferCard: "Tarjeta", xferPhone: "Celular", xferCopyCard: "Copiar tarjeta", xferCardCopied: "Tarjeta copiada ✓", safeTitle: "Pago 100% seguro.", safeText: "Pagas dentro de Mercado Pago: yo nunca veo tu número de tarjeta ni tus datos bancarios, solo me llega el aviso de que se pagó.",
+      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE, tarjeta o celular, o escanea el QR desde la app de tu banco (abajo te digo cómo). Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferCard: "Tarjeta", xferPhone: "Celular", xferCopyCard: "Copiar tarjeta", xferCardCopied: "Tarjeta copiada ✓", safeTitle: "Pago 100% seguro.", safeText: "Pagas en la página de Mercado Pago, que cumple la norma de seguridad PCI DSS: los datos de tu tarjeta se capturan en sus servidores y nunca me llegan. Yo solo recibo el aviso de que se pagó.", safeSrc1: "Mercado Pago: seguridad PCI DSS", safeSrc2: "Mercado Pago: seguridad", srcLabel: "Fuente:",
       htBtn: "¿Cómo pago con el QR?", htSaveBtn: "Guardar QR", htQ: "¿Con qué app vas a pagar?", htOther: "Otro banco",
       htSave: "Primero toca «Guardar QR» para tenerlo en tu galería (en iPhone elige «Guardar imagen»). Si estás viendo esto en otra pantalla, puedes escanearlo directo.",
       ht1_bbva: "Abre la app BBVA México, toca el menú ☰ junto a tu nombre y elige «Operaciones con QR + CoDi®».",
@@ -698,7 +702,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
       photo: "{t} · photo {i} of {n}", zoom: "Zoom", prev: "Previous photo", next: "Next photo", seePhoto: "See photo {i}",
-      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE, card or phone number, or scan the QR code from your bank's app (see how below). Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferCard: "Card", xferPhone: "Phone", xferCopyCard: "Copy card", xferCardCopied: "Card copied ✓", safeTitle: "100% secure payment.", safeText: "You pay inside Mercado Pago: I never see your card number or bank details, I only get a notice that it was paid.",
+      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE, card or phone number, or scan the QR code from your bank's app (see how below). Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferCard: "Card", xferPhone: "Phone", xferCopyCard: "Copy card", xferCardCopied: "Card copied ✓", safeTitle: "100% secure payment.", safeText: "You pay on Mercado Pago's page, which meets the PCI DSS security standard: your card details are entered on their servers and never reach me. I only get a notice that it was paid.", safeSrc1: "Mercado Pago: PCI DSS security", safeSrc2: "Mercado Pago: security", srcLabel: "Source:",
       htBtn: "How do I pay with the QR?", htSaveBtn: "Save QR", htQ: "Which app will you pay with?", htOther: "Other bank",
       htSave: "First tap «Save QR» so it's in your photos (on iPhone choose «Save Image»). If you're viewing this on another screen, you can scan it directly.",
       ht1_bbva: "Open the BBVA México app, tap the ☰ menu next to your name and choose «Operaciones con QR + CoDi®».",
@@ -851,18 +855,18 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   var LOCK_SVG = '<svg class="lock" viewBox="0 0 40 40" aria-hidden="true"><path class="shackle" d="M13 18v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#1B6B3A" stroke-width="3.2" stroke-linecap="round"/><rect class="body" x="9" y="17" width="22" height="18" rx="4" fill="#1B6B3A"/><circle cx="20" cy="25" r="2.4" fill="#fff"/><rect x="19" y="26" width="2" height="4" rx="1" fill="#fff"/><g class="ok"><circle cx="31" cy="31" r="7" fill="#2DBE6C" stroke="#fff" stroke-width="1.5"/><path d="M27.8 31.2l2.2 2.2 4.2-4.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>';
   // How to pay with the transfer QR, per banking app: animated phone (4 screens) + steps. In-app labels stay in Spanish (the apps are).
   var HT_BANKS = [
-    { id: "bbva", name: "BBVA", color: "#072146", home: { kind: "menu", title: "BBVA México", items: ["Mis cuentas", "Transferir", "Operaciones con QR + CoDi®", "Pagar servicios"], hit: 2 }, scan: "Pagos y Cobros CoDi®", gal: "Ir a galería" },
-    { id: "banamex", name: "Banamex", color: "#002D72", home: { kind: "tabs", title: "Banamex", items: ["Inicio", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Enviar dinero", gal: "Galería" },
-    { id: "santander", name: "Santander", color: "#EC0000", home: { kind: "menu", title: "Santander", items: ["Mis cuentas", "Transferencias", "Cobro Digital (CoDi)", "Configuración"], hit: 2 }, scan: "CoDi · Hacer un pago", gal: "Galería" },
-    { id: "banorte", name: "Banorte", color: "#C8102E", home: { kind: "grid", title: "Banorte Móvil", items: ["Transferir", "CoDi®", "Pagar servicios", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
-    { id: "hsbc", name: "HSBC", color: "#DB0011", home: { kind: "grid", title: "HSBC México", items: ["Mis cuentas", "Transferir y pagar", "Tarjetas", "Más"], hit: 1 }, scan: "Pagar con código QR", gal: "Galería" },
-    { id: "azteca", name: "Banco Azteca", color: "#00843D", home: { kind: "grid", title: "Banco Azteca", items: ["Enviar", "Pagar", "Cobrar", "Otros"], hit: 1 }, scan: "Pagar con QR · CoDi®", gal: "Galería" },
-    { id: "mp", name: "Mercado Pago", color: "#009EE3", home: { kind: "grid", title: "Mercado Pago", items: ["Transferir", "Pagar con QR", "Ingresar dinero", "Más"], hit: 1 }, scan: "Escanear QR", gal: "Galería" },
-    { id: "scotia", gen: true, name: "Scotiabank", color: "#B5121B", home: { kind: "menu", title: "Scotiabank", items: ["Mis cuentas", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
-    { id: "bancoppel", gen: true, name: "BanCoppel", color: "#0B3C8C", home: { kind: "grid", title: "BanCoppel", items: ["Transferir", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
-    { id: "inbursa", gen: true, name: "Inbursa", color: "#0A2D5C", home: { kind: "menu", title: "Inbursa", items: ["Cuentas", "Transferencias", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
-    { id: "spin", gen: true, name: "Spin by OXXO", color: "#5B2D90", home: { kind: "grid", title: "Spin by OXXO", items: ["Enviar", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
-    { id: "otro", name: "", color: "#3F4A44", home: { kind: "grid", title: "Tu banco", items: ["Transferir", "CoDi® / QR", "Pagar", "Más"], hit: 1 }, scan: "Pagar con QR", gal: "Galería" }
+    { id: "bbva", src: [["BBVA", "https://www.bbva.mx/empresas/landings/yocobroconcodi.html"]], name: "BBVA", color: "#072146", home: { kind: "menu", title: "BBVA México", items: ["Mis cuentas", "Transferir", "Operaciones con QR + CoDi®", "Pagar servicios"], hit: 2 }, scan: "Pagos y Cobros CoDi®", gal: "Ir a galería" },
+    { id: "banamex", src: [["Banamex", "https://www.banamex.com/es/centro-de-ayuda/servicios-digitales/app-banamex/cobro-digital.htm"]], name: "Banamex", color: "#002D72", home: { kind: "tabs", title: "Banamex", items: ["Inicio", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Enviar dinero", gal: "Galería" },
+    { id: "santander", src: [["La Verdad Noticias", "https://laverdadnoticias.com/dinero-inteligente/finanzas-personales/pagar-con-codi-establecimiento"]], name: "Santander", color: "#EC0000", home: { kind: "menu", title: "Santander", items: ["Mis cuentas", "Transferencias", "Cobro Digital (CoDi)", "Configuración"], hit: 2 }, scan: "CoDi · Hacer un pago", gal: "Galería" },
+    { id: "banorte", src: [["CoDi® Banxico (guía Banorte)", "https://www.codi.org.mx/d/Banorte.pdf"]], name: "Banorte", color: "#C8102E", home: { kind: "grid", title: "Banorte Móvil", items: ["Transferir", "CoDi®", "Pagar servicios", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "hsbc", src: [["HSBC México", "https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/digital/hsbc-mexico/realizar_pagos_codi.pdf"]], name: "HSBC", color: "#DB0011", home: { kind: "grid", title: "HSBC México", items: ["Mis cuentas", "Transferir y pagar", "Tarjetas", "Más"], hit: 1 }, scan: "Pagar con código QR", gal: "Galería" },
+    { id: "azteca", src: [["Banco Azteca", "https://www.bancoazteca.com.mx/servicios/pagos/pago-con-qr.html"]], name: "Banco Azteca", color: "#00843D", home: { kind: "grid", title: "Banco Azteca", items: ["Enviar", "Pagar", "Cobrar", "Otros"], hit: 1 }, scan: "Pagar con QR · CoDi®", gal: "Galería" },
+    { id: "mp", src: [["Mercado Pago: pagar con QR", "https://www.mercadopago.com.mx/blog/pagar-codigo-qr-mercado-pago"], ["Mercado Pago: escanear QR", "https://www.mercadopago.com.mx/blog/como-escanear-codigo-qr-para-pagar"]], name: "Mercado Pago", color: "#009EE3", home: { kind: "grid", title: "Mercado Pago", items: ["Transferir", "Pagar con QR", "Ingresar dinero", "Más"], hit: 1 }, scan: "Escanear QR", gal: "Galería" },
+    { id: "scotia", src: [["Banxico: bancos con CoDi®", "https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html"]], gen: true, name: "Scotiabank", color: "#B5121B", home: { kind: "menu", title: "Scotiabank", items: ["Mis cuentas", "Transferir", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "bancoppel", src: [["Banxico: bancos con CoDi®", "https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html"]], gen: true, name: "BanCoppel", color: "#0B3C8C", home: { kind: "grid", title: "BanCoppel", items: ["Transferir", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "inbursa", src: [["Banxico: bancos con CoDi®", "https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html"]], gen: true, name: "Inbursa", color: "#0A2D5C", home: { kind: "menu", title: "Inbursa", items: ["Cuentas", "Transferencias", "CoDi®", "Más"], hit: 2 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "spin", src: [["Banxico: bancos con CoDi®", "https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html"]], gen: true, name: "Spin by OXXO", color: "#5B2D90", home: { kind: "grid", title: "Spin by OXXO", items: ["Enviar", "CoDi®", "Pagar", "Más"], hit: 1 }, scan: "CoDi® · Pagar", gal: "Galería" },
+    { id: "otro", src: [["Banxico: bancos con CoDi®", "https://www.banxico.org.mx/sistemas-de-pago/codi-avances-banco-mexico.html"]], name: "", color: "#3F4A44", home: { kind: "grid", title: "Tu banco", items: ["Transferir", "CoDi® / QR", "Pagar", "Más"], hit: 1 }, scan: "Pagar con QR", gal: "Galería" }
   ];
   var HT = { timer: null, bank: null };
   try { HT.bank = localStorage.getItem("htBank"); } catch (e) {}
@@ -874,6 +878,11 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       var a = h("a", { href: URL.createObjectURL(b), download: name });
       document.body.appendChild(a); a.click(); a.remove();
     }).catch(function (e) { if (!e || e.name !== "AbortError") window.open(url, "_blank", "noopener"); });
+  }
+  function srcLine(list) {
+    var kids = [t("srcLabel") + " "];
+    (list || []).forEach(function (x, i) { if (i) kids.push(" · "); kids.push(h("a", { href: x[1], target: "_blank", rel: "noopener", text: x[0] })); });
+    return h("small", { class: "src" }, kids);
   }
   function htScreens(b, amt, code) {
     var hm = b.home, home;
@@ -922,7 +931,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       go(0);
       kids.push(h("p", { class: "ht-save", text: t("htSave") }),
         h("div", { class: "ht-body", style: "--bk:" + b.color }, [phone, h("ol", { class: "ht-steps" }, lis)]),
-        h("p", { class: "ht-note", text: t(b.id === "mp" ? "htNoteMp" : "htNote") }));
+        h("p", { class: "ht-note", text: t(b.id === "mp" ? "htNoteMp" : "htNote") }), srcLine(b.src));
       panel.htStart = restart;
     }
     panel.replaceChildren.apply(panel, kids);
@@ -1181,7 +1190,8 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     msi.hidden = sold || useBbva || Number(it.price) > 300000;
     var safe = document.getElementById("m-safe");
     safe.innerHTML = LOCK_SVG;
-    safe.appendChild(h("span", null, [h("b", { text: t("safeTitle") }), " ", t("safeText")]));
+    safe.appendChild(h("span", null, [h("b", { text: t("safeTitle") }), " ", t("safeText"),
+      srcLine([[t("safeSrc1"), "https://www.mercadopago.com.mx/developers/es/docs/security/pci"], [t("safeSrc2"), "https://www.mercadopago.com.mx/seguridad"]])]));
     safe.hidden = sold || held || useBbva || !safeUrl((it.links || {}).pickup);
     // Every Mercado Pago link also takes SPEI bank transfers (method "clabe"; no payment method is excluded on the links).
     var sp = document.getElementById("m-spei");
