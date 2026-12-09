@@ -212,6 +212,15 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .plan { display: grid; gap: 10px; }
 .btn.off, details.plan.off { opacity: .45; filter: grayscale(1); pointer-events: none; cursor: default; }
 .locknote { margin: 0 0 4px; font-size: 14px; color: var(--muted, #6b6b6b); }
+.unlock { margin: 0 0 10px; padding: 10px 12px; border: 1.5px dashed var(--green); border-radius: 10px; background: var(--paper); }
+.unlock label { display: block; }
+.unlock .ulq { display: block; font-size: 14.5px; font-weight: 600; margin-bottom: 8px; }
+.unlock .ulrow { display: flex; gap: 8px; }
+.unlock input { flex: 1; min-width: 0; width: 0; font: inherit; font-size: 16px; padding: 9px 11px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; }
+.unlock button { font: inherit; font-weight: 700; font-size: 15px; padding: 9px 14px; border: 0; border-radius: 8px; background: var(--green); color: #fff; cursor: pointer; }
+.unlock .ulmsg { display: block; margin-top: 6px; color: var(--sold); font-size: 13.5px; }
+.unlocked { margin: 0 0 6px; font-weight: 700; color: #1B6B3A; }
+
 .plan > summary { list-style: none; }
 .plan > summary::-webkit-details-marker { display: none; }
 .plan > summary .chev { display: block; width: 20px; height: 20px; stroke-width: 2.2; transform-origin: 50% 50%; transition: transform .2s ease; }
@@ -599,7 +608,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     pickupShort: "Alto Polanco, CDMX",
     deadline: "2026-12-13T23:59:00-06:00",
     // Items with an offer in process (status "oferta"): false = pay buttons stay usable, true = shown greyed out.
-    offerLocksPay: false,
+    offerLocksPay: true,
     // Cash price = Mercado Pago price minus its commission (3.49% + $4, + IVA), rounded down to $10. Pickup only.
     mpRate: 0.0349, mpFixed: 4, iva: 1.16,
     // Direct transfer at the cash price (no Mercado Pago fee): QR from the Mercado Pago Wallet "Recibir dinero" screen.
@@ -634,7 +643,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       fine: "Paga con Mercado Pago y envía tu comprobante por WhatsApp para coordinar la entrega. El pago en efectivo es solo para recoger en persona.",
       daysLeft: "Hasta el 13 de diciembre · quedan {n} días", lastDay: "Último día", lastItems: "Últimos artículos",
       waEmpty: "Hola, vi tu venta de mudanza. ¿Tienes…?", waFoot: "Hola, vi tu venta de mudanza.",
-      sold: "Vendido", held: "Apartado", offer: "Oferta en proceso", offerNote: "Hay una oferta en proceso. Si no se concreta, se vuelve a habilitar el pago.", deal: "Rebajado", soon: "Foto pronto", msiTag: "3 MSI",
+      sold: "Vendido", held: "Apartado", offer: "Oferta en proceso", offerNote: "Hay una oferta en proceso. Si no se concreta, se vuelve a habilitar el pago.", unlockNote: "¿Te lo aparté? Escribe la frase que te mandé para pagar:", unlockPh: "Frase secreta", unlockBtn: "Desbloquear", unlockBad: "Esa frase no coincide. Revisa el mensaje que te mandé.", unlockOk: "Apartado para ti ✓ Ya puedes pagar.", deal: "Rebajado", soon: "Foto pronto", msiTag: "3 MSI",
       orMsi: "o 3 MSI de {amt} con Mercado Pago", orMsiA: "o ", orMsiB: "3 MSI de {amt}", orMsiC: " con Mercado Pago", cashAt: "Efectivo al recoger: {amt}", was: "Rebajado ", orig: "Precio original: ",
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
@@ -703,7 +712,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       fine: "Pay with Mercado Pago and send me your receipt on WhatsApp to arrange pickup. The cash price is for in-person pickup only.",
       daysLeft: "Until December 13 · {n} days left", lastDay: "Last day", lastItems: "Last items",
       waEmpty: "Hi, I saw your moving sale. Do you have…?", waFoot: "Hi, I saw your moving sale.",
-      sold: "Sold", held: "On hold", offer: "Offer pending", offerNote: "An offer is in progress. If it falls through, payment opens again.", deal: "Reduced", soon: "Photo soon", msiTag: "3 MSI",
+      sold: "Sold", held: "On hold", offer: "Offer pending", offerNote: "An offer is in progress. If it falls through, payment opens again.", unlockNote: "Did I set it aside for you? Type the phrase I sent you to pay:", unlockPh: "Secret phrase", unlockBtn: "Unlock", unlockBad: "That phrase doesn't match. Check the message I sent you.", unlockOk: "Set aside for you ✓ You can pay now.", deal: "Reduced", soon: "Photo soon", msiTag: "3 MSI",
       orMsi: "or 3 interest-free payments of {amt} with Mercado Pago", orMsiA: "or ", orMsiB: "3 interest-free payments of {amt}", orMsiC: " with Mercado Pago", cashAt: "Cash at pickup: {amt}", was: "Reduced ", orig: "Original price: ",
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
@@ -811,6 +820,32 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   // (badge shown; pay buttons usable unless CONFIG.offerLocksPay, then greyed out).
   function isHeld(it) { return it.status === "apartado"; }
   function lockBtn(el) { el.classList.add("off"); el.removeAttribute("href"); el.setAttribute("aria-disabled", "true"); el.tabIndex = -1; }
+  // Secret phrase per item (items.json unlockHash = sha256("<code>:" + normalized phrase)), set with sync/phrase.py.
+  // Unlocks the pay buttons and the transfer box of an «oferta» item for the friends it was set aside for.
+  var UNLOCKED = {};
+  try { UNLOCKED = JSON.parse(localStorage.getItem("unlocked") || "{}") || {}; } catch (e) {}
+  function normPhrase(x) { return String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
+  function sha256(txt) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(txt)).then(function (b) {
+      return Array.prototype.map.call(new Uint8Array(b), function (x) { return ("0" + x.toString(16)).slice(-2); }).join("");
+    });
+  }
+  function payLocked(it) { return it.status === "oferta" && !!(CONFIG.offerLocksPay || it.lockPay || it.unlockHash); }
+  function isUnlocked(it) { return !!(it.unlockHash && UNLOCKED[it.code] === it.unlockHash); }
+  function unlockForm(it) {
+    var inp = h("input", { type: "text", autocomplete: "off", autocapitalize: "none", spellcheck: "false", placeholder: t("unlockPh"), "aria-label": t("unlockPh") });
+    var msg = h("small", { class: "ulmsg", role: "status" });
+    return h("form", { class: "unlock", onsubmit: function (e) {
+      e.preventDefault();
+      var v = normPhrase(inp.value); if (!v || !window.crypto || !crypto.subtle) return;
+      sha256(it.code + ":" + v).then(function (hx) {
+        if (hx === it.unlockHash) {
+          UNLOCKED[it.code] = hx; try { localStorage.setItem("unlocked", JSON.stringify(UNLOCKED)); } catch (e2) {}
+          open(it.code);
+        } else { msg.textContent = t("unlockBad"); inp.select(); }
+      });
+    } }, [h("label", null, [h("span", { class: "ulq", text: t("unlockNote") }), h("span", { class: "ulrow" }, [inp, h("button", { type: "submit", text: t("unlockBtn") })])]), msg]);
+  }
   function heldLabel(it) { return it.status === "oferta" ? t("offer") : t("held"); }
   function cashPrice(it) {
     if (Number(it.cashPrice) > 0) return Number(it.cashPrice);
@@ -1212,7 +1247,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var cb = document.getElementById("m-cash");
     cb.replaceChildren(icon("i-cash"), h("span", null, [t("cashBox"), h("b", { text: money(cashPrice(it)) }), h("small", { text: t("cashNote") })]));
     cb.hidden = sold;
-    renderXfer(it, sold || held);
+    renderXfer(it, sold || held || (offer && payLocked(it) && !isUnlocked(it)));
     var facts = document.getElementById("m-facts");
     facts.replaceChildren();
     [[t("fCond"), tr(it, "condition")], [t("fSize"), tr(it, "size")], [t("fBrand"), it.brand], [t("fPickup"), CONFIG.pickup || "CDMX"], [t("fWhen"), t("pickWhen")], [t("fShip"), t("ship")]].forEach(function (f) {
@@ -1256,10 +1291,11 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       if (safeUrl(L.delivery) && deliv > 0) acts.appendChild(mpBtn("alt", t("payDeliv"), money(it.price + deliv), safeUrl(L.delivery)));
       // BBVA (Openpay) pay link — used in place of Mercado Pago for a specific accepted offer; stays active even when offer locks MP.
       if (safeUrl(L.bbva)) acts.appendChild(bbvaBtn(t("payPickup"), money(it.price), safeUrl(L.bbva)));
-      if (offer && (CONFIG.offerLocksPay || it.lockPay)) {
+      if (offer && payLocked(it) && !isUnlocked(it)) {
         acts.querySelectorAll("a.btn.mp, details.plan").forEach(lockBtn);
+        if (it.unlockHash) acts.prepend(unlockForm(it));
         if (!safeUrl(L.bbva)) acts.prepend(h("p", { class: "locknote", text: t("offerNote") }));
-      }
+      } else if (offer && isUnlocked(it)) acts.prepend(h("p", { class: "unlocked", text: t("unlockOk") }));
     }
     var msg = sold ? t("waSold", { code: it.code, title: tr(it, "title") }) : t("waOffer", { code: it.code, title: tr(it, "title"), price: money(it.price) });
     acts.appendChild(waBtn(sold ? t("btnSold") : t("btnOffer"), waLink(msg)));
