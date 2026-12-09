@@ -420,7 +420,7 @@
   "photos": [
    "images/mv-15-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a7d915e2-6e05-4696-ab24-44ed52db2462"
   },
