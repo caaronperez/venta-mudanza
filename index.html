@@ -92,7 +92,7 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .articles-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 30px 0 14px; border-bottom: 1px solid var(--line); }
 .articles-head h2 { margin: 0; font: 600 42px/1 var(--serif); letter-spacing: -.01em; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-@media (max-width: 700px) { .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-right: -16px; padding-right: 16px; scroll-snap-type: x proximity; } .chips::-webkit-scrollbar { display: none; } .chips .chip { flex: 0 0 auto; scroll-snap-align: start; } }
+@media (max-width: 700px) { .chips { gap: 6px; } .chips .chip { padding: 5px 11px; font-size: 13.5px; } }
 .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 16px; font-weight: 600; font-size: 15px; cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--paper); }
 .toggle { margin-left: auto; display: inline-flex; gap: 10px; align-items: center; font-size: 16px; cursor: pointer; }
