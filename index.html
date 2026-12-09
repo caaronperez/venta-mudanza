@@ -92,6 +92,7 @@ svg.i { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor;
 .articles-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 30px 0 14px; border-bottom: 1px solid var(--line); }
 .articles-head h2 { margin: 0; font: 600 42px/1 var(--serif); letter-spacing: -.01em; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 700px) { .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-right: -16px; padding-right: 16px; scroll-snap-type: x proximity; } .chips::-webkit-scrollbar { display: none; } .chips .chip { flex: 0 0 auto; scroll-snap-align: start; } }
 .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 16px; font-weight: 600; font-size: 15px; cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--paper); }
 .toggle { margin-left: auto; display: inline-flex; gap: 10px; align-items: center; font-size: 16px; cursor: pointer; }
@@ -789,7 +790,8 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     return v ? s.replace(/\{(\w+)\}/g, function (m, x) { return v[x] != null ? String(v[x]) : m; }) : s;
   }
   var CAT_EN = { "Cocina": "Kitchen", "Decoración": "Decor", "Electrodomésticos": "Appliances", "Electrónica": "Electronics", "Hogar": "Home",
-    "Iluminación": "Lighting", "Juegos": "Games", "Mascotas": "Pets", "Movilidad": "Mobility", "Muebles": "Furniture", "Organización": "Storage", "Recámara": "Bedroom" };
+    "Iluminación": "Lighting", "Juegos": "Games", "Mascotas": "Pets", "Movilidad": "Mobility", "Muebles": "Furniture", "Organización": "Storage", "Recámara": "Bedroom",
+    "Sala": "Living room", "Comedor": "Dining", "Oficina": "Office", "Baño": "Bathroom", "Plantas": "Plants", "Balcón": "Balcony", "Arte": "Art", "Casa inteligente": "Smart home" };
   var COND_EN = { "Nuevo": "New", "Como nuevo": "Like new", "Buen estado": "Good condition", "Con detalles de uso": "Shows some wear" };
   // Split payments (items over the card limit): parts in items.json paymentPlan, each marked "paid" by tools/sync.py parts.
   function planOf(it) { return (Array.isArray(it.paymentPlan) ? it.paymentPlan : []).filter(function (p) { return p && safeUrl(p.url) && Number(p.amount) > 0; }); }
@@ -799,6 +801,8 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   }
   function leftText(st) { return st.left === 0 ? t("allPaid") : st.left === 1 ? t("left1", { amt: money(st.amt) }) : t("leftN", { left: st.left, n: st.n, amt: money(st.amt) }); }
   function catName(c) { return LANG === "en" ? (CAT_EN[c] || c) : c; }
+  // An item's labels: its main category plus extra "tags" from items.json (e.g. a fridge is Electrodomésticos and Cocina), so filters overlap.
+  function catsOf(it) { return [it.category].concat(Array.isArray(it.tags) ? it.tags : []).filter(function (c, i, a) { return c && a.indexOf(c) === i; }); }
   // Item text in the page's language: items.json may carry an "en" block; otherwise the Spanish text shows.
   function tr(it, k) {
     var e = it.en && typeof it.en === "object" ? it.en : null;
@@ -1098,8 +1102,8 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var st = it.status === "vendido" ? "vendido" : it.status === "apartado" ? "apartado" : it.status === "oferta" ? "apartado venta en proceso oferta" : "disponible";
     var en = it.en && typeof it.en === "object" ? it.en : {};
     var stEn = st === "vendido" ? "sold" : st === "apartado" ? "on hold" : it.status === "oferta" ? "set aside sale pending offer" : "available";
-    it._hay = fold([code, code.replace(/[^a-z0-9]/gi, ""), code.replace(/^MV-0?/i, ""), it.title, it.description, it.category, it.condition, it.size, it.brand, st, prices.join(" "),
-      en.title, en.description, en.size, en.condition, CAT_EN[it.category], COND_EN[it.condition], stEn].join(" \n "));
+    it._hay = fold([code, code.replace(/[^a-z0-9]/gi, ""), code.replace(/^MV-0?/i, ""), it.title, it.description, catsOf(it).join(" "), it.condition, it.size, it.brand, st, prices.join(" "),
+      en.title, en.description, en.size, en.condition, catsOf(it).map(function (c) { return CAT_EN[c] || ""; }).join(" "), COND_EN[it.condition], stEn].join(" \n "));
     return it._hay;
   }
   function matches(it, ts) { var hs = haystack(it); return ts.every(function (t) { return hs.indexOf(t) >= 0; }); }
@@ -1113,7 +1117,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
 
   function render() {
     var ts = terms(query);
-    var list = items.filter(function (it) { return (!cat || it.category === cat) && (!hideSold || it.status !== "vendido") && (!ts.length || matches(it, ts)); });
+    var list = items.filter(function (it) { return (!cat || catsOf(it).indexOf(cat) >= 0) && (!hideSold || it.status !== "vendido") && (!ts.length || matches(it, ts)); });
     grid.replaceChildren();
     list.forEach(function (it) {
       var sold = it.status === "vendido", held = isHeld(it) || it.status === "oferta";
@@ -1162,14 +1166,15 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   }
 
   function buildNav() {
-    var cats = [];
-    items.forEach(function (i) { if (i.category && cats.indexOf(i.category) < 0) cats.push(i.category); });
+    var cats = [], main = [];
+    items.forEach(function (i) { catsOf(i).forEach(function (c) { if (cats.indexOf(c) < 0) cats.push(c); }); if (i.category && main.indexOf(i.category) < 0) main.push(i.category); });
     cats.sort(function (a, b) { return catName(a).localeCompare(catName(b)); });
+    main.sort(function (a, b) { return catName(a).localeCompare(catName(b)); });
     var chips = document.getElementById("chips");
     cats.forEach(function (c) { chips.appendChild(h("button", { class: "chip", type: "button", "data-cat": c, "aria-pressed": "false", text: catName(c) })); });
     chips.addEventListener("click", function (e) { var b = e.target.closest(".chip"); if (b) setCat(b.getAttribute("data-cat")); });
     var nav = document.getElementById("nav");
-    var links = cats.length ? cats.slice(0, 4).map(function (c) { return [catName(c), "#articulos", c]; }) : [[t("items"), "#articulos", ""], [t("how"), "#como-comprar", null]];
+    var links = main.length ? main.slice(0, 4).map(function (c) { return [catName(c), "#articulos", c]; }) : [[t("items"), "#articulos", ""], [t("how"), "#como-comprar", null]];
     links.push([t("contact"), "#contacto", null]);
     links.forEach(function (l) {
       nav.appendChild(h("a", { href: l[1], text: l[0], onclick: function () { if (l[2] != null) setCat(l[2]); } }));
