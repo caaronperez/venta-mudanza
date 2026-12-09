@@ -25,8 +25,7 @@
   },
   "tags": [
    "Sala"
-  ],
-  "originalLink": "https://www.liverpool.com.mx/tienda/pdp/sala-modular-derecha-zamba-de-poliester/999686003374"
+  ]
  },
  {
   "code": "MV-02",
@@ -55,8 +54,7 @@
   "lockPay": true,
   "tags": [
    "Sala"
-  ],
-  "originalLink": "https://www.liverpool.com.mx/tienda/pdp/sala-modular-caprice-de-madera/1175054754"
+  ]
  },
  {
   "code": "MV-03",
@@ -294,8 +292,7 @@
   "tags": [
    "Sala",
    "Casa inteligente"
-  ],
-  "originalLink": "https://us.govee.com/es/products/govee-floor-lamp-2"
+  ]
  },
  {
   "code": "MV-11",
@@ -1554,8 +1551,7 @@
    "Iluminación",
    "Sala",
    "Casa inteligente"
-  ],
-  "originalLink": "https://www.ikea.com/mx/en/p/symfonisk-speaker-lamp-w-wi-fi-glass-shade-white-s79478292"
+  ]
  },
  {
   "code": "MV-54",
@@ -3162,16 +3158,16 @@
  },
  {
   "code": "MV-109",
-  "title": "Comedero automático con cámara y app WiFi para gato",
+  "title": "Comedero automático WiFi para perro o gato",
   "price": 640,
-  "originalPrice": 0,
+  "originalPrice": 1099,
   "cashPrice": 600,
   "delivery": 0,
   "category": "Mascotas",
   "condition": "Buen estado",
   "size": "Tolva aprox. 6 L",
   "brand": "",
-  "description": "Comedero automático con cámara, micrófono y app WiFi: programas horarios y porciones y ves a tu mascota desde el celular. Tolva grande y plato de acero inoxidable desmontable. Lo uso todos los días con mi gato; en buen estado.",
+  "description": "Comedero automático LONEASY para perro o gato, de 6 L, con cámara, micrófono y app WiFi: programas horarios y porciones, y ves y le hablas a tu mascota desde el celular. Tolva grande y plato de acero inoxidable desmontable. Lo compré en Amazon en agosto de 2025 y lo uso todos los días con mi gato; en buen estado.",
   "photos": [
    "images/mv-109-1.jpg"
   ],
@@ -3180,14 +3176,15 @@
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e0a303e9-eefe-4fa9-a371-bafea3d5d867"
   },
   "en": {
-   "title": "Automatic cat feeder with camera and Wi-Fi app",
+   "title": "Automatic Wi-Fi feeder for dogs or cats",
    "size": "About 6 L hopper",
-   "description": "Automatic feeder with camera, microphone and Wi-Fi app: schedule meals and portions and watch your pet from your phone. Large hopper and removable stainless-steel bowl. In daily use with my cat; good condition."
+   "description": "LONEASY automatic feeder for dogs or cats, 6 L, with camera, microphone and Wi-Fi app: schedule meals and portions, and see and talk to your pet from your phone. Large hopper and removable stainless-steel bowl. Bought on Amazon in August 2025 and in daily use with my cat; good condition."
   },
   "tags": [
    "Electrónica",
    "Casa inteligente"
-  ]
+  ],
+  "originalLink": "https://www.amazon.com.mx/s?k=LONEASY+comedero+automatico+camara+wifi+6L"
  },
  {
   "code": "MV-110",
@@ -3419,8 +3416,7 @@
   "tags": [
    "Sala",
    "Casa inteligente"
-  ],
-  "originalLink": "https://us.govee.com/es/products/govee-floor-lamp-2"
+  ]
  },
  {
   "code": "MV-118",
