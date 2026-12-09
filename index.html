@@ -535,7 +535,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     mpRate: 0.0349, mpFixed: 4, iva: 1.16,
     // Direct transfer at the cash price (no Mercado Pago fee): QR from the Mercado Pago Wallet "Recibir dinero" screen.
     // clabe: Cristian pastes his 18-digit CLABE here; the CLABE row and "Copiar CLABE" only show once it's filled in.
-    clabe: "", xferName: "Cristian Aaron Perez Y Tejeda", xferBank: "Mercado Pago W", xferQr: "brand/spei-qr.png",
+    clabe: "", xferName: "Cristian Aaron Perez Y Tejeda", xferBank: "BBVA", xferQr: "brand/spei-qr.png?v=bbva",
     // Price-drop alerts: Cloudflare Worker in ~/MovingSale/alerts. alertSite is "vecinos" on the neighbors page (vecinos/build.py).
     alerts: "https://venta-alertas.caaronperez.workers.dev", alertSite: "mudanza"
   };
@@ -570,7 +570,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 resultado", resultsN: "{n} resultados", avail: "{a} disponibles de {n} artículos",
       noMatch: "Nada coincide con “{q}”{cat}. ", inCat: " en {c}", askWa: "Pregúntame por WhatsApp", waAsk: "Hola, vi tu venta de mudanza. ¿Tienes {q}?",
       photo: "{t} · foto {i} de {n}", zoom: "Ampliar", prev: "Foto anterior", next: "Foto siguiente", seePhoto: "Ver foto {i}",
-      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE o escanea el QR desde la app de tu banco o de Mercado Pago. Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferWa: "Ya transferí: avisar por WhatsApp", xferMsg: "Hola, te transferí {amt} por {code} · {title}. Te mando el comprobante para coordinar la entrega.", xferQrAlt: "Código QR para transferir", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger (o por transferencia directa, abajo), del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
+      msiBox: "3 MSI pagando con Mercado Pago · ", spei: "También por transferencia SPEI desde la app de tu banco: abre el link de Mercado Pago y elige pagar con transferencia.", fWhen: "Recoger", pickWhen: "Lunes 30 de noviembre al domingo 13 de diciembre", xferBox: "Transferencia directa, sin comisión: ", xferNote: "Transfiere el precio en efectivo a mi CLABE, tarjeta o celular, o escanea el QR desde la app de tu banco. Pon el código {code} en el concepto y mándame WhatsApp con tu comprobante para coordinar la entrega.", xferClabe: "CLABE", xferName: "Beneficiario", xferBank: "Institución", xferCopy: "Copiar CLABE", xferCopied: "CLABE copiada ✓", xferCard: "Tarjeta", xferPhone: "Celular", xferCopyCard: "Copiar tarjeta", xferCardCopied: "Tarjeta copiada ✓", xferWa: "Ya transferí: avisar por WhatsApp", xferMsg: "Hola, te transferí {amt} por {code} · {title}. Te mando el comprobante para coordinar la entrega.", xferQrAlt: "Código QR para transferir", cashBox: "Pago en efectivo: ", cashNote: "Se paga en persona al recoger (o por transferencia directa, abajo), del lunes 30 de noviembre al domingo 13 de diciembre. Sin pago no queda apartado: si alguien más lo paga antes, se vende.", pickupNote: "Puedes recogerlo del lunes 30 de noviembre al domingo 13 de diciembre, que es el último día. Si prefieres, paga hasta el día que lo recojas; solo que así no queda apartado: si alguien más lo paga antes, se vende.",
       fCond: "Estado", fSize: "Medidas", fBrand: "Marca", fPickup: "Recoger en", fShip: "Envío", ship: "Por tu cuenta: Lalamove, Uber Flash o DiDi Entrega",
       planH: "Paga con tarjeta en {n} pagos", planP: "Mercado Pago acepta hasta $300,000 por pago con tarjeta. Haz los {n} pagos (suman {total}) y mándame los comprobantes por WhatsApp.", planI: "Pago {i} de {n}",
       paidMark: "Pagado ✓", leftN: "Faltan {left} de {n} pagos ({amt}) para llevártelo", left1: "Falta 1 pago ({amt}) para llevártelo",
@@ -623,7 +623,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       results1: "1 result", resultsN: "{n} results", avail: "{a} available of {n} items",
       noMatch: "Nothing matches “{q}”{cat}. ", inCat: " in {c}", askWa: "Ask me on WhatsApp", waAsk: "Hi, I saw your moving sale. Do you have {q}?",
       photo: "{t} · photo {i} of {n}", zoom: "Zoom", prev: "Previous photo", next: "Next photo", seePhoto: "See photo {i}",
-      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE or scan the QR code from your bank's or Mercado Pago app. Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferWa: "I sent it: text me on WhatsApp", xferMsg: "Hi, I sent you {amt} for {code} · {title}. Here is my receipt so we can arrange pickup.", xferQrAlt: "QR code to transfer", cashBox: "Cash price: ", cashNote: "Paid in person at pickup (or by direct transfer, below), from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
+      msiBox: "3 interest-free installments with Mercado Pago · ", spei: "You can also pay by SPEI transfer from your bank's app: open the Mercado Pago link and choose bank transfer.", fWhen: "Pickup dates", pickWhen: "Monday Nov 30 to Sunday Dec 13", xferBox: "Direct transfer, no fees: ", xferNote: "Send the cash price to my CLABE, card or phone number, or scan the QR code from your bank's app. Put the code {code} in the payment reference and text me on WhatsApp with your receipt to arrange pickup.", xferClabe: "CLABE", xferName: "Beneficiary", xferBank: "Bank", xferCopy: "Copy CLABE", xferCopied: "CLABE copied ✓", xferCard: "Card", xferPhone: "Phone", xferCopyCard: "Copy card", xferCardCopied: "Card copied ✓", xferWa: "I sent it: text me on WhatsApp", xferMsg: "Hi, I sent you {amt} for {code} · {title}. Here is my receipt so we can arrange pickup.", xferQrAlt: "QR code to transfer", cashBox: "Cash price: ", cashNote: "Paid in person at pickup (or by direct transfer, below), from Monday Nov 30 to Sunday Dec 13. Without payment it isn't held: if someone else pays first, it's sold.", pickupNote: "You can pick it up from Monday Nov 30 to Sunday Dec 13, the last day. You can wait and pay when you pick it up, but that doesn't hold it: if someone else pays first, it's sold.",
       fCond: "Condition", fSize: "Size", fBrand: "Brand", fPickup: "Pickup at", fShip: "Delivery", ship: "Your own: Lalamove, Uber Flash or DiDi Entrega",
       planH: "Pay by card in {n} payments", planP: "Mercado Pago accepts up to $300,000 per card payment. Make all {n} payments (they add up to {total}) and send me the receipts on WhatsApp.", planI: "Payment {i} of {n}",
       paidMark: "Paid ✓", leftN: "{left} of {n} payments left ({amt}) to take it home", left1: "1 payment left ({amt}) to take it home",
@@ -728,25 +728,46 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
     var p = v.play && v.play(); if (p && p.catch) p.catch(function () {});
     return v;
   }
-  // CLABE: CONFIG.clabe, or the file clabe.txt at the site root (18 digits), which Cristian adds himself on GitHub.
-  var CLABE = String(CONFIG.clabe || "").replace(/\D/g, "");
-  if (!CLABE) fetch(ROOT + "clabe.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (txt) {
-    var d = String(txt || "").replace(/\D/g, "");
-    if (d.length === 18) { CLABE = d; if (current && modal.open) renderXfer(current, current.status === "vendido" || isHeld(current)); }
+  // Transfer details: the file clabe.txt at the site root, which Cristian edits himself on GitHub.
+  // One "key: value" per line: clabe, card number, phone number, beneficiary, institution (a bare 18-digit CLABE also works).
+  var XFER = { clabe: String(CONFIG.clabe || "").replace(/\D/g, ""), card: "", phone: "", name: CONFIG.xferName, bank: CONFIG.xferBank };
+  var CLABE = XFER.clabe;
+  fetch(ROOT + "clabe.txt", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (txt) {
+    var found = false;
+    String(txt || "").split(/\r?\n/).forEach(function (line) {
+      var m = line.match(/^\s*([^:]+):\s*(.*?)\s*$/); if (!m || !m[2]) return;
+      var k = m[1].toLowerCase(), v = m[2], d = v.replace(/\D/g, "");
+      if (/clabe/.test(k) && d.length === 18) XFER.clabe = d;
+      else if (/card|tarjeta/.test(k) && d.length >= 15) XFER.card = d;
+      else if (/phone|cel|tel/.test(k) && d.length >= 10) XFER.phone = v;
+      else if (/benef|name|nombre/.test(k)) XFER.name = v;
+      else if (/instit|bank|banco/.test(k)) XFER.bank = v;
+      else return;
+      found = true;
+    });
+    if (!found) { var d = String(txt || "").replace(/\D/g, ""); if (d.length === 18) { XFER.clabe = d; found = true; } }
+    CLABE = XFER.clabe;
+    if (found && current && modal.open) renderXfer(current, current.status === "vendido" || isHeld(current));
   }).catch(function () {});
+  function copyBtn(label, done, value) {
+    return h("button", { type: "button", text: label, onclick: function (e) {
+      var b = e.currentTarget;
+      (navigator.clipboard ? navigator.clipboard.writeText(value) : Promise.reject()).then(function () {
+        b.textContent = done; setTimeout(function () { b.textContent = label; }, 2000);
+      }).catch(function () {});
+    } });
+  }
   function renderXfer(it, hide) {
     var xb = document.getElementById("m-xfer"), xamt = money(cashPrice(it));
     var clabe = CLABE;
     var rows = [];
     if (clabe) rows.push(h("dt", { text: t("xferClabe") }), h("dd", { class: "clabe", text: clabe.replace(/^(\d{3})(\d{3})(\d{11})(\d)$/, "$1 $2 $3 $4") }));
-    rows.push(h("dt", { text: t("xferName") }), h("dd", { text: CONFIG.xferName }), h("dt", { text: t("xferBank") }), h("dd", { text: CONFIG.xferBank }));
+    if (XFER.card) rows.push(h("dt", { text: t("xferCard") }), h("dd", { class: "clabe", text: XFER.card.replace(/(\d{4})(?=\d)/g, "$1 ") }));
+    if (XFER.phone) rows.push(h("dt", { text: t("xferPhone") }), h("dd", { class: "clabe", text: XFER.phone }));
+    rows.push(h("dt", { text: t("xferName") }), h("dd", { text: XFER.name }), h("dt", { text: t("xferBank") }), h("dd", { text: XFER.bank }));
     var btns = [];
-    if (clabe) btns.push(h("button", { type: "button", text: t("xferCopy"), onclick: function (e) {
-      var b = e.currentTarget;
-      (navigator.clipboard ? navigator.clipboard.writeText(clabe) : Promise.reject()).then(function () {
-        b.textContent = t("xferCopied"); setTimeout(function () { b.textContent = t("xferCopy"); }, 2000);
-      }).catch(function () {});
-    } }));
+    if (clabe) btns.push(copyBtn(t("xferCopy"), t("xferCopied"), clabe));
+    if (XFER.card) btns.push(copyBtn(t("xferCopyCard"), t("xferCardCopied"), XFER.card));
     btns.push(h("a", { href: waLink(t("xferMsg", { amt: xamt, code: it.code, title: tr(it, "title") })), target: "_blank", rel: "noopener", text: t("xferWa") }));
     xb.replaceChildren(
       h("div", null, [h("div", { class: "xh" }, [icon("i-bank"), h("span", null, [t("xferBox"), h("b", { class: "amt", text: xamt })])]),
