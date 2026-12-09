@@ -3030,9 +3030,9 @@
  {
   "code": "MV-118",
   "title": "Serie de luces para exterior con focos tipo vintage",
-  "price": 320,
+  "price": 250,
   "originalPrice": 0,
-  "cashPrice": 300,
+  "cashPrice": 250,
   "delivery": 0,
   "category": "Iluminación",
   "condition": "Buen estado",
@@ -3042,7 +3042,7 @@
   "photos": [
    "images/mv-118-1.jpg"
   ],
-  "status": "vendido",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b47c13e9-48f0-4c41-858f-00f4a171062d"
   },
@@ -3050,7 +3050,8 @@
    "title": "Outdoor string lights with vintage-style bulbs",
    "size": "About 15 m",
    "description": "Warm-white outdoor string lights with vintage-style bulbs. It's the one on my balcony railing (about 15 m). Good condition."
-  }
+  },
+  "unlockHash": "29803da2fcfae5fe06b19c00a376d3d03aedd011ba16d8239337f63775adb543"
  },
  {
   "code": "MV-119",
