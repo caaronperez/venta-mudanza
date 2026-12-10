@@ -4743,5 +4743,35 @@
   "tags": [
    "Baño"
   ]
+ },
+ {
+  "code": "MV-167",
+  "title": "Aspiradora inalámbrica EASINE by ILIFE G80 con accesorios",
+  "price": 740,
+  "originalPrice": 0,
+  "cashPrice": 700,
+  "delivery": 0,
+  "category": "Electrodomésticos",
+  "tags": [
+   "Hogar"
+  ],
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "EASINE by ILIFE",
+  "description": "Aspiradora inalámbrica de bastón EASINE by ILIFE G80 en color azul: motor sin escobillas con hasta 22 kPa de succión, pantalla LED y modo automático de hasta 45 min. Se convierte en aspiradora de mano para sillones, coche o rincones. Incluye base para colgarla en la pared, cepillo motorizado para piso, cepillo 2 en 1 para rendijas, cepillo para polvo, boquilla ancha para tapicería, rodillo suave extra (con desgaste por uso), soporte para accesorios y manual. Funciona bien.",
+  "photos": [
+   "images/mv-167-1.jpg",
+   "images/mv-167-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-be4e43e3-1bd7-48cc-aea6-cd1a22e21d59"
+  },
+  "en": {
+   "title": "EASINE by ILIFE G80 cordless stick vacuum with accessories",
+   "description": "Blue EASINE by ILIFE G80 cordless stick vacuum: brushless motor with up to 22 kPa suction, LED display and an auto mode of up to 45 min. Converts to a handheld for sofas, the car or corners. Includes the wall mount, motorized floor brush, 2-in-1 crevice brush, dusting brush, wide upholstery nozzle, extra soft roller (worn from use), accessory holder and manual. Works well.",
+   "size": "",
+   "condition": "Good condition"
+  }
  }
 ]
