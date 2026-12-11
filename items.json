@@ -925,16 +925,16 @@
  },
  {
   "code": "MV-33",
-  "title": "Aparador IKEA FJÄLLBO negro con puertas de malla",
-  "price": 2800,
-  "originalPrice": 6999,
-  "cashPrice": 2680,
+  "title": "Mueble IKEA FJÄLLBO negro con puertas de malla",
+  "price": 1900,
+  "originalPrice": 3499,
+  "cashPrice": 1810,
   "delivery": 0,
   "category": "Muebles",
   "condition": "Buen estado",
-  "size": "111 x 47 x 95 cm",
+  "size": "100 x 95 cm",
   "brand": "IKEA",
-  "description": "Aparador IKEA FJÄLLBO en negro, estructura de acero con puertas de malla y cubierta/repisa de pino macizo, 111 x 47 x 95 cm. En buen estado. Estilo industrial, ideal para sala o comedor.",
+  "description": "Mueble/librero IKEA FJÄLLBO en negro, estructura de acero con puertas de malla y repisas de pino macizo, 100 x 95 cm. En buen estado. Estilo industrial, ideal para sala o comedor.",
   "photos": [
    "images/mv-33-1.jpg",
    "images/mv-33-2.jpg"
@@ -944,16 +944,16 @@
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-142a7241-aad8-4bda-a30e-4bbcae75bd4b"
   },
   "en": {
-   "title": "Black IKEA FJÄLLBO sideboard with mesh doors",
-   "size": "111 x 47 x 95 cm",
-   "description": "Black IKEA FJÄLLBO sideboard: steel frame with mesh doors and a solid pine top/shelf, 111 x 47 x 95 cm. Good condition. Industrial style, great for a living or dining room."
+   "title": "Black IKEA FJÄLLBO shelving unit with mesh doors",
+   "size": "100 x 95 cm",
+   "description": "Black IKEA FJÄLLBO shelving unit: steel frame with mesh doors and solid pine shelves, 100 x 95 cm. Good condition. Industrial style, great for a living or dining room."
   },
   "wasPrice": 3140,
   "tags": [
    "Comedor",
    "Organización"
   ],
-  "originalLink": "https://www.ikea.com/mx/en/p/fjaellbo-sideboard-black-00502799"
+  "originalLink": "https://www.ikea.com/mx/en/search/?q=fjallbo%20shelving%20unit"
  },
  {
   "code": "MV-34",
