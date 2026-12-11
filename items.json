@@ -566,7 +566,7 @@
   "photos": [
    "images/mv-20-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cc7a304e-0f0d-4ecb-b81d-a9ea377b5fc2"
   },
@@ -1067,7 +1067,7 @@
   "photos": [
    "images/mv-37-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd868867-165f-46ef-9624-062ab4eb62a8"
   },
@@ -3461,7 +3461,7 @@
   "photos": [
    "images/mv-119-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-224816f8-6b9e-4c71-be6a-885dcb88e1d5"
   },
@@ -3995,7 +3995,7 @@
    "images/mv-138-2.jpg",
    "images/mv-138-3.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-37417fc2-c437-478e-9bd4-7dc86749e1e7"
   },
