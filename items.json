@@ -729,6 +729,9 @@
   "brand": "CasaEaster",
   "description": "Librero/aparador CasaEaster modelo 31255B Fiona en color negro, de 166 cm de alto x 79 cm de ancho x 40 cm de fondo, en MDF con soportes metálicos y puertas. En buen estado. Comprado en 2024.",
   "photos": [
+   "images/mv-26-2.jpg",
+   "images/mv-26-3.jpg",
+   "images/mv-26-4.jpg",
    "images/mv-26-1.jpg"
   ],
   "status": "disponible",
@@ -744,7 +747,8 @@
    "Organización",
    "Sala"
   ],
-  "originalLink": "https://casaeaster.com/products/librero-31255b-color-negro-31255b"
+  "originalLink": "https://casaeaster.com/products/librero-31255b-color-negro-31255b",
+  "featured": 0.5
  },
  {
   "code": "MV-27",
