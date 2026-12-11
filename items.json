@@ -3095,16 +3095,16 @@
  },
  {
   "code": "MV-107",
-  "title": "Estantes flotantes negros (juego de 5)",
+  "title": "Repisas flotantes IKEA LACK negras (juego de 5)",
   "price": 220,
-  "originalPrice": 333,
+  "originalPrice": 300,
   "cashPrice": 200,
   "delivery": 0,
   "category": "Decoración",
-  "condition": "Buen estado",
+  "condition": "Excelente estado",
   "size": "Aprox. 60–90 cm",
-  "brand": "",
-  "description": "Juego de 5 estantes/repisas flotantes negros, comprados en Home Depot. 3 estaban en la recámara y 2 (más largas) en el baño. En buen estado. Precio por pieza; también puedes llevarte las 5.",
+  "brand": "IKEA",
+  "description": "Juego de 5 repisas flotantes IKEA LACK en color negro. 3 en la recámara y 2 (más largas) en el baño. En excelente estado. $120 c/u en efectivo, o las 5 por $500 en efectivo.",
   "photos": [
    "images/mv-107-1.jpg",
    "images/mv-107-2.jpg"
@@ -3115,16 +3115,17 @@
    "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d46b781f-cf1f-4ca4-87cc-5854dd527ab3"
   },
   "en": {
-   "title": "Black floating shelves (set of 5)",
-   "condition": "Good condition",
+   "title": "IKEA LACK black floating shelves (set of 5)",
+   "condition": "Excellent condition",
    "size": "About 60–90 cm",
-   "description": "Set of 5 black floating wall shelves from Home Depot. 3 were in the bedroom and 2 (longer) in the bathroom. Good condition. Price is per piece; you can also take all 5."
+   "description": "Set of 5 IKEA LACK black floating wall shelves. 3 were in the bedroom and 2 (longer) in the bathroom. Excellent condition. $120 each in cash, or all 5 for $500 cash."
   },
   "qty": 5,
-  "allPrice": 1100,
+  "allPrice": 530,
   "tags": [
    "Organización"
-  ]
+  ],
+  "showAllSave": true
  },
  {
   "code": "MV-108",
