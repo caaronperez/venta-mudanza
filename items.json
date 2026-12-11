@@ -3461,7 +3461,7 @@
   "photos": [
    "images/mv-119-1.jpg"
   ],
-  "status": "vendido",
+  "status": "oferta",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-224816f8-6b9e-4c71-be6a-885dcb88e1d5"
   },
