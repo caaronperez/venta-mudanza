@@ -1660,7 +1660,7 @@
   "photos": [
    "images/mv-57-1.jpg"
   ],
-  "status": "disponible",
+  "status": "apartado",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9a1b6859-999e-4ef3-9a59-1c800e80fabc"
   },
@@ -2191,7 +2191,7 @@
   "photos": [
    "images/mv-75-1.jpg"
   ],
-  "status": "disponible",
+  "status": "apartado",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-85409395-8508-4e46-b576-db8a588bb4ce"
   },
@@ -4199,7 +4199,7 @@
   "photos": [
    "images/mv-145-1.jpg"
   ],
-  "status": "disponible",
+  "status": "apartado",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2435cd5d-b3d0-4de7-a2d5-4f197391cd83"
   },
