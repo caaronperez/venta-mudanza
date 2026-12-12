@@ -912,7 +912,7 @@
   "photos": [
    "images/mv-32-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cad349b0-9a03-4875-a543-a83e13ad87b5"
   },
@@ -2488,7 +2488,7 @@
   "photos": [
    "images/mv-85-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-96ef491f-1caa-43cb-91b4-fabe44af2870"
   },
