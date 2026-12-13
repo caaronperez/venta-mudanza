@@ -42,7 +42,7 @@
   "photos": [
    "images/mv-02-1.jpg"
   ],
-  "status": "oferta",
+  "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c5036175-b40d-4208-ae9f-42ae974e1f04"
   },
@@ -51,7 +51,6 @@
    "description": "Light gray L-shaped sofa with chaise, tufted back and wooden legs. About 230 x 160 cm. Good condition, no visible tears; sold as is with its cushions.",
    "size": "230 x 160 cm"
   },
-  "lockPay": true,
   "tags": [
    "Sala"
   ]
@@ -100,7 +99,7 @@
   "photos": [
    "images/mv-04-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9be11c3c-b684-4f03-a6b1-317f4edb3178"
   },
@@ -791,7 +790,7 @@
   "photos": [
    "images/mv-28-1.jpg"
   ],
-  "status": "oferta",
+  "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2b4f992e-9aed-43fd-a8d2-773922c128cd"
   },
@@ -800,7 +799,6 @@
    "description": "Rustic dark wood dining table with crossed X legs, seats 6 (about 180–200 x 90 cm). Good condition with normal wear. The gray Eames-style chairs are sold separately.",
    "size": "About 180–200 x 90 x 76 cm"
   },
-  "lockPay": true,
   "tags": [
    "Comedor"
   ]
@@ -1274,7 +1272,7 @@
   "photos": [
    "images/mv-44-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-69354c8f-0cc4-47da-8be1-e465e470f0d7"
   },
@@ -1505,22 +1503,19 @@
   "condition": "Buen estado",
   "size": "40 x 48 x 55 cm",
   "brand": "IKEA",
-  "description": "Buró IKEA MALM de 2 cajones en chapa de roble tinte blanco, 40x55 cm. En buen estado; tengo dos iguales, $1,500 por el par.",
+  "description": "Buró IKEA MALM de 2 cajones en chapa de roble tinte blanco, 40x55 cm. En buen estado. Queda uno.",
   "photos": [
    "images/mv-52-1.jpg"
   ],
-  "status": "apartado",
+  "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-717d990b-5f1b-4729-9edf-453afd8d9d0d",
-   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-03f2fdf9-dc74-4f88-8351-620fdd96ff19"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-717d990b-5f1b-4729-9edf-453afd8d9d0d"
   },
   "en": {
    "title": "IKEA MALM 2-drawer nightstand, white-stained oak",
-   "description": "IKEA MALM 2-drawer chest in white-stained oak veneer, 40 x 55 cm. Good condition; I have two matching ones, $1,500 for the pair.",
+   "description": "IKEA MALM 2-drawer chest in white-stained oak veneer, 40 x 55 cm. Good condition. One left.",
    "size": "40 x 48 x 55 cm"
   },
-  "qty": 2,
-  "allPrice": 1500,
   "tags": [
    "Muebles"
   ]
@@ -1660,7 +1655,7 @@
   "photos": [
    "images/mv-57-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9a1b6859-999e-4ef3-9a59-1c800e80fabc"
   },
@@ -1831,7 +1826,7 @@
   "photos": [
    "images/mv-63-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac5fbceb-9204-490e-ad81-450eb9227120"
   },
@@ -1860,7 +1855,7 @@
   "photos": [
    "images/mv-64-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-568a6ffc-a7af-4e7b-bd75-62c8b79a22a8"
   },
@@ -1921,7 +1916,7 @@
    "images/mv-66-5.jpg",
    "images/mv-66-6.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-18ca3ebb-0c75-499b-bc5f-fffe82a8e4df"
   },
@@ -1951,7 +1946,7 @@
   "photos": [
    "images/mv-67-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4c8520e2-c8ba-4406-9882-cd5165d9abaa"
   },
@@ -2191,7 +2186,7 @@
   "photos": [
    "images/mv-75-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-85409395-8508-4e46-b576-db8a588bb4ce"
   },
@@ -2342,7 +2337,7 @@
   "photos": [
    "images/mv-80-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5d1bef09-b060-4816-bfd2-665c4cf6e2f9"
   },
@@ -3466,7 +3461,7 @@
   "photos": [
    "images/mv-119-1.jpg"
   ],
-  "status": "oferta",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-224816f8-6b9e-4c71-be6a-885dcb88e1d5"
   },
@@ -3523,7 +3518,7 @@
   "photos": [
    "images/mv-121-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-592bf1ac-7ae3-4489-879d-54faf4e0f18c"
   },
@@ -4199,7 +4194,7 @@
   "photos": [
    "images/mv-145-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2435cd5d-b3d0-4de7-a2d5-4f197391cd83"
   },
