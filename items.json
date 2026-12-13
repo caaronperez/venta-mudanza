@@ -818,7 +818,7 @@
   "photos": [
    "images/mv-29-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c4796b28-6a68-4d3f-b735-ab5b06885716",
    "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-7778360b-4e9e-48fe-9b1d-85f7cbd2e9b7"
