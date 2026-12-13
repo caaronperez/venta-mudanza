@@ -2253,7 +2253,7 @@
  },
  {
   "code": "MV-78",
-  "title": "Fiddle Leaf Fig: 2 ficus lyrata naturales de 2.3 m y 1.7 m con maceta · $1,050 c/u",
+  "title": "Fiddle Leaf Fig: ficus lyrata natural con maceta",
   "price": 1050,
   "originalPrice": 2500,
   "cashPrice": 999,
@@ -2262,7 +2262,7 @@
   "condition": "Buen estado",
   "size": "2.3 m y 1.7 m de alto",
   "brand": "",
-  "description": "La planta de interiores más fotogénica: dos Fiddle Leaf Fig (Ficus lyrata, hoja de violín) naturales, de hojas grandes y brillantes, cada una en su maceta de cemento blanca. Una mide aprox. 2.3 m y la otra aprox. 1.7 m de alto; ambas sanas. Llenan de verde una esquina con buena luz al instante. Precio por planta ($1,050 c/u); puedes llevarte una o las dos.",
+  "description": "La planta de interiores más fotogénica: Fiddle Leaf Fig (Ficus lyrata, hoja de violín) natural, de hojas grandes y brillantes, en su maceta de cemento blanca. Sana y lista para llenar de verde una esquina con buena luz. Queda una.",
   "photos": [
    "images/mv-78-a.jpg",
    "images/mv-78-b.jpg",
@@ -2272,16 +2272,13 @@
   ],
   "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c0833161-91b5-49f9-ae15-92bcc14ef1ad",
-   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-407ceeef-d294-4ddf-ad54-6dfabe84e58d"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c0833161-91b5-49f9-ae15-92bcc14ef1ad"
   },
   "en": {
-   "title": "Fiddle Leaf Fig: 2 real Ficus lyrata, 2.3 m and 1.7 m, with pots · $1,050 each",
-   "description": "The most photogenic indoor plant: two real fiddle-leaf figs (Ficus lyrata) with big glossy leaves, each in its white cement pot. One is about 2.3 m and the other about 1.7 m tall; both healthy. They instantly turn a bright corner green. Price is per plant ($1,050 each); take one or both.",
+   "title": "Fiddle Leaf Fig: live ficus lyrata with planter",
+   "description": "The most photogenic indoor plant: a live Fiddle Leaf Fig (Ficus lyrata) with large glossy leaves, in its white cement planter. Healthy and ready to green up a bright corner. One left.",
    "size": "2.3 m and 1.7 m tall"
   },
-  "qty": 2,
-  "allPrice": 2100,
   "tags": [
    "Plantas"
   ],
@@ -2363,7 +2360,7 @@
   "photos": [
    "images/mv-81-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8be41b85-1b1c-42f5-9d91-b371b730646c"
   },
@@ -2510,7 +2507,7 @@
   "photos": [
    "images/mv-86-1.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-70005732-dd46-4cd1-bfae-597fa597ee10"
   },
@@ -2894,7 +2891,7 @@
    "images/mv-99-1.jpg",
    "images/mv-99-2.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ae57a152-db15-4b4b-a941-e9d7b8b2e907"
   },
@@ -2921,7 +2918,7 @@
    "images/mv-101-1.jpg",
    "images/mv-101-2.jpg"
   ],
-  "status": "apartado",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a33d0c05-9485-4e65-8e43-a0ce535a3ac8"
   },
