@@ -1262,7 +1262,7 @@
   "photos": [
    "images/mv-43-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd5becac-ec2c-42ba-a641-efbbab915135"
   },
@@ -1769,7 +1769,7 @@
   "photos": [
    "images/mv-60-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e5b24ce8-1a32-4c4a-8a30-17626acde6b9"
   },
@@ -2844,7 +2844,7 @@
   "photos": [
    "images/mv-95-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-26c76054-6789-4cf8-afd8-bdab2985bef9"
   },
@@ -2873,7 +2873,7 @@
   "photos": [
    "images/mv-96-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-806da217-92b0-40cb-aac1-cb443d07cf63"
   },
@@ -3354,7 +3354,7 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Hay 4. Precio por pieza; los 4 por $160 en efectivo.",
+  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Quedan 3. Precio por pieza; los 3 por $120 en efectivo.",
   "photos": [
    "images/mv-114-1.jpg"
   ],
@@ -3366,10 +3366,10 @@
   "en": {
    "title": "Gold geometric tealight holders with glass",
    "size": "",
-   "description": "Gold metal geometric tealight holders with a glass cup. 4 available. Price is per piece; all 4 for $160 cash."
+   "description": "Gold metal geometric tealight holders with a glass cup. 3 available. Price is per piece; all 3 for $120 cash."
   },
-  "qty": 4,
-  "allPrice": 200,
+  "qty": 3,
+  "allPrice": 150,
   "wasPrice": 90,
   "tags": [
    "Iluminación",
@@ -4112,7 +4112,7 @@
   "photos": [
    "images/mv-140-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-0e878788-d629-4d63-b45d-e37b8cd4229f"
   },
@@ -4491,7 +4491,7 @@
   "photos": [
    "images/mv-153-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6cd5cef7-9c67-4ab2-ade8-236dfcfc08f5"
   },
