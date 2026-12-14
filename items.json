@@ -4850,5 +4850,124 @@
    "condition": "Good condition"
   },
   "wasPrice": 740
+ },
+ {
+  "code": "MV-168",
+  "title": "2 floreros de vidrio transparente",
+  "price": 110,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Decoración",
+  "tags": [
+   "Plantas",
+   "Hogar"
+  ],
+  "condition": "Buen estado",
+  "size": "2 piezas",
+  "brand": "",
+  "description": "Dos floreros de vidrio transparente: uno tipo jarrón con cuello curvo y otro alto acampanado. Perfectos para flores, ramas o para enraizar esquejes en agua. En buen estado. Precio por los dos.",
+  "photos": [
+   "images/mv-168-1.jpg",
+   "images/mv-168-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1d499434-1131-4fed-9e03-0eebb012da3a"
+  },
+  "en": {
+   "title": "2 clear glass vases",
+   "description": "Two clear glass vases: one urn-shaped with a curved neck and one tall flared vase. Great for flowers, branches or rooting cuttings in water. Good condition. Price is for both.",
+   "size": "2 pieces",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-169",
+  "title": "4 contenedores organizadores blancos con asas",
+  "price": 170,
+  "originalPrice": 0,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Organización",
+  "tags": [
+   "Cocina",
+   "Baño"
+  ],
+  "condition": "Buen estado",
+  "size": "4 piezas",
+  "brand": "",
+  "description": "Cuatro contenedores organizadores de plástico, blancos por fuera y negros por dentro, con asas para jalarlos. Sirven para la alacena, el clóset, el baño o el refri. Apilables. Precio por los cuatro.",
+  "photos": [
+   "images/mv-169-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-511ebe8c-553f-416e-9acc-e95cd0c31958"
+  },
+  "en": {
+   "title": "4 white organizer bins with handles",
+   "description": "Four plastic organizer bins, white outside and black inside, with pull handles. For the pantry, closet, bathroom or fridge. Stackable. Price is for all four.",
+   "size": "4 pieces",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-170",
+  "title": "Caja de herramientas completa: taladro, desarmador eléctrico y más",
+  "price": 2090,
+  "originalPrice": 7000,
+  "cashPrice": 2000,
+  "delivery": 0,
+  "category": "Hogar",
+  "tags": [
+   "Organización"
+  ],
+  "condition": "Buen estado",
+  "size": "2 cajas",
+  "brand": "Varias (Black+Decker, Pretul y más)",
+  "description": "Todo lo que necesitas para la casa en un solo lote, con las dos cajas: taladro eléctrico, desarmador eléctrico Black+Decker, llaves, martillos, desarmadores de cruz y planos y sus puntas, niveles, cinta métrica para construcción y resanador para paredes, entre otras cosas. Comprado nuevo costó más de $7,000. Se vende todo junto.",
+  "photos": [
+   "images/mv-170-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e8119927-da7f-4fd0-92f4-fa83366b551c"
+  },
+  "en": {
+   "title": "Complete tool lot: drill, electric screwdriver and more",
+   "description": "Everything you need around the house in one lot, both bins included: corded drill, Black+Decker electric screwdriver, wrenches, hammers, Phillips and flat screwdrivers and bits, levels, a construction tape measure and wall filler, among other things. Bought new for over $7,000. Sold as one lot.",
+   "size": "2 bins",
+   "condition": "Good condition"
+  }
+ },
+ {
+  "code": "MV-171",
+  "title": "Colchón inflable individual Sporteam + bomba eléctrica Coleman",
+  "price": 220,
+  "originalPrice": 0,
+  "cashPrice": 200,
+  "delivery": 0,
+  "category": "Hogar",
+  "tags": [
+   "Recámara"
+  ],
+  "condition": "Buen estado",
+  "size": "191 x 73 x 22 cm",
+  "brand": "Sporteam / Coleman",
+  "description": "Colchón inflable individual Sporteam (aprox. 191 x 73 x 22 cm) junto con la bomba eléctrica Coleman QuickPump de 120 V para inflarlo y desinflarlo rápido. Ideal para visitas. En sus cajas. Precio por los dos.",
+  "photos": [
+   "images/mv-171-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1e585c7a-5833-42c5-9196-862324e626df"
+  },
+  "en": {
+   "title": "Sporteam single air mattress + Coleman electric pump",
+   "description": "Sporteam single air mattress (about 191 x 73 x 22 cm) together with the Coleman QuickPump 120 V electric pump to inflate and deflate it fast. Great for guests. In their boxes. Price is for both.",
+   "size": "191 x 73 x 22 cm",
+   "condition": "Good condition"
+  }
  }
 ]
