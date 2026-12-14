@@ -662,7 +662,7 @@
   "photos": [
    "images/mv-23-1.jpg"
   ],
-  "status": "disponible",
+  "status": "vendido",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5c183d1b-311c-49a7-9ee2-8991f59fde29"
   },
