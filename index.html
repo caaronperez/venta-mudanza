@@ -535,7 +535,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
 <section class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <span class="tag" id="deadline">Último día · -20% extra</span>
+      <span class="tag" id="deadline">Últimos artículos</span>
       <h1 data-t="h1">Venta de mudanza</h1>
       <p data-t="lead">Me mudo y todo se tiene que ir. Muebles y artículos usados en buen estado. Paga con Mercado Pago hasta 3 meses sin intereses, o en efectivo con descuento al recoger.</p>
       <a class="cta" href="#articulos"><span data-t="cta">Ver artículos</span> <svg class="i" style="width:20px;height:20px;stroke-width:2"><use href="#i-down"/></svg></a>
@@ -681,7 +681,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       secure: "Pagos seguros con", footPrices: "Precios en pesos mexicanos (MXN). El precio en efectivo es solo para recoger en persona.", footWa: "Contacto por WhatsApp",
       close: "Cerrar", withMp: "MXN · con Mercado Pago", withBbva: "MXN · con BBVA", fineBbva: "Paga con BBVA y envía tu comprobante por WhatsApp para coordinar la entrega. El pago en efectivo es solo para recoger en persona.", copy: "Copiar enlace", copied: "Enlace copiado ✓",
       fine: "Paga con Mercado Pago y envía tu comprobante por WhatsApp para coordinar la entrega. El pago en efectivo es solo para recoger en persona.",
-      daysLeft: "Hasta el 14 de diciembre · quedan {n} días", lastDay: "Último día · -20% extra", lastItems: "Últimos artículos",
+      daysLeft: "Hasta el 14 de diciembre · quedan {n} días", lastDay: "Últimos artículos", lastItems: "Últimos artículos",
       waEmpty: "Hola, vi tu venta de mudanza. ¿Tienes…?", waFoot: "Hola, vi tu venta de mudanza.",
       sold: "Vendido", held: "Apartado", offer: "Apartado · venta en proceso", offerNote: "Lo aparté para alguien y la venta está en proceso. Si no se concreta, vuelve a estar disponible.", unlockNote: "¿Te lo aparté? Escribe la frase que te mandé para pagar:", unlockPh: "Frase secreta", unlockBtn: "Desbloquear", unlockBad: "Esa frase no coincide. Revisa el mensaje que te mandé.", unlockOk: "Apartado para ti ✓ Ya puedes pagar.", deal: "Rebajado", soon: "Foto pronto", msiTag: "3 MSI",
       orMsi: "o 3 MSI de {amt} con Mercado Pago", orMsiA: "o ", orMsiB: "3 MSI de {amt}", orMsiC: " con Mercado Pago", cashAt: "Efectivo al recoger: {amt}", was: "Rebajado ", orig: "Precio original: ", origLink: "Ver precio nuevo en {store} ↗",
@@ -756,7 +756,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
       secure: "Secure payments with", footPrices: "Prices in Mexican pesos (MXN). The cash price is for in-person pickup only.", footWa: "Contact on WhatsApp",
       close: "Close", withMp: "MXN · with Mercado Pago", withBbva: "MXN · with BBVA", fineBbva: "Pay with BBVA and send me your receipt on WhatsApp to arrange pickup. The cash price is for in-person pickup only.", copy: "Copy link", copied: "Link copied ✓",
       fine: "Pay with Mercado Pago and send me your receipt on WhatsApp to arrange pickup. The cash price is for in-person pickup only.",
-      daysLeft: "Until December 14 · {n} days left", lastDay: "Last day · 20% extra off", lastItems: "Last items",
+      daysLeft: "Until December 14 · {n} days left", lastDay: "Last items", lastItems: "Last items",
       waEmpty: "Hi, I saw your moving sale. Do you have…?", waFoot: "Hi, I saw your moving sale.",
       sold: "Sold", held: "On hold", offer: "Set aside · sale pending", offerNote: "I set this aside for someone and the sale is in progress. If it falls through, it will be available again.", unlockNote: "Did I set it aside for you? Type the phrase I sent you to pay:", unlockPh: "Secret phrase", unlockBtn: "Unlock", unlockBad: "That phrase doesn't match. Check the message I sent you.", unlockOk: "Set aside for you ✓ You can pay now.", deal: "Reduced", soon: "Photo soon", msiTag: "3 MSI",
       orMsi: "or 3 interest-free payments of {amt} with Mercado Pago", orMsiA: "or ", orMsiB: "3 interest-free payments of {amt}", orMsiC: " with Mercado Pago", cashAt: "Cash at pickup: {amt}", was: "Reduced ", orig: "Original price: ", origLink: "See the new price at {store} ↗",
@@ -1140,6 +1140,7 @@ dialog.alerts { width: min(480px, calc(100vw - 24px)); }
   })();
   // Last-day splash (Dec 14): -20% extra on top of the current prices. Once per visit; tap anywhere or it closes after 4.5 s.
   (function () {
+    return; // -20% promo removed Dec 14 (Cristian)
     if (new Date() > new Date(CONFIG.deadline)) return;
     try { if (sessionStorage.getItem("promo20")) return; sessionStorage.setItem("promo20", "1"); } catch (e) {}
     var EN = document.documentElement.lang === "en";
