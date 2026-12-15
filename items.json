@@ -1012,9 +1012,9 @@
  {
   "code": "MV-35",
   "title": "Refrigerador Samsung side-by-side negro con FlexZone",
-  "price": 17210,
+  "price": 13560,
   "originalPrice": 49990,
-  "cashPrice": 16500,
+  "cashPrice": 13000,
   "delivery": 0,
   "category": "Electrodomésticos",
   "condition": "Buen estado",
@@ -1024,8 +1024,10 @@
   "photos": [
    "images/mv-35-2.jpg"
   ],
-  "status": "vendido",
-  "links": {},
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-99dc2bac-7c4e-43df-9ee0-ffd2424a9d87"
+  },
   "en": {
    "title": "Black Samsung side-by-side refrigerator with FlexZone",
    "description": "Matte black 3-door Samsung side-by-side refrigerator with water/ice dispenser and an adjustable-temperature FlexZone compartment (likely model RS68N8670B1). Works perfectly, good condition. Bought at Palacio de Hierro.",
@@ -1035,9 +1037,11 @@
   "tags": [
    "Cocina"
   ],
-  "mpLinksPaused": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-99dc2bac-7c4e-43df-9ee0-ffd2424a9d87"
-  }
+  "bigDeal": {
+   "from": 49990,
+   "to": 13000
+  },
+  "wasPrice": 17210
  },
  {
   "code": "MV-36",
